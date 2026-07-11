@@ -1,0 +1,87 @@
+POLÍTICAS INTERNAS DE LOGÍSTICA - VERSIÓN 2025
+
+1. GESTIÓN DE PEDIDOS Y ENVÍOS
+
+1.1 Plazos de despacho
+Todo pedido confirmado debe despacharse dentro de las 24 horas hábiles siguientes a la confirmación
+de pago. Los pedidos realizados después de las 15:00 hs se consideran recibidos al día hábil siguiente.
+
+1.2 Selección de transportista
+La asignación de transportista se realiza según zona de destino y tipo de mercadería. Para envíos de
+insumos médicos y productos frágiles, se prioriza a los transportistas con certificación de manejo
+especial (actualmente: AndesCargo y LogiExpress).
+
+1.3 Tiempos estimados de entrega
+- Zona metropolitana (Buenos Aires y alrededores): 1 a 2 días hábiles.
+- Interior del país (capitales de provincia): 3 a 5 días hábiles.
+- Zonas rurales o de difícil acceso: hasta 7 días hábiles.
+Un envío se considera retrasado cuando supera el tiempo estimado en más de 1 día hábil.
+
+2. MANEJO DE INCIDENCIAS
+
+2.1 Producto dañado
+Si un cliente reporta que un producto llegó dañado, el protocolo es:
+a) Registrar el reclamo dentro de las 48 horas de recibida la mercadería, con fotos del daño.
+b) El área de Atención al Cliente deriva el caso a Logística en un plazo máximo de 24 horas.
+c) Se ofrece reposición sin costo o reembolso completo, a elección del cliente.
+d) El transportista responsable es notificado para evaluar responsabilidad y ajustar su
+   calificación de desempeño interno.
+
+2.2 Envíos retrasados
+Ante un retraso confirmado, se debe notificar proactivamente al cliente con la nueva fecha estimada.
+Si el retraso supera los 5 días hábiles sobre lo estimado, el cliente tiene derecho a solicitar la
+cancelación del pedido con reembolso total, sin cargo alguno.
+
+2.3 Envíos extraviados
+Un envío se considera extraviado si no registra movimiento durante 10 días hábiles consecutivos.
+En ese caso, se abre una investigación formal con el transportista y se ofrece al cliente reposición
+inmediata del producto mientras se resuelve el caso.
+
+2.4 Devoluciones
+El cliente cuenta con 10 días corridos desde la recepción para solicitar una devolución, siempre que
+el producto no haya sido usado y conserve su empaque original. Los costos de flete de devolución
+son asumidos por la empresa únicamente si el motivo es un error de despacho o producto defectuoso;
+en caso contrario, el costo de devolución corre por cuenta del cliente.
+
+3. ALMACENAMIENTO Y MANIPULACIÓN
+
+3.1 Clasificación de mercadería
+Los productos se almacenan según categoría: electrodomésticos y electrónica en zona seca climatizada;
+insumos médicos en zona de acceso restringido con control de temperatura; materiales de construcción
+en depósito externo cubierto.
+
+3.2 Rotación de inventario
+Se aplica el método FIFO (primero en entrar, primero en salir) para todos los productos con fecha de
+vencimiento o vida útil limitada, como alimentos envasados e insumos médicos.
+
+3.3 Control de calidad previo al despacho
+Todo paquete debe pasar por control de peso y verificación de embalaje antes de salir del depósito.
+Discrepancias de peso superiores al 5% respecto del registro del sistema deben reportarse antes del
+despacho.
+
+4. COSTOS Y FACTURACIÓN DE FLETE
+
+4.1 Cálculo del costo de flete
+El costo de flete se calcula en función del peso de la mercadería, la distancia entre origen y
+destino, y un cargo base fijo por gestión administrativa del envío.
+
+4.2 Fletes bonificados
+Pedidos superiores a 200 kg dentro de la misma provincia acceden a un descuento del 10% sobre el
+costo de flete calculado.
+
+5. EVALUACIÓN DE TRANSPORTISTAS
+
+5.1 Criterios de evaluación
+Cada transportista es evaluado mensualmente según: porcentaje de entregas a tiempo, cantidad de
+reclamos por daños, y calificación promedio otorgada por los clientes.
+
+5.2 Medidas ante bajo desempeño
+Un transportista con más del 20% de entregas retrasadas en un mes recibe una advertencia formal.
+Si la situación se repite dos meses consecutivos, se reduce el volumen de pedidos asignados hasta
+que el desempeño se normalice.
+
+6. CONTACTO Y ESCALAMIENTO
+
+Ante cualquier incidencia que no pueda resolverse siguiendo este documento, el caso debe escalarse
+al Coordinador de Logística, quien tiene autoridad para autorizar excepciones dentro de las
+políticas generales de la empresa.

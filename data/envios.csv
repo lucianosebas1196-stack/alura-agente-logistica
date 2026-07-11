@@ -1,0 +1,1501 @@
+id_envio,fecha_envio,origen,destino,transportista,producto,peso_kg,costo_flete_ars,tiempo_estimado_dias,tiempo_real_dias,estado,calificacion_cliente
+ENV-10000,2024-10-08,Neuquén,Córdoba,AndesCargo,Indumentaria,70.2,9190.85,2,1.0,Entregado,3.4
+ENV-10001,2024-08-11,Buenos Aires,Córdoba,AndesCargo,Electrónica,252.92,22371.65,2,,Devuelto,
+ENV-10002,2024-10-11,Mendoza,Santa Fe,PampaFlete,Alimentos envasados,379.52,42219.1,7,8.0,Retrasado,
+ENV-10003,2024-04-14,Rosario,La Plata,RutaSur,Electrodomésticos,48.81,12946.37,1,1.0,Entregado,3.9
+ENV-10004,2024-03-21,Santa Fe,Córdoba,LogiExpress,Autopartes,414.79,79451.95,5,5.0,Entregado,3.8
+ENV-10005,2024-10-23,Buenos Aires,Bahía Blanca,TransParaná,Material de construcción,433.31,64299.45,1,1.0,Entregado,1.7
+ENV-10006,2024-09-30,San Miguel de Tucumán,Mendoza,NorteTrans,Autopartes,324.19,60433.66,6,7.0,Entregado,1.7
+ENV-10007,2024-08-12,Mar del Plata,La Plata,NorteTrans,Electrodomésticos,162.48,34860.3,6,,En tránsito,
+ENV-10008,2024-10-01,Resistencia,San Miguel de Tucumán,LogiExpress,Autopartes,456.61,82850.2,1,1.0,Entregado,3.6
+ENV-10009,2024-05-26,Mar del Plata,Bahía Blanca,LogiExpress,Electrónica,123.69,22856.11,3,5.0,Retrasado,
+ENV-10010,2025-01-05,San Juan,Corrientes,LogiExpress,Indumentaria,255.01,24959.67,2,1.0,Entregado,1.6
+ENV-10011,2025-03-08,Rosario,Posadas,NorteTrans,Alimentos envasados,32.23,7659.63,5,,Devuelto,
+ENV-10012,2024-04-27,Santa Fe,San Juan,AndesCargo,Material de construcción,442.45,94295.9,6,,En tránsito,
+ENV-10013,2024-06-10,Córdoba,San Miguel de Tucumán,LogiExpress,Insumos médicos,476.93,110325.36,4,3.0,Entregado,3.0
+ENV-10014,2024-11-01,Córdoba,San Juan,NorteTrans,Insumos médicos,254.08,30352.87,7,8.0,Entregado,3.2
+ENV-10015,2024-11-27,Resistencia,Santa Fe,AndesCargo,Alimentos envasados,56.38,10952.73,4,3.0,Entregado,2.0
+ENV-10016,2024-03-28,Mendoza,Neuquén,AndesCargo,Insumos médicos,408.1,102329.4,6,6.0,Entregado,1.5
+ENV-10017,2024-09-28,Salta,Corrientes,TransParaná,Autopartes,211.86,26425.21,5,6.0,Entregado,3.9
+ENV-10018,2025-01-17,Mar del Plata,Bahía Blanca,NorteTrans,Electrodomésticos,226.02,28267.04,4,5.0,Entregado,3.4
+ENV-10019,2024-01-08,Mendoza,Neuquén,TransParaná,Material de construcción,315.74,40311.38,1,2.0,Entregado,1.3
+ENV-10020,2025-05-12,Mendoza,San Miguel de Tucumán,NorteTrans,Mobiliario,66.59,17845.11,2,3.0,Entregado,2.0
+ENV-10021,2024-07-13,Salta,Posadas,LogiExpress,Electrodomésticos,329.66,47756.17,1,1.0,Entregado,3.7
+ENV-10022,2025-02-16,Neuquén,Córdoba,AndesCargo,Mobiliario,400.4,40448.7,6,6.0,Entregado,1.6
+ENV-10023,2024-09-12,Rosario,San Miguel de Tucumán,LogiExpress,Electrodomésticos,221.84,52106.9,7,6.0,Entregado,3.6
+ENV-10024,2024-04-05,Santa Fe,San Juan,AndesCargo,Electrónica,83.57,14619.42,7,6.0,Entregado,4.6
+ENV-10025,2025-02-03,Rosario,Salta,AndesCargo,Mobiliario,463.3,100114.7,3,,En tránsito,
+ENV-10026,2024-08-10,Rosario,La Plata,RutaSur,Electrodomésticos,368.0,34537.52,1,2.0,Entregado,3.3
+ENV-10027,2024-06-10,Santa Fe,San Juan,PampaFlete,Autopartes,40.52,6509.22,1,2.0,Entregado,2.6
+ENV-10028,2024-02-10,San Juan,Corrientes,TransParaná,Alimentos envasados,209.9,39426.14,5,4.0,Entregado,1.8
+ENV-10029,2024-09-28,Bahía Blanca,San Miguel de Tucumán,TransParaná,Indumentaria,336.01,45307.59,4,3.0,Entregado,1.0
+ENV-10030,2024-03-16,Corrientes,Neuquén,AndesCargo,Indumentaria,253.19,27328.96,5,4.0,Entregado,4.5
+ENV-10031,2025-03-24,San Miguel de Tucumán,La Plata,TransParaná,Electrodomésticos,351.92,67716.16,7,8.0,Entregado,3.7
+ENV-10032,2024-04-16,Santa Fe,La Plata,NorteTrans,Alimentos envasados,58.16,7594.15,2,2.0,Entregado,2.1
+ENV-10033,2024-07-27,Mendoza,Resistencia,RutaSur,Electrodomésticos,317.3,41344.89,6,,Cancelado,
+ENV-10034,2024-10-10,Córdoba,Bahía Blanca,LogiExpress,Alimentos envasados,2.27,2571.96,1,,Devuelto,
+ENV-10035,2025-03-13,Rosario,Resistencia,LogiExpress,Insumos médicos,5.33,3202.34,5,,En tránsito,
+ENV-10036,2024-05-31,Santa Fe,Buenos Aires,RutaSur,Electrodomésticos,21.39,5869.9,4,3.0,Entregado,4.6
+ENV-10037,2024-04-15,Mendoza,Bahía Blanca,TransParaná,Insumos médicos,442.13,67966.23,3,4.0,Entregado,4.7
+ENV-10038,2024-06-30,Mendoza,San Juan,TransParaná,Electrónica,90.09,23821.97,4,5.0,Retrasado,
+ENV-10039,2024-09-11,Resistencia,Neuquén,NorteTrans,Mobiliario,393.79,41420.0,3,2.0,Entregado,1.9
+ENV-10040,2024-11-08,Posadas,Salta,RutaSur,Alimentos envasados,111.85,22994.37,7,6.0,Entregado,4.5
+ENV-10041,2025-06-05,Resistencia,La Plata,RutaSur,Indumentaria,490.58,86814.13,4,5.0,Entregado,4.5
+ENV-10042,2024-09-28,La Plata,Rosario,PampaFlete,Electrónica,298.49,43886.58,1,1.0,Entregado,3.4
+ENV-10043,2024-07-13,Santa Fe,Córdoba,LogiExpress,Autopartes,22.67,5293.92,3,,Cancelado,
+ENV-10044,2024-12-04,San Miguel de Tucumán,Salta,AndesCargo,Alimentos envasados,331.86,36329.8,5,5.0,Entregado,3.7
+ENV-10045,2024-10-29,San Miguel de Tucumán,Salta,NorteTrans,Insumos médicos,96.32,20041.28,5,7.0,Retrasado,
+ENV-10046,2025-02-19,Corrientes,Neuquén,RutaSur,Material de construcción,152.29,20089.08,5,4.0,Entregado,2.9
+ENV-10047,2025-06-07,Salta,Bahía Blanca,TransParaná,Material de construcción,85.26,9838.47,4,5.0,Entregado,1.4
+ENV-10048,2024-11-13,Resistencia,Mendoza,NorteTrans,Indumentaria,74.1,9469.99,2,1.0,Entregado,2.8
+ENV-10049,2024-07-18,San Juan,Neuquén,PampaFlete,Electrodomésticos,192.3,29317.98,6,7.0,Entregado,4.6
+ENV-10050,2025-03-11,Posadas,Resistencia,AndesCargo,Electrodomésticos,88.36,23253.49,2,,Devuelto,
+ENV-10051,2025-04-12,Santa Fe,Mendoza,AndesCargo,Material de construcción,400.81,80521.74,2,,En tránsito,
+ENV-10052,2025-05-31,Resistencia,Salta,PampaFlete,Mobiliario,415.37,74659.45,4,,Cancelado,
+ENV-10053,2024-10-10,Salta,La Plata,TransParaná,Mobiliario,388.95,64256.4,7,,En tránsito,
+ENV-10054,2024-08-28,Córdoba,Resistencia,RutaSur,Autopartes,160.19,28370.72,3,3.0,Entregado,2.5
+ENV-10055,2024-03-06,Rosario,Resistencia,TransParaná,Autopartes,204.1,36694.41,4,,Cancelado,
+ENV-10056,2024-01-21,Posadas,Mar del Plata,LogiExpress,Electrónica,190.5,16810.34,7,8.0,Entregado,4.4
+ENV-10057,2024-08-13,Posadas,Mar del Plata,PampaFlete,Electrónica,136.83,23715.11,4,3.0,Entregado,3.9
+ENV-10058,2024-01-28,Posadas,Salta,TransParaná,Insumos médicos,282.41,26000.84,4,5.0,Entregado,4.5
+ENV-10059,2025-01-23,Rosario,Buenos Aires,RutaSur,Alimentos envasados,227.62,33968.42,3,2.0,Entregado,4.0
+ENV-10060,2024-03-24,Posadas,Mar del Plata,RutaSur,Autopartes,374.64,36168.27,4,3.0,Entregado,3.6
+ENV-10061,2024-02-01,Resistencia,Neuquén,AndesCargo,Mobiliario,419.69,79002.18,2,1.0,Entregado,3.7
+ENV-10062,2024-09-19,Corrientes,Mendoza,LogiExpress,Indumentaria,184.76,36720.74,7,,En tránsito,
+ENV-10063,2024-11-14,Resistencia,San Juan,TransParaná,Electrónica,13.33,3966.69,1,2.0,Entregado,2.6
+ENV-10064,2024-09-05,Bahía Blanca,Mendoza,AndesCargo,Indumentaria,386.35,88755.86,1,2.0,Entregado,4.2
+ENV-10065,2024-12-21,Corrientes,Posadas,AndesCargo,Electrodomésticos,330.93,32472.63,5,5.0,Entregado,4.4
+ENV-10066,2025-03-19,Posadas,Salta,AndesCargo,Insumos médicos,445.84,71394.61,3,4.0,Entregado,3.9
+ENV-10067,2025-05-10,Neuquén,La Plata,PampaFlete,Autopartes,218.07,45717.12,4,,En tránsito,
+ENV-10068,2025-04-06,Posadas,Córdoba,RutaSur,Mobiliario,285.14,56541.83,2,2.0,Entregado,4.4
+ENV-10069,2024-12-29,Rosario,Santa Fe,TransParaná,Alimentos envasados,129.55,18513.45,7,,Devuelto,
+ENV-10070,2024-07-14,Santa Fe,Buenos Aires,PampaFlete,Autopartes,121.06,19937.11,1,,En tránsito,
+ENV-10071,2025-05-17,Bahía Blanca,Salta,NorteTrans,Alimentos envasados,46.98,7757.67,4,3.0,Entregado,3.7
+ENV-10072,2025-06-27,San Miguel de Tucumán,Santa Fe,PampaFlete,Mobiliario,498.32,87870.96,3,3.0,Entregado,2.1
+ENV-10073,2024-07-16,La Plata,Mendoza,AndesCargo,Insumos médicos,60.22,12708.93,3,,En tránsito,
+ENV-10074,2025-05-10,Mendoza,La Plata,NorteTrans,Indumentaria,488.32,83825.51,3,8.0,Retrasado,
+ENV-10075,2024-08-20,Posadas,Mendoza,RutaSur,Electrodomésticos,151.48,31167.47,3,5.0,Retrasado,
+ENV-10076,2024-05-09,Buenos Aires,Corrientes,RutaSur,Alimentos envasados,434.3,73667.86,6,,En tránsito,
+ENV-10077,2024-12-14,Salta,Santa Fe,LogiExpress,Indumentaria,126.61,29461.48,2,1.0,Entregado,2.6
+ENV-10078,2024-02-24,Córdoba,Neuquén,NorteTrans,Autopartes,405.67,98621.96,2,1.0,Entregado,1.5
+ENV-10079,2024-08-19,Resistencia,Mar del Plata,PampaFlete,Electrónica,190.5,45905.3,7,8.0,Entregado,2.2
+ENV-10080,2024-04-11,Corrientes,Buenos Aires,PampaFlete,Insumos médicos,104.29,14235.6,7,,En tránsito,
+ENV-10081,2024-03-17,Mendoza,Rosario,PampaFlete,Electrodomésticos,204.55,42010.63,2,3.0,Retrasado,
+ENV-10082,2024-10-16,Mendoza,San Miguel de Tucumán,NorteTrans,Autopartes,36.05,5475.92,6,6.0,Entregado,2.7
+ENV-10083,2024-06-01,Santa Fe,Mendoza,NorteTrans,Alimentos envasados,36.17,5182.87,3,2.0,Entregado,2.8
+ENV-10084,2025-02-16,Salta,Resistencia,RutaSur,Electrónica,270.22,43722.2,3,4.0,Entregado,3.9
+ENV-10085,2024-04-03,Corrientes,La Plata,AndesCargo,Alimentos envasados,418.06,77201.28,2,3.0,Entregado,3.3
+ENV-10086,2025-04-26,Resistencia,Posadas,TransParaná,Mobiliario,458.08,52742.94,5,9.0,Retrasado,
+ENV-10087,2025-02-22,Córdoba,Santa Fe,RutaSur,Mobiliario,335.23,77024.35,3,6.0,Retrasado,
+ENV-10088,2024-02-07,La Plata,Bahía Blanca,LogiExpress,Electrónica,44.49,6257.97,4,,En tránsito,
+ENV-10089,2025-04-18,Posadas,Santa Fe,AndesCargo,Mobiliario,94.2,15720.64,4,3.0,Entregado,4.0
+ENV-10090,2024-05-14,Mendoza,San Miguel de Tucumán,PampaFlete,Autopartes,440.48,72106.57,3,3.0,Entregado,3.8
+ENV-10091,2025-02-21,La Plata,Corrientes,AndesCargo,Indumentaria,496.13,118342.44,1,3.0,Retrasado,
+ENV-10092,2025-05-25,Neuquén,San Juan,TransParaná,Mobiliario,254.68,34799.3,6,9.0,Retrasado,
+ENV-10093,2024-05-28,Mendoza,Santa Fe,PampaFlete,Indumentaria,460.97,79404.16,4,3.0,Entregado,2.1
+ENV-10094,2024-12-14,Resistencia,San Juan,LogiExpress,Alimentos envasados,254.11,56982.57,7,,En tránsito,
+ENV-10095,2025-05-16,Posadas,Corrientes,PampaFlete,Electrónica,223.55,37621.77,7,6.0,Entregado,2.8
+ENV-10096,2024-09-01,San Miguel de Tucumán,San Juan,TransParaná,Mobiliario,117.16,25428.59,5,5.0,Entregado,3.8
+ENV-10097,2024-06-04,Resistencia,Mar del Plata,LogiExpress,Indumentaria,63.56,16845.63,4,3.0,Entregado,4.5
+ENV-10098,2025-04-12,Salta,Córdoba,PampaFlete,Indumentaria,72.51,19461.42,1,2.0,Entregado,2.9
+ENV-10099,2025-02-11,La Plata,Mar del Plata,PampaFlete,Electrónica,425.96,98445.92,6,5.0,Entregado,4.8
+ENV-10100,2024-02-06,Neuquén,Resistencia,LogiExpress,Autopartes,117.77,24342.34,5,4.0,Entregado,4.0
+ENV-10101,2024-04-12,Mar del Plata,Córdoba,NorteTrans,Electrodomésticos,347.15,81703.0,4,6.0,Retrasado,
+ENV-10102,2025-03-17,La Plata,Mar del Plata,RutaSur,Insumos médicos,265.82,49320.85,2,1.0,Entregado,1.7
+ENV-10103,2024-09-03,Corrientes,San Juan,LogiExpress,Alimentos envasados,71.99,12537.83,4,5.0,Entregado,3.7
+ENV-10104,2024-10-21,San Juan,Resistencia,LogiExpress,Alimentos envasados,273.53,28180.07,6,,Cancelado,
+ENV-10105,2024-09-13,Neuquén,Mar del Plata,NorteTrans,Autopartes,100.01,16249.26,4,4.0,Entregado,2.5
+ENV-10106,2024-10-29,San Miguel de Tucumán,Neuquén,RutaSur,Electrodomésticos,198.2,18791.52,1,2.0,Entregado,4.6
+ENV-10107,2024-08-23,Bahía Blanca,Salta,RutaSur,Insumos médicos,109.89,13469.68,5,8.0,Retrasado,
+ENV-10108,2024-02-10,Neuquén,Córdoba,NorteTrans,Alimentos envasados,17.17,3267.12,3,3.0,Entregado,2.3
+ENV-10109,2024-05-15,Mar del Plata,Rosario,TransParaná,Alimentos envasados,438.29,64077.48,7,8.0,Entregado,4.3
+ENV-10110,2024-10-29,La Plata,San Juan,LogiExpress,Autopartes,402.21,64887.53,6,6.0,Entregado,4.4
+ENV-10111,2025-01-09,Bahía Blanca,Neuquén,LogiExpress,Alimentos envasados,7.45,2912.53,1,1.0,Entregado,3.3
+ENV-10112,2024-04-20,Posadas,Neuquén,RutaSur,Material de construcción,117.29,12592.76,6,,Cancelado,
+ENV-10113,2024-03-05,San Juan,Corrientes,TransParaná,Electrónica,412.02,97913.68,6,,En tránsito,
+ENV-10114,2024-02-08,Córdoba,Mendoza,AndesCargo,Electrónica,58.5,8858.95,3,7.0,Retrasado,
+ENV-10115,2025-03-05,Salta,San Miguel de Tucumán,NorteTrans,Indumentaria,371.26,40990.6,5,,En tránsito,
+ENV-10116,2025-02-21,Posadas,Salta,PampaFlete,Autopartes,16.84,4016.41,3,,En tránsito,
+ENV-10117,2025-01-11,Posadas,San Miguel de Tucumán,AndesCargo,Indumentaria,179.66,27507.38,5,6.0,Entregado,4.8
+ENV-10118,2024-08-05,Posadas,Salta,AndesCargo,Material de construcción,319.93,79036.77,6,,En tránsito,
+ENV-10119,2024-07-29,Mendoza,Rosario,PampaFlete,Material de construcción,103.98,14809.92,1,2.0,Entregado,4.1
+ENV-10120,2024-10-10,Resistencia,Corrientes,AndesCargo,Insumos médicos,492.02,123812.28,7,,En tránsito,
+ENV-10121,2024-05-14,Córdoba,Bahía Blanca,AndesCargo,Electrodomésticos,179.44,40378.28,1,,En tránsito,
+ENV-10122,2024-05-09,Rosario,San Miguel de Tucumán,AndesCargo,Material de construcción,263.28,56127.2,6,6.0,Entregado,3.1
+ENV-10123,2024-08-14,Córdoba,Santa Fe,PampaFlete,Alimentos envasados,363.76,87444.54,5,4.0,Entregado,2.8
+ENV-10124,2025-02-15,Buenos Aires,Córdoba,LogiExpress,Indumentaria,54.43,12555.23,4,5.0,Entregado,2.3
+ENV-10125,2024-10-08,Rosario,Córdoba,TransParaná,Alimentos envasados,292.89,60342.47,5,6.0,Entregado,2.8
+ENV-10126,2024-04-27,Corrientes,Mar del Plata,AndesCargo,Autopartes,327.53,76951.51,7,,En tránsito,
+ENV-10127,2025-02-27,Mar del Plata,Santa Fe,TransParaná,Material de construcción,413.8,63477.1,3,,En tránsito,
+ENV-10128,2024-09-18,Mar del Plata,San Miguel de Tucumán,NorteTrans,Indumentaria,343.57,55914.18,3,2.0,Entregado,1.4
+ENV-10129,2025-01-16,Córdoba,Resistencia,NorteTrans,Material de construcción,278.41,51933.98,7,6.0,Entregado,3.7
+ENV-10130,2025-03-09,Mar del Plata,San Miguel de Tucumán,NorteTrans,Indumentaria,26.2,4658.22,7,8.0,Entregado,3.3
+ENV-10131,2025-05-08,Mendoza,Rosario,NorteTrans,Alimentos envasados,175.38,31402.45,2,1.0,Entregado,3.3
+ENV-10132,2024-01-27,Resistencia,Mar del Plata,PampaFlete,Alimentos envasados,414.82,52996.89,5,6.0,Entregado,4.7
+ENV-10133,2024-05-26,San Miguel de Tucumán,Buenos Aires,TransParaná,Electrodomésticos,200.69,22978.51,5,6.0,Entregado,1.4
+ENV-10134,2025-03-05,Santa Fe,Mendoza,LogiExpress,Indumentaria,170.78,26709.99,4,,Cancelado,
+ENV-10135,2024-06-10,San Juan,Buenos Aires,TransParaná,Electrónica,25.36,3988.3,7,8.0,Entregado,2.9
+ENV-10136,2024-08-08,Salta,Mar del Plata,RutaSur,Mobiliario,57.35,9987.56,7,8.0,Entregado,3.1
+ENV-10137,2025-02-08,La Plata,Buenos Aires,TransParaná,Insumos médicos,4.34,1597.67,5,6.0,Retrasado,
+ENV-10138,2024-12-01,Resistencia,La Plata,RutaSur,Autopartes,248.94,38963.4,1,1.0,Entregado,3.0
+ENV-10139,2024-03-14,Posadas,Neuquén,RutaSur,Indumentaria,430.95,38121.98,4,,Devuelto,
+ENV-10140,2025-03-15,Posadas,San Miguel de Tucumán,PampaFlete,Electrónica,202.51,39462.55,5,,Devuelto,
+ENV-10141,2025-04-16,Buenos Aires,Mar del Plata,TransParaná,Autopartes,459.92,46295.37,7,8.0,Entregado,2.7
+ENV-10142,2025-02-09,Mar del Plata,Corrientes,AndesCargo,Indumentaria,373.03,46341.21,7,7.0,Entregado,3.0
+ENV-10143,2024-07-17,Córdoba,Corrientes,PampaFlete,Insumos médicos,175.87,44832.07,7,7.0,Entregado,1.9
+ENV-10144,2024-06-26,Rosario,San Miguel de Tucumán,TransParaná,Mobiliario,380.23,73732.78,5,4.0,Entregado,2.9
+ENV-10145,2025-04-04,Corrientes,Posadas,PampaFlete,Material de construcción,321.67,80989.03,6,7.0,Entregado,1.6
+ENV-10146,2024-11-06,Córdoba,Santa Fe,LogiExpress,Mobiliario,295.91,42062.62,7,7.0,Entregado,2.8
+ENV-10147,2024-03-19,Buenos Aires,Mar del Plata,RutaSur,Electrodomésticos,307.7,52796.99,6,5.0,Entregado,2.8
+ENV-10148,2024-07-11,Resistencia,Corrientes,NorteTrans,Indumentaria,238.08,25806.98,3,4.0,Entregado,4.2
+ENV-10149,2024-03-27,Posadas,San Miguel de Tucumán,NorteTrans,Mobiliario,86.69,12180.67,5,6.0,Entregado,3.1
+ENV-10150,2025-01-16,Corrientes,Rosario,RutaSur,Electrodomésticos,194.01,43261.21,3,,Cancelado,
+ENV-10151,2024-12-08,Resistencia,Neuquén,NorteTrans,Insumos médicos,47.71,10529.3,1,1.0,Entregado,2.3
+ENV-10152,2024-12-24,Corrientes,Bahía Blanca,TransParaná,Indumentaria,349.39,53219.66,3,4.0,Entregado,2.2
+ENV-10153,2024-05-10,Mar del Plata,Bahía Blanca,RutaSur,Indumentaria,414.57,87445.68,6,7.0,Entregado,3.6
+ENV-10154,2024-01-19,Mar del Plata,Corrientes,RutaSur,Mobiliario,154.78,38764.47,3,,Devuelto,
+ENV-10155,2024-06-07,Mendoza,La Plata,TransParaná,Electrodomésticos,422.29,43471.21,1,1.0,Entregado,3.6
+ENV-10156,2024-05-14,San Juan,Resistencia,PampaFlete,Insumos médicos,77.55,10820.3,5,9.0,Retrasado,
+ENV-10157,2025-02-24,Bahía Blanca,Salta,AndesCargo,Mobiliario,484.81,91489.65,3,5.0,Retrasado,
+ENV-10158,2024-11-12,Mendoza,Corrientes,TransParaná,Mobiliario,452.04,53268.49,7,7.0,Entregado,2.8
+ENV-10159,2025-05-29,La Plata,Posadas,LogiExpress,Insumos médicos,483.15,108250.92,5,9.0,Retrasado,
+ENV-10160,2025-05-07,Posadas,La Plata,AndesCargo,Indumentaria,277.49,29653.43,7,7.0,Entregado,2.1
+ENV-10161,2025-04-05,Resistencia,Rosario,RutaSur,Mobiliario,415.61,42504.97,5,7.0,Retrasado,
+ENV-10162,2025-02-28,San Juan,San Miguel de Tucumán,AndesCargo,Material de construcción,251.25,33156.98,1,5.0,Retrasado,
+ENV-10163,2024-04-11,Mendoza,Buenos Aires,RutaSur,Alimentos envasados,325.16,70602.1,7,8.0,Entregado,4.7
+ENV-10164,2025-04-25,Salta,Resistencia,TransParaná,Insumos médicos,3.12,1431.43,4,5.0,Entregado,3.2
+ENV-10165,2025-03-09,Bahía Blanca,Corrientes,PampaFlete,Autopartes,388.2,47543.45,1,,En tránsito,
+ENV-10166,2025-04-13,Mar del Plata,Bahía Blanca,PampaFlete,Autopartes,418.43,70868.94,1,1.0,Entregado,3.9
+ENV-10167,2024-12-27,La Plata,Salta,AndesCargo,Material de construcción,208.58,40958.11,2,3.0,Entregado,1.3
+ENV-10168,2025-06-03,Santa Fe,Corrientes,PampaFlete,Material de construcción,195.53,33358.91,5,4.0,Entregado,2.0
+ENV-10169,2024-12-19,Buenos Aires,Mar del Plata,AndesCargo,Material de construcción,328.72,34045.34,2,3.0,Entregado,1.5
+ENV-10170,2024-06-28,San Miguel de Tucumán,Corrientes,RutaSur,Insumos médicos,490.42,80085.11,7,11.0,Retrasado,
+ENV-10171,2024-02-07,Córdoba,Resistencia,LogiExpress,Alimentos envasados,22.38,3154.07,3,2.0,Entregado,3.1
+ENV-10172,2024-09-16,Posadas,Santa Fe,LogiExpress,Material de construcción,95.96,15952.3,1,2.0,Entregado,2.1
+ENV-10173,2025-02-13,Resistencia,San Miguel de Tucumán,LogiExpress,Mobiliario,447.37,68129.36,6,6.0,Entregado,3.8
+ENV-10174,2024-09-30,San Miguel de Tucumán,Posadas,PampaFlete,Insumos médicos,363.68,35980.24,7,8.0,Retrasado,
+ENV-10175,2024-04-15,Santa Fe,La Plata,RutaSur,Electrónica,330.63,45684.2,1,1.0,Entregado,1.7
+ENV-10176,2024-02-13,Salta,San Miguel de Tucumán,LogiExpress,Electrodomésticos,307.62,49453.66,6,9.0,Retrasado,
+ENV-10177,2025-02-19,Córdoba,Bahía Blanca,NorteTrans,Insumos médicos,400.65,81208.97,3,4.0,Entregado,4.4
+ENV-10178,2024-02-05,Neuquén,Posadas,LogiExpress,Electrónica,34.08,8652.63,2,,Cancelado,
+ENV-10179,2024-06-06,Corrientes,Buenos Aires,PampaFlete,Insumos médicos,474.44,70367.58,6,6.0,Entregado,3.1
+ENV-10180,2024-10-12,Mar del Plata,San Miguel de Tucumán,NorteTrans,Indumentaria,13.44,3294.65,2,1.0,Entregado,2.0
+ENV-10181,2024-08-07,La Plata,Resistencia,LogiExpress,Insumos médicos,347.14,87704.53,5,5.0,Entregado,4.4
+ENV-10182,2025-03-31,Salta,Rosario,NorteTrans,Material de construcción,405.35,102068.6,1,,Cancelado,
+ENV-10183,2024-10-24,Bahía Blanca,Córdoba,PampaFlete,Insumos médicos,425.76,88399.28,3,,En tránsito,
+ENV-10184,2024-08-17,Resistencia,San Miguel de Tucumán,PampaFlete,Material de construcción,396.14,49368.97,1,1.0,Entregado,3.2
+ENV-10185,2024-05-12,San Miguel de Tucumán,Santa Fe,PampaFlete,Mobiliario,33.34,7216.23,5,6.0,Retrasado,
+ENV-10186,2024-03-16,Santa Fe,Mar del Plata,LogiExpress,Material de construcción,486.2,93612.79,2,,En tránsito,
+ENV-10187,2024-07-05,Rosario,San Juan,PampaFlete,Indumentaria,216.59,51498.43,7,6.0,Entregado,3.1
+ENV-10188,2024-11-26,La Plata,Rosario,TransParaná,Indumentaria,173.34,44330.89,6,5.0,Entregado,2.0
+ENV-10189,2024-05-08,Neuquén,Santa Fe,RutaSur,Insumos médicos,307.41,31577.81,6,6.0,Entregado,1.7
+ENV-10190,2024-12-11,Corrientes,Resistencia,PampaFlete,Alimentos envasados,21.08,5484.9,7,8.0,Entregado,3.6
+ENV-10191,2024-02-01,Resistencia,Corrientes,LogiExpress,Alimentos envasados,444.55,78899.97,4,,En tránsito,
+ENV-10192,2025-02-19,Salta,Mendoza,NorteTrans,Electrónica,227.05,45638.65,3,,Cancelado,
+ENV-10193,2024-12-14,Salta,Santa Fe,TransParaná,Material de construcción,156.63,33993.82,5,7.0,Retrasado,
+ENV-10194,2025-06-11,Mar del Plata,Rosario,RutaSur,Autopartes,159.9,26640.8,5,4.0,Entregado,1.6
+ENV-10195,2025-03-04,Buenos Aires,San Miguel de Tucumán,LogiExpress,Autopartes,406.83,99428.5,2,1.0,Entregado,4.1
+ENV-10196,2025-05-25,Salta,Corrientes,LogiExpress,Autopartes,12.08,4671.14,3,7.0,Retrasado,
+ENV-10197,2024-02-19,Mendoza,Neuquén,RutaSur,Mobiliario,141.04,28216.91,1,,En tránsito,
+ENV-10198,2024-04-20,La Plata,Corrientes,AndesCargo,Electrónica,67.4,9836.77,4,,En tránsito,
+ENV-10199,2024-02-22,San Miguel de Tucumán,Buenos Aires,LogiExpress,Electrónica,281.13,41037.68,5,,En tránsito,
+ENV-10200,2024-10-13,Santa Fe,Salta,PampaFlete,Electrónica,340.36,37041.06,7,12.0,Retrasado,
+ENV-10201,2025-01-09,San Miguel de Tucumán,Posadas,RutaSur,Electrodomésticos,99.93,18393.62,7,6.0,Entregado,1.2
+ENV-10202,2025-06-15,Bahía Blanca,San Miguel de Tucumán,LogiExpress,Material de construcción,303.33,52168.93,4,3.0,Entregado,1.7
+ENV-10203,2024-12-10,Corrientes,Resistencia,RutaSur,Alimentos envasados,414.23,72897.14,5,,En tránsito,
+ENV-10204,2025-01-12,Salta,San Juan,AndesCargo,Electrodomésticos,55.25,9601.55,3,4.0,Entregado,3.4
+ENV-10205,2024-08-21,La Plata,Bahía Blanca,PampaFlete,Electrónica,291.97,33893.51,6,5.0,Entregado,1.6
+ENV-10206,2024-04-22,Neuquén,Mendoza,AndesCargo,Autopartes,220.8,34915.74,2,1.0,Entregado,2.6
+ENV-10207,2024-03-04,Resistencia,Corrientes,LogiExpress,Mobiliario,259.58,48512.86,6,8.0,Retrasado,
+ENV-10208,2024-06-26,Santa Fe,Mar del Plata,RutaSur,Alimentos envasados,171.49,26477.81,4,5.0,Entregado,3.4
+ENV-10209,2024-11-01,Mendoza,La Plata,RutaSur,Mobiliario,385.7,79301.25,2,2.0,Entregado,2.3
+ENV-10210,2024-10-07,San Miguel de Tucumán,Corrientes,NorteTrans,Electrónica,286.95,52193.07,3,2.0,Entregado,4.3
+ENV-10211,2024-10-24,Resistencia,Posadas,TransParaná,Alimentos envasados,477.68,47442.06,1,4.0,Retrasado,
+ENV-10212,2024-07-25,Bahía Blanca,Salta,TransParaná,Indumentaria,135.93,25040.62,7,12.0,Retrasado,
+ENV-10213,2024-09-02,Corrientes,Resistencia,PampaFlete,Electrodomésticos,335.08,59151.3,2,1.0,Entregado,1.4
+ENV-10214,2024-04-12,San Miguel de Tucumán,Resistencia,LogiExpress,Electrónica,3.09,3359.05,6,8.0,Retrasado,
+ENV-10215,2024-07-23,Neuquén,Salta,LogiExpress,Indumentaria,160.92,33312.88,7,7.0,Entregado,3.6
+ENV-10216,2024-02-08,Mendoza,Corrientes,NorteTrans,Electrónica,441.18,51277.75,2,2.0,Entregado,4.2
+ENV-10217,2024-02-08,Rosario,Resistencia,RutaSur,Alimentos envasados,284.2,30877.61,1,4.0,Retrasado,
+ENV-10218,2025-06-20,Salta,Bahía Blanca,PampaFlete,Indumentaria,425.6,68892.27,4,6.0,Retrasado,
+ENV-10219,2025-04-14,San Miguel de Tucumán,Rosario,NorteTrans,Alimentos envasados,129.0,16744.89,6,,En tránsito,
+ENV-10220,2024-06-28,Corrientes,Bahía Blanca,TransParaná,Indumentaria,413.58,70031.91,5,9.0,Retrasado,
+ENV-10221,2024-11-27,Rosario,Mendoza,LogiExpress,Material de construcción,130.76,18080.64,2,1.0,Entregado,2.2
+ENV-10222,2024-09-24,Bahía Blanca,Corrientes,AndesCargo,Alimentos envasados,346.54,32178.62,6,6.0,Entregado,1.6
+ENV-10223,2024-11-14,Neuquén,Santa Fe,NorteTrans,Autopartes,319.54,78079.08,6,5.0,Entregado,1.9
+ENV-10224,2025-04-10,Rosario,Santa Fe,TransParaná,Autopartes,187.13,40082.6,6,7.0,Entregado,4.0
+ENV-10225,2024-03-24,Neuquén,Posadas,PampaFlete,Indumentaria,264.32,40195.3,5,5.0,Entregado,1.2
+ENV-10226,2024-06-02,Santa Fe,Corrientes,TransParaná,Autopartes,164.39,28483.42,2,,Devuelto,
+ENV-10227,2024-04-03,Bahía Blanca,Corrientes,LogiExpress,Mobiliario,404.44,65313.97,5,5.0,Entregado,3.3
+ENV-10228,2024-11-11,Santa Fe,Salta,NorteTrans,Autopartes,11.37,1908.98,6,,En tránsito,
+ENV-10229,2025-03-09,Corrientes,Córdoba,AndesCargo,Mobiliario,270.81,27174.38,3,4.0,Retrasado,
+ENV-10230,2024-07-03,Buenos Aires,San Miguel de Tucumán,LogiExpress,Electrónica,68.15,15207.61,7,,En tránsito,
+ENV-10231,2025-01-21,San Miguel de Tucumán,Salta,LogiExpress,Material de construcción,341.52,67592.47,4,3.0,Entregado,1.5
+ENV-10232,2024-05-10,Santa Fe,Mar del Plata,PampaFlete,Mobiliario,417.49,90013.98,6,5.0,Entregado,3.7
+ENV-10233,2025-01-23,Santa Fe,Mar del Plata,PampaFlete,Indumentaria,124.13,18424.22,7,6.0,Entregado,1.1
+ENV-10234,2024-01-17,Neuquén,Mar del Plata,PampaFlete,Electrodomésticos,34.11,7789.01,2,1.0,Entregado,2.0
+ENV-10235,2024-08-27,Buenos Aires,Salta,LogiExpress,Alimentos envasados,377.32,80816.07,5,7.0,Retrasado,
+ENV-10236,2024-11-22,Mendoza,San Juan,NorteTrans,Insumos médicos,386.38,85757.79,5,6.0,Entregado,4.9
+ENV-10237,2024-11-03,Santa Fe,Mendoza,LogiExpress,Insumos médicos,278.58,52644.96,3,2.0,Entregado,3.5
+ENV-10238,2024-02-18,Mar del Plata,Corrientes,LogiExpress,Insumos médicos,393.01,54276.8,3,7.0,Retrasado,
+ENV-10239,2025-04-29,La Plata,Salta,TransParaná,Electrodomésticos,150.72,32701.86,2,1.0,Entregado,3.2
+ENV-10240,2024-05-17,Mar del Plata,Corrientes,PampaFlete,Mobiliario,121.81,16072.2,4,,Cancelado,
+ENV-10241,2024-07-14,Posadas,San Miguel de Tucumán,AndesCargo,Indumentaria,134.6,28190.27,1,,Devuelto,
+ENV-10242,2024-08-10,Mendoza,Posadas,PampaFlete,Electrodomésticos,104.84,25811.03,4,,Cancelado,
+ENV-10243,2024-04-30,Mendoza,La Plata,NorteTrans,Electrónica,457.26,92914.17,6,6.0,Entregado,4.7
+ENV-10244,2025-01-24,Santa Fe,San Miguel de Tucumán,RutaSur,Mobiliario,324.54,44378.52,4,5.0,Entregado,2.9
+ENV-10245,2024-11-23,Resistencia,Bahía Blanca,LogiExpress,Autopartes,185.67,29825.16,2,,Cancelado,
+ENV-10246,2024-09-24,Bahía Blanca,Rosario,AndesCargo,Material de construcción,289.78,44634.41,5,6.0,Entregado,1.9
+ENV-10247,2025-05-26,Corrientes,San Juan,TransParaná,Mobiliario,327.48,65468.22,5,,Devuelto,
+ENV-10248,2025-05-17,Bahía Blanca,Neuquén,NorteTrans,Mobiliario,84.53,19109.44,4,,Devuelto,
+ENV-10249,2024-03-01,Rosario,Corrientes,NorteTrans,Electrodomésticos,17.39,6757.26,5,,En tránsito,
+ENV-10250,2024-05-20,Resistencia,Buenos Aires,LogiExpress,Mobiliario,116.1,23768.26,7,8.0,Entregado,2.5
+ENV-10251,2025-05-09,Corrientes,Bahía Blanca,NorteTrans,Electrodomésticos,8.36,2953.53,6,6.0,Entregado,3.1
+ENV-10252,2024-01-18,La Plata,Corrientes,RutaSur,Insumos médicos,406.67,81647.55,5,,En tránsito,
+ENV-10253,2024-06-01,Córdoba,Rosario,PampaFlete,Electrónica,310.08,39498.37,2,1.0,Entregado,1.3
+ENV-10254,2024-09-06,Mar del Plata,Santa Fe,PampaFlete,Electrodomésticos,150.34,33892.19,6,5.0,Entregado,1.4
+ENV-10255,2025-05-02,Mar del Plata,Salta,PampaFlete,Electrónica,5.22,2319.33,1,2.0,Entregado,3.6
+ENV-10256,2025-06-24,San Miguel de Tucumán,Neuquén,AndesCargo,Mobiliario,115.27,29113.57,1,,Cancelado,
+ENV-10257,2024-10-14,La Plata,Buenos Aires,AndesCargo,Electrodomésticos,329.23,39002.78,5,10.0,Retrasado,
+ENV-10258,2025-02-11,Mendoza,Neuquén,TransParaná,Electrónica,81.64,12455.29,1,1.0,Entregado,3.7
+ENV-10259,2024-05-23,Santa Fe,San Miguel de Tucumán,LogiExpress,Electrodomésticos,362.22,62750.93,7,8.0,Entregado,1.4
+ENV-10260,2024-12-14,Mendoza,San Juan,AndesCargo,Electrodomésticos,477.45,72828.89,5,6.0,Entregado,3.5
+ENV-10261,2024-08-21,Resistencia,Salta,LogiExpress,Electrónica,276.74,40765.81,3,,Devuelto,
+ENV-10262,2024-10-29,Córdoba,Posadas,PampaFlete,Insumos médicos,356.7,34396.26,7,6.0,Entregado,4.0
+ENV-10263,2024-04-03,San Miguel de Tucumán,Mar del Plata,AndesCargo,Indumentaria,222.65,47384.92,1,1.0,Entregado,1.7
+ENV-10264,2025-06-08,Salta,Corrientes,PampaFlete,Material de construcción,52.09,6846.35,4,,En tránsito,
+ENV-10265,2024-10-25,Posadas,Mar del Plata,AndesCargo,Autopartes,389.69,81092.99,4,8.0,Retrasado,
+ENV-10266,2025-01-24,Corrientes,Santa Fe,TransParaná,Insumos médicos,134.83,17803.42,2,4.0,Retrasado,
+ENV-10267,2024-11-02,Mar del Plata,La Plata,LogiExpress,Mobiliario,180.88,45807.11,4,5.0,Retrasado,
+ENV-10268,2025-04-13,Corrientes,Neuquén,TransParaná,Electrónica,152.68,38172.23,1,1.0,Entregado,4.2
+ENV-10269,2025-03-16,San Miguel de Tucumán,Santa Fe,RutaSur,Autopartes,487.13,51544.82,7,8.0,Entregado,2.9
+ENV-10270,2024-10-25,Rosario,Salta,RutaSur,Autopartes,347.63,58767.21,6,,En tránsito,
+ENV-10271,2025-02-06,San Miguel de Tucumán,Salta,RutaSur,Insumos médicos,57.39,12072.86,3,,En tránsito,
+ENV-10272,2024-01-28,Neuquén,Posadas,PampaFlete,Alimentos envasados,231.08,47909.75,6,,En tránsito,
+ENV-10273,2025-02-22,Posadas,Bahía Blanca,AndesCargo,Insumos médicos,249.9,48003.07,6,,Cancelado,
+ENV-10274,2024-03-16,Bahía Blanca,Mar del Plata,LogiExpress,Electrónica,239.88,37301.6,4,5.0,Entregado,3.2
+ENV-10275,2024-03-28,Resistencia,San Miguel de Tucumán,NorteTrans,Electrodomésticos,328.97,48288.93,1,1.0,Entregado,3.3
+ENV-10276,2025-02-13,Neuquén,Bahía Blanca,NorteTrans,Indumentaria,166.13,36542.5,7,,En tránsito,
+ENV-10277,2025-06-15,La Plata,Mendoza,PampaFlete,Mobiliario,343.99,41880.06,5,10.0,Retrasado,
+ENV-10278,2025-05-27,Resistencia,Neuquén,PampaFlete,Indumentaria,498.85,82087.74,2,5.0,Retrasado,
+ENV-10279,2024-05-25,Córdoba,San Juan,NorteTrans,Mobiliario,156.29,25618.24,3,,En tránsito,
+ENV-10280,2025-03-24,San Miguel de Tucumán,Santa Fe,AndesCargo,Indumentaria,348.53,48028.48,6,,En tránsito,
+ENV-10281,2024-04-21,Buenos Aires,San Juan,RutaSur,Insumos médicos,465.0,97525.68,6,5.0,Entregado,2.3
+ENV-10282,2025-02-18,Mar del Plata,Santa Fe,TransParaná,Autopartes,93.6,19436.04,6,5.0,Entregado,2.8
+ENV-10283,2024-08-07,Mar del Plata,Salta,AndesCargo,Indumentaria,376.29,82493.49,2,2.0,Entregado,4.2
+ENV-10284,2024-11-29,Santa Fe,Rosario,RutaSur,Material de construcción,57.42,12864.29,2,2.0,Entregado,3.4
+ENV-10285,2024-04-26,Corrientes,Mar del Plata,PampaFlete,Alimentos envasados,422.84,80739.3,3,3.0,Entregado,4.7
+ENV-10286,2024-05-17,Corrientes,Córdoba,NorteTrans,Insumos médicos,119.67,13386.06,3,2.0,Entregado,3.0
+ENV-10287,2025-01-27,Mar del Plata,Neuquén,TransParaná,Insumos médicos,243.59,44538.14,4,3.0,Entregado,3.2
+ENV-10288,2024-07-10,Salta,La Plata,TransParaná,Mobiliario,309.9,73269.91,3,3.0,Entregado,1.5
+ENV-10289,2025-06-01,Posadas,Mar del Plata,PampaFlete,Mobiliario,204.86,35789.1,6,6.0,Entregado,3.0
+ENV-10290,2024-08-13,Córdoba,Neuquén,AndesCargo,Mobiliario,137.79,24536.83,3,2.0,Entregado,3.3
+ENV-10291,2025-06-07,Resistencia,Posadas,LogiExpress,Material de construcción,57.55,14745.53,1,2.0,Entregado,3.2
+ENV-10292,2025-03-27,Resistencia,Buenos Aires,NorteTrans,Autopartes,109.66,19038.59,5,,En tránsito,
+ENV-10293,2025-04-05,La Plata,San Juan,AndesCargo,Indumentaria,431.17,43532.58,3,3.0,Entregado,4.1
+ENV-10294,2024-12-25,Mendoza,La Plata,NorteTrans,Autopartes,305.33,48691.26,7,8.0,Entregado,4.3
+ENV-10295,2024-12-25,Resistencia,Buenos Aires,PampaFlete,Alimentos envasados,298.63,35385.93,5,5.0,Entregado,2.2
+ENV-10296,2024-04-07,La Plata,San Juan,PampaFlete,Insumos médicos,459.42,116935.78,2,6.0,Retrasado,
+ENV-10297,2024-09-12,Bahía Blanca,San Juan,TransParaná,Electrónica,161.39,22312.08,2,3.0,Entregado,3.0
+ENV-10298,2025-02-28,Corrientes,Bahía Blanca,RutaSur,Electrónica,38.22,10642.64,4,8.0,Retrasado,
+ENV-10299,2025-01-12,Santa Fe,Resistencia,RutaSur,Indumentaria,163.98,15622.68,4,4.0,Entregado,3.9
+ENV-10300,2025-01-01,Salta,Bahía Blanca,NorteTrans,Autopartes,397.94,61660.92,7,6.0,Entregado,3.0
+ENV-10301,2024-12-11,San Miguel de Tucumán,San Juan,RutaSur,Electrodomésticos,65.73,17254.21,5,6.0,Entregado,1.2
+ENV-10302,2024-01-17,Neuquén,Posadas,LogiExpress,Autopartes,220.92,20594.06,1,1.0,Entregado,5.0
+ENV-10303,2024-11-05,San Juan,Rosario,NorteTrans,Insumos médicos,47.12,7362.88,2,5.0,Retrasado,
+ENV-10304,2024-11-08,Buenos Aires,Salta,NorteTrans,Autopartes,214.9,21261.74,6,8.0,Retrasado,
+ENV-10305,2024-08-19,Salta,Córdoba,TransParaná,Indumentaria,340.15,29988.02,5,,Devuelto,
+ENV-10306,2024-05-15,Posadas,Mar del Plata,NorteTrans,Indumentaria,114.86,13447.99,4,3.0,Entregado,2.3
+ENV-10307,2025-01-26,San Juan,La Plata,TransParaná,Electrodomésticos,320.97,63296.55,7,6.0,Entregado,3.4
+ENV-10308,2024-08-06,Rosario,Santa Fe,RutaSur,Mobiliario,374.26,90508.52,6,,En tránsito,
+ENV-10309,2024-04-12,Posadas,Mendoza,AndesCargo,Material de construcción,294.99,45765.87,2,1.0,Entregado,4.2
+ENV-10310,2024-03-27,Mendoza,San Miguel de Tucumán,NorteTrans,Electrodomésticos,300.7,62134.28,2,3.0,Entregado,4.4
+ENV-10311,2025-06-14,Neuquén,La Plata,TransParaná,Autopartes,94.73,16002.62,5,6.0,Entregado,3.0
+ENV-10312,2024-03-13,Córdoba,La Plata,LogiExpress,Electrónica,493.45,118649.61,5,4.0,Entregado,2.5
+ENV-10313,2024-03-15,Neuquén,Rosario,LogiExpress,Electrodomésticos,293.89,25239.69,1,,Devuelto,
+ENV-10314,2024-10-20,Resistencia,Mar del Plata,PampaFlete,Electrónica,356.46,76561.22,6,,En tránsito,
+ENV-10315,2024-06-05,Córdoba,Bahía Blanca,PampaFlete,Insumos médicos,155.3,26930.95,3,4.0,Retrasado,
+ENV-10316,2024-03-08,Santa Fe,San Miguel de Tucumán,LogiExpress,Autopartes,219.02,54117.56,3,4.0,Entregado,1.3
+ENV-10317,2024-02-26,Mar del Plata,Córdoba,LogiExpress,Insumos médicos,370.98,77187.8,3,4.0,Entregado,3.8
+ENV-10318,2025-06-19,Rosario,Santa Fe,RutaSur,Alimentos envasados,129.99,20991.32,5,6.0,Entregado,3.9
+ENV-10319,2024-12-09,Córdoba,Posadas,AndesCargo,Indumentaria,136.35,14669.33,7,7.0,Entregado,3.0
+ENV-10320,2025-05-26,Santa Fe,San Miguel de Tucumán,AndesCargo,Indumentaria,83.86,11384.76,7,8.0,Entregado,1.9
+ENV-10321,2024-01-13,Santa Fe,Buenos Aires,AndesCargo,Electrodomésticos,236.15,35142.11,2,3.0,Retrasado,
+ENV-10322,2025-03-05,Santa Fe,Posadas,NorteTrans,Indumentaria,124.51,30646.26,2,5.0,Retrasado,
+ENV-10323,2025-05-29,Corrientes,San Miguel de Tucumán,AndesCargo,Electrónica,90.08,22477.25,6,5.0,Entregado,1.3
+ENV-10324,2024-11-14,Salta,San Juan,RutaSur,Alimentos envasados,43.65,8303.58,3,,Devuelto,
+ENV-10325,2024-09-05,Corrientes,Posadas,RutaSur,Autopartes,296.05,50945.64,4,7.0,Retrasado,
+ENV-10326,2024-06-03,Bahía Blanca,Santa Fe,TransParaná,Electrodomésticos,12.44,4230.31,1,1.0,Entregado,4.8
+ENV-10327,2025-01-20,Buenos Aires,Posadas,NorteTrans,Autopartes,363.74,37351.51,7,8.0,Entregado,2.7
+ENV-10328,2024-10-13,Buenos Aires,Mendoza,NorteTrans,Material de construcción,460.68,108925.4,1,1.0,Entregado,2.8
+ENV-10329,2024-04-07,Bahía Blanca,Córdoba,PampaFlete,Electrodomésticos,318.79,48854.53,5,4.0,Entregado,2.7
+ENV-10330,2024-09-24,Rosario,La Plata,RutaSur,Material de construcción,463.06,70557.86,7,7.0,Entregado,2.3
+ENV-10331,2024-07-26,La Plata,Mendoza,AndesCargo,Material de construcción,54.93,7004.96,2,7.0,Retrasado,
+ENV-10332,2025-01-01,Mar del Plata,Córdoba,PampaFlete,Indumentaria,226.23,38549.5,7,6.0,Entregado,1.6
+ENV-10333,2024-02-11,Neuquén,La Plata,NorteTrans,Electrónica,74.59,17905.89,2,2.0,Entregado,3.1
+ENV-10334,2024-06-27,Neuquén,La Plata,RutaSur,Indumentaria,427.37,76456.56,1,1.0,Entregado,2.8
+ENV-10335,2024-05-04,Resistencia,Posadas,TransParaná,Electrónica,415.27,103413.61,1,1.0,Entregado,2.5
+ENV-10336,2024-09-22,Neuquén,Bahía Blanca,AndesCargo,Mobiliario,37.96,10466.06,7,,En tránsito,
+ENV-10337,2024-12-05,Resistencia,Rosario,AndesCargo,Electrónica,471.17,44559.95,1,2.0,Retrasado,
+ENV-10338,2025-05-23,Posadas,Bahía Blanca,LogiExpress,Insumos médicos,341.76,38417.55,1,1.0,Entregado,2.1
+ENV-10339,2024-09-08,Salta,Rosario,AndesCargo,Indumentaria,249.7,59146.65,6,6.0,Entregado,2.1
+ENV-10340,2025-06-22,Rosario,Salta,TransParaná,Electrónica,497.05,86251.0,2,3.0,Entregado,4.1
+ENV-10341,2025-05-11,San Miguel de Tucumán,Santa Fe,PampaFlete,Material de construcción,251.45,37667.48,3,4.0,Entregado,3.4
+ENV-10342,2024-02-29,Buenos Aires,Posadas,RutaSur,Insumos médicos,264.95,58734.74,7,7.0,Entregado,1.4
+ENV-10343,2024-02-27,Neuquén,Mendoza,RutaSur,Insumos médicos,288.06,72637.14,7,6.0,Entregado,1.7
+ENV-10344,2025-01-02,Corrientes,San Miguel de Tucumán,NorteTrans,Insumos médicos,351.87,51105.62,5,4.0,Entregado,3.3
+ENV-10345,2024-11-12,Mendoza,San Juan,LogiExpress,Electrodomésticos,19.46,3746.77,2,2.0,Entregado,3.1
+ENV-10346,2024-07-25,Buenos Aires,Mar del Plata,PampaFlete,Material de construcción,170.71,21312.87,7,9.0,Retrasado,
+ENV-10347,2024-05-25,Buenos Aires,Córdoba,TransParaná,Material de construcción,423.32,98704.56,7,6.0,Entregado,3.8
+ENV-10348,2024-04-13,Neuquén,Mar del Plata,PampaFlete,Electrónica,161.64,42077.56,3,3.0,Entregado,4.2
+ENV-10349,2024-06-27,Salta,Bahía Blanca,RutaSur,Autopartes,346.93,85003.41,6,11.0,Retrasado,
+ENV-10350,2025-01-22,Neuquén,Corrientes,TransParaná,Electrónica,344.4,37330.07,3,4.0,Entregado,4.4
+ENV-10351,2024-07-05,Resistencia,Corrientes,AndesCargo,Indumentaria,159.45,36708.38,5,,En tránsito,
+ENV-10352,2024-12-05,San Juan,Salta,TransParaná,Indumentaria,119.38,30407.12,6,7.0,Retrasado,
+ENV-10353,2024-12-09,Posadas,Bahía Blanca,NorteTrans,Alimentos envasados,132.97,16947.93,4,3.0,Entregado,4.1
+ENV-10354,2025-01-30,Bahía Blanca,Buenos Aires,AndesCargo,Electrónica,210.12,24286.32,4,5.0,Entregado,2.4
+ENV-10355,2024-08-18,Mar del Plata,Córdoba,LogiExpress,Material de construcción,37.32,9588.73,2,6.0,Retrasado,
+ENV-10356,2024-12-16,La Plata,Córdoba,AndesCargo,Indumentaria,80.87,10355.31,2,2.0,Entregado,2.4
+ENV-10357,2024-02-01,Corrientes,Salta,NorteTrans,Indumentaria,82.92,20068.68,4,5.0,Entregado,2.3
+ENV-10358,2024-09-28,Mendoza,Salta,NorteTrans,Mobiliario,141.12,17612.57,6,,Cancelado,
+ENV-10359,2024-01-04,Rosario,Buenos Aires,RutaSur,Autopartes,147.63,30425.73,4,3.0,Entregado,1.4
+ENV-10360,2024-10-25,Mendoza,Rosario,NorteTrans,Mobiliario,421.96,57369.64,1,1.0,Entregado,4.6
+ENV-10361,2025-01-31,La Plata,Córdoba,NorteTrans,Alimentos envasados,442.8,64845.52,2,5.0,Retrasado,
+ENV-10362,2024-08-19,Salta,Santa Fe,RutaSur,Indumentaria,282.34,32082.32,7,7.0,Entregado,1.3
+ENV-10363,2025-02-27,San Miguel de Tucumán,Posadas,PampaFlete,Electrónica,114.14,11782.28,7,8.0,Entregado,4.9
+ENV-10364,2024-08-29,Neuquén,San Juan,LogiExpress,Electrodomésticos,149.78,24670.0,4,,Cancelado,
+ENV-10365,2024-05-30,Santa Fe,Neuquén,PampaFlete,Autopartes,86.85,24412.11,1,1.0,Entregado,1.5
+ENV-10366,2025-03-21,Mar del Plata,Córdoba,NorteTrans,Alimentos envasados,498.64,95645.68,2,,Devuelto,
+ENV-10367,2024-03-30,San Miguel de Tucumán,Resistencia,AndesCargo,Mobiliario,278.4,51041.18,4,,Cancelado,
+ENV-10368,2025-06-19,San Juan,Posadas,AndesCargo,Indumentaria,56.7,7894.89,7,7.0,Entregado,4.7
+ENV-10369,2024-10-19,Corrientes,Posadas,AndesCargo,Mobiliario,440.13,102056.58,7,8.0,Entregado,3.3
+ENV-10370,2024-10-09,Salta,Buenos Aires,TransParaná,Electrónica,309.31,62048.08,4,3.0,Entregado,4.6
+ENV-10371,2024-02-20,San Miguel de Tucumán,Resistencia,TransParaná,Alimentos envasados,460.46,107605.38,6,6.0,Entregado,2.2
+ENV-10372,2024-04-10,Posadas,Salta,NorteTrans,Material de construcción,67.63,18218.87,7,6.0,Entregado,2.1
+ENV-10373,2024-04-01,Mar del Plata,Neuquén,NorteTrans,Material de construcción,106.09,25700.1,2,6.0,Retrasado,
+ENV-10374,2024-06-11,Posadas,Buenos Aires,PampaFlete,Electrodomésticos,354.93,55185.18,1,1.0,Entregado,1.7
+ENV-10375,2024-02-29,San Juan,Posadas,TransParaná,Alimentos envasados,228.5,56202.5,2,1.0,Entregado,2.5
+ENV-10376,2024-05-06,Salta,Corrientes,LogiExpress,Insumos médicos,15.77,4245.26,6,,En tránsito,
+ENV-10377,2024-12-24,Posadas,Salta,PampaFlete,Indumentaria,418.91,54510.36,3,2.0,Entregado,2.1
+ENV-10378,2024-08-07,Mar del Plata,Buenos Aires,TransParaná,Electrónica,111.06,14151.79,7,,En tránsito,
+ENV-10379,2024-01-10,Santa Fe,Buenos Aires,NorteTrans,Alimentos envasados,323.86,59526.55,4,3.0,Entregado,3.4
+ENV-10380,2024-10-08,La Plata,Resistencia,NorteTrans,Alimentos envasados,425.87,68345.62,4,4.0,Entregado,3.7
+ENV-10381,2024-04-14,Posadas,Corrientes,LogiExpress,Alimentos envasados,499.71,124678.86,1,6.0,Retrasado,
+ENV-10382,2025-05-08,La Plata,Bahía Blanca,AndesCargo,Alimentos envasados,494.19,96006.77,1,4.0,Retrasado,
+ENV-10383,2024-11-01,Neuquén,Resistencia,NorteTrans,Electrónica,75.39,18590.97,2,,En tránsito,
+ENV-10384,2024-05-23,Neuquén,San Miguel de Tucumán,NorteTrans,Electrónica,327.87,82975.0,6,7.0,Retrasado,
+ENV-10385,2024-02-06,Mar del Plata,Salta,NorteTrans,Autopartes,354.18,63752.21,5,,En tránsito,
+ENV-10386,2025-05-02,Neuquén,Santa Fe,NorteTrans,Insumos médicos,253.9,59404.43,6,6.0,Entregado,2.2
+ENV-10387,2024-09-21,Salta,Rosario,NorteTrans,Material de construcción,381.58,44601.07,6,7.0,Entregado,3.6
+ENV-10388,2024-11-10,Mendoza,Mar del Plata,TransParaná,Indumentaria,186.16,35083.87,4,7.0,Retrasado,
+ENV-10389,2024-03-13,Salta,Buenos Aires,NorteTrans,Electrónica,444.77,76091.89,4,,En tránsito,
+ENV-10390,2024-02-25,Santa Fe,La Plata,LogiExpress,Electrónica,427.19,45151.72,7,,Devuelto,
+ENV-10391,2024-11-19,Corrientes,Salta,TransParaná,Insumos médicos,90.59,9823.29,7,8.0,Entregado,2.3
+ENV-10392,2024-10-07,Buenos Aires,Córdoba,LogiExpress,Indumentaria,288.35,33297.44,2,1.0,Entregado,1.5
+ENV-10393,2025-02-17,Mar del Plata,Bahía Blanca,LogiExpress,Autopartes,482.68,70661.97,4,,En tránsito,
+ENV-10394,2024-11-25,Bahía Blanca,San Miguel de Tucumán,AndesCargo,Autopartes,95.69,20730.78,7,8.0,Entregado,1.9
+ENV-10395,2024-05-12,San Juan,San Miguel de Tucumán,RutaSur,Electrodomésticos,192.08,35506.17,1,,Cancelado,
+ENV-10396,2025-06-16,La Plata,San Miguel de Tucumán,LogiExpress,Insumos médicos,262.3,42538.52,5,,En tránsito,
+ENV-10397,2024-07-11,San Miguel de Tucumán,Santa Fe,RutaSur,Autopartes,10.05,4149.45,2,2.0,Entregado,3.9
+ENV-10398,2024-05-06,Corrientes,Santa Fe,TransParaná,Electrodomésticos,187.91,37915.79,3,4.0,Retrasado,
+ENV-10399,2024-04-20,Corrientes,Buenos Aires,NorteTrans,Indumentaria,24.59,4062.02,6,7.0,Retrasado,
+ENV-10400,2024-06-05,Santa Fe,La Plata,LogiExpress,Indumentaria,343.03,29537.17,2,3.0,Entregado,3.6
+ENV-10401,2024-05-20,La Plata,Neuquén,PampaFlete,Indumentaria,415.41,42938.73,4,,Cancelado,
+ENV-10402,2025-05-24,La Plata,Córdoba,AndesCargo,Autopartes,100.27,14312.43,2,3.0,Entregado,2.4
+ENV-10403,2024-02-10,Mar del Plata,La Plata,TransParaná,Material de construcción,248.43,31478.77,5,,En tránsito,
+ENV-10404,2024-04-01,Mendoza,Buenos Aires,AndesCargo,Indumentaria,334.68,35985.27,1,2.0,Entregado,3.9
+ENV-10405,2024-08-24,Córdoba,San Miguel de Tucumán,NorteTrans,Indumentaria,494.34,66084.95,4,,En tránsito,
+ENV-10406,2024-10-24,Posadas,Rosario,AndesCargo,Electrodomésticos,156.7,32947.47,3,4.0,Entregado,1.0
+ENV-10407,2024-06-23,Rosario,Bahía Blanca,NorteTrans,Indumentaria,447.32,109585.56,3,3.0,Entregado,2.5
+ENV-10408,2025-02-14,San Miguel de Tucumán,Rosario,AndesCargo,Mobiliario,481.17,62193.54,4,,Cancelado,
+ENV-10409,2024-06-19,Resistencia,Mar del Plata,NorteTrans,Insumos médicos,348.24,34187.28,1,1.0,Entregado,1.4
+ENV-10410,2025-03-24,San Juan,Corrientes,LogiExpress,Insumos médicos,190.19,27381.57,2,3.0,Entregado,2.9
+ENV-10411,2025-03-27,Salta,Córdoba,LogiExpress,Autopartes,32.14,6680.75,1,,Devuelto,
+ENV-10412,2025-06-15,Neuquén,San Juan,RutaSur,Autopartes,344.28,65308.57,5,,Devuelto,
+ENV-10413,2025-01-29,Salta,San Miguel de Tucumán,NorteTrans,Insumos médicos,446.08,82694.99,2,3.0,Entregado,3.0
+ENV-10414,2024-06-18,Salta,San Juan,LogiExpress,Autopartes,160.66,23085.66,1,5.0,Retrasado,
+ENV-10415,2025-02-16,Santa Fe,Bahía Blanca,LogiExpress,Indumentaria,39.88,8134.41,7,6.0,Entregado,4.4
+ENV-10416,2025-05-24,Salta,San Miguel de Tucumán,AndesCargo,Electrodomésticos,9.38,1983.3,6,7.0,Entregado,4.3
+ENV-10417,2024-11-07,Resistencia,Corrientes,PampaFlete,Material de construcción,103.82,23032.61,5,6.0,Entregado,4.3
+ENV-10418,2024-12-05,Posadas,Mendoza,LogiExpress,Mobiliario,300.18,61994.13,5,10.0,Retrasado,
+ENV-10419,2024-08-15,Córdoba,Rosario,NorteTrans,Material de construcción,177.89,35893.72,1,4.0,Retrasado,
+ENV-10420,2024-06-17,Bahía Blanca,Córdoba,AndesCargo,Indumentaria,70.65,16565.7,4,,En tránsito,
+ENV-10421,2024-07-11,La Plata,Neuquén,TransParaná,Autopartes,465.14,69921.63,1,,En tránsito,
+ENV-10422,2025-02-28,Bahía Blanca,San Miguel de Tucumán,AndesCargo,Mobiliario,418.81,77857.16,1,2.0,Entregado,2.8
+ENV-10423,2025-05-25,Corrientes,Santa Fe,TransParaná,Mobiliario,368.24,65673.64,1,2.0,Entregado,4.7
+ENV-10424,2024-06-26,Resistencia,Rosario,NorteTrans,Material de construcción,52.23,12032.0,6,5.0,Entregado,3.0
+ENV-10425,2024-09-11,Mar del Plata,Salta,PampaFlete,Insumos médicos,481.81,119667.65,3,3.0,Entregado,1.6
+ENV-10426,2025-06-08,Corrientes,Resistencia,NorteTrans,Autopartes,274.13,38901.35,3,4.0,Entregado,1.8
+ENV-10427,2024-12-19,Corrientes,Resistencia,RutaSur,Insumos médicos,66.77,16343.19,6,,En tránsito,
+ENV-10428,2024-11-26,Santa Fe,Corrientes,NorteTrans,Electrónica,380.51,68769.87,6,5.0,Entregado,3.7
+ENV-10429,2024-10-19,San Juan,Posadas,PampaFlete,Insumos médicos,404.25,68826.49,7,7.0,Entregado,1.2
+ENV-10430,2024-06-13,Buenos Aires,La Plata,RutaSur,Alimentos envasados,125.66,30210.33,3,4.0,Entregado,1.8
+ENV-10431,2025-04-08,Santa Fe,Buenos Aires,RutaSur,Electrónica,434.08,91958.32,1,6.0,Retrasado,
+ENV-10432,2024-10-21,Mendoza,Corrientes,NorteTrans,Material de construcción,23.97,5013.93,6,7.0,Entregado,4.9
+ENV-10433,2024-09-14,Buenos Aires,Córdoba,NorteTrans,Autopartes,434.49,99922.15,2,3.0,Entregado,4.6
+ENV-10434,2025-01-11,Bahía Blanca,Resistencia,NorteTrans,Autopartes,273.53,52380.32,7,8.0,Entregado,2.2
+ENV-10435,2024-07-10,Rosario,Bahía Blanca,AndesCargo,Alimentos envasados,60.12,6422.68,2,7.0,Retrasado,
+ENV-10436,2024-09-18,Rosario,Mendoza,PampaFlete,Material de construcción,233.43,56476.94,1,1.0,Entregado,3.4
+ENV-10437,2024-11-04,Resistencia,Neuquén,PampaFlete,Material de construcción,395.06,69235.87,4,,En tránsito,
+ENV-10438,2025-06-17,Santa Fe,Mendoza,TransParaná,Material de construcción,80.11,15313.39,1,6.0,Retrasado,
+ENV-10439,2024-12-05,Mendoza,La Plata,NorteTrans,Mobiliario,147.14,37587.72,3,3.0,Entregado,5.0
+ENV-10440,2024-01-10,Posadas,Resistencia,NorteTrans,Autopartes,173.33,23054.18,1,2.0,Entregado,4.8
+ENV-10441,2024-04-26,Neuquén,San Miguel de Tucumán,LogiExpress,Material de construcción,128.67,26691.53,4,,Devuelto,
+ENV-10442,2025-04-01,Santa Fe,Posadas,PampaFlete,Indumentaria,148.57,29641.96,4,3.0,Entregado,4.8
+ENV-10443,2024-01-08,Rosario,Posadas,PampaFlete,Electrónica,105.79,20817.52,6,5.0,Entregado,4.3
+ENV-10444,2025-03-21,Mendoza,Corrientes,NorteTrans,Electrodomésticos,408.47,39900.75,6,,En tránsito,
+ENV-10445,2024-02-08,Salta,Resistencia,RutaSur,Indumentaria,37.09,5219.26,1,,Cancelado,
+ENV-10446,2024-09-21,Corrientes,San Juan,TransParaná,Electrodomésticos,194.32,37947.01,4,,Devuelto,
+ENV-10447,2024-01-07,Mar del Plata,Bahía Blanca,AndesCargo,Indumentaria,32.09,7250.38,6,11.0,Retrasado,
+ENV-10448,2024-10-23,San Miguel de Tucumán,Corrientes,AndesCargo,Mobiliario,151.02,16715.67,7,8.0,Entregado,2.5
+ENV-10449,2025-04-30,Posadas,Neuquén,AndesCargo,Alimentos envasados,110.32,25322.45,2,3.0,Entregado,4.8
+ENV-10450,2025-01-17,Rosario,San Miguel de Tucumán,NorteTrans,Electrodomésticos,276.99,49104.58,1,,En tránsito,
+ENV-10451,2024-03-28,Corrientes,Neuquén,LogiExpress,Electrónica,374.27,88790.18,3,2.0,Entregado,4.6
+ENV-10452,2024-06-13,Posadas,Santa Fe,TransParaná,Electrodomésticos,308.63,38737.58,2,1.0,Entregado,4.4
+ENV-10453,2024-03-15,San Juan,Santa Fe,LogiExpress,Mobiliario,336.01,42194.05,3,,Cancelado,
+ENV-10454,2024-08-28,San Miguel de Tucumán,Mar del Plata,TransParaná,Mobiliario,309.95,73519.06,1,1.0,Entregado,2.3
+ENV-10455,2024-06-05,Neuquén,La Plata,NorteTrans,Electrodomésticos,182.56,25993.03,5,6.0,Entregado,2.3
+ENV-10456,2025-03-22,Resistencia,Mendoza,NorteTrans,Mobiliario,67.59,16523.99,3,3.0,Entregado,2.8
+ENV-10457,2024-04-21,Resistencia,La Plata,LogiExpress,Insumos médicos,303.51,70361.32,2,3.0,Entregado,4.6
+ENV-10458,2024-03-19,Mendoza,San Miguel de Tucumán,NorteTrans,Electrónica,446.11,102199.46,6,5.0,Entregado,4.1
+ENV-10459,2024-09-23,Mendoza,Buenos Aires,PampaFlete,Autopartes,236.32,51463.23,5,6.0,Entregado,4.6
+ENV-10460,2024-05-17,Corrientes,Resistencia,RutaSur,Autopartes,255.45,39422.41,4,5.0,Entregado,4.4
+ENV-10461,2024-06-18,Resistencia,Corrientes,NorteTrans,Insumos médicos,70.62,9477.02,7,12.0,Retrasado,
+ENV-10462,2025-01-02,Bahía Blanca,Resistencia,LogiExpress,Autopartes,380.86,46634.62,1,3.0,Retrasado,
+ENV-10463,2025-06-14,Buenos Aires,Bahía Blanca,TransParaná,Electrodomésticos,194.35,48578.9,7,7.0,Entregado,4.9
+ENV-10464,2025-06-17,San Miguel de Tucumán,Córdoba,NorteTrans,Insumos médicos,414.91,93238.56,6,,Devuelto,
+ENV-10465,2025-01-09,Mar del Plata,Bahía Blanca,LogiExpress,Autopartes,449.16,43005.22,5,6.0,Entregado,3.1
+ENV-10466,2025-05-13,San Miguel de Tucumán,San Juan,RutaSur,Mobiliario,443.64,38693.88,7,7.0,Entregado,1.7
+ENV-10467,2024-10-14,Córdoba,Corrientes,NorteTrans,Indumentaria,75.55,10070.07,2,,En tránsito,
+ENV-10468,2024-12-04,Neuquén,Mendoza,LogiExpress,Insumos médicos,241.02,39927.02,6,5.0,Entregado,3.6
+ENV-10469,2024-02-14,Mar del Plata,Buenos Aires,TransParaná,Electrodomésticos,286.96,32891.05,2,,Devuelto,
+ENV-10470,2024-02-27,San Juan,Corrientes,TransParaná,Electrodomésticos,461.26,78926.41,2,2.0,Entregado,4.5
+ENV-10471,2024-03-28,Bahía Blanca,Neuquén,RutaSur,Insumos médicos,224.88,58612.08,2,,Devuelto,
+ENV-10472,2024-05-26,Mendoza,San Juan,LogiExpress,Alimentos envasados,410.32,47661.94,7,8.0,Entregado,1.7
+ENV-10473,2024-03-11,Neuquén,San Miguel de Tucumán,LogiExpress,Electrónica,189.42,19952.46,2,,En tránsito,
+ENV-10474,2024-04-08,Posadas,Rosario,PampaFlete,Indumentaria,450.85,84734.81,2,2.0,Entregado,1.4
+ENV-10475,2024-01-02,Neuquén,Rosario,PampaFlete,Electrodomésticos,339.44,53606.35,7,,Devuelto,
+ENV-10476,2024-08-22,Bahía Blanca,Santa Fe,LogiExpress,Indumentaria,394.88,59155.27,7,7.0,Entregado,2.7
+ENV-10477,2024-03-26,La Plata,Santa Fe,TransParaná,Electrodomésticos,438.44,66506.15,3,4.0,Entregado,3.3
+ENV-10478,2025-01-19,Córdoba,Corrientes,AndesCargo,Indumentaria,103.11,23869.02,6,,Devuelto,
+ENV-10479,2024-09-16,Rosario,Salta,NorteTrans,Electrónica,212.07,31336.67,3,4.0,Entregado,4.0
+ENV-10480,2025-05-09,Mar del Plata,Corrientes,PampaFlete,Material de construcción,279.77,48360.94,2,5.0,Retrasado,
+ENV-10481,2024-05-21,Resistencia,Bahía Blanca,LogiExpress,Insumos médicos,374.03,60567.46,7,8.0,Retrasado,
+ENV-10482,2025-02-14,Córdoba,La Plata,PampaFlete,Electrodomésticos,400.53,76062.86,7,7.0,Entregado,1.6
+ENV-10483,2024-05-28,Neuquén,Buenos Aires,AndesCargo,Indumentaria,217.97,20866.52,4,9.0,Retrasado,
+ENV-10484,2025-01-28,Corrientes,Buenos Aires,NorteTrans,Electrodomésticos,328.26,45155.81,4,5.0,Entregado,4.8
+ENV-10485,2025-05-21,Posadas,Rosario,NorteTrans,Alimentos envasados,5.85,4140.79,4,,Cancelado,
+ENV-10486,2025-06-06,Mendoza,Buenos Aires,PampaFlete,Autopartes,116.22,13236.29,5,6.0,Entregado,3.6
+ENV-10487,2025-02-13,Rosario,Córdoba,RutaSur,Indumentaria,197.87,37338.46,3,4.0,Entregado,4.7
+ENV-10488,2024-12-22,Santa Fe,La Plata,NorteTrans,Autopartes,481.66,63189.78,3,,Devuelto,
+ENV-10489,2024-01-05,Salta,Mar del Plata,PampaFlete,Alimentos envasados,87.93,16498.27,3,,En tránsito,
+ENV-10490,2024-09-20,San Miguel de Tucumán,Córdoba,PampaFlete,Mobiliario,125.45,20921.41,5,6.0,Entregado,4.1
+ENV-10491,2025-04-16,Resistencia,San Miguel de Tucumán,LogiExpress,Autopartes,241.24,31329.28,5,6.0,Retrasado,
+ENV-10492,2024-11-19,Neuquén,Resistencia,TransParaná,Autopartes,258.49,23686.91,4,4.0,Entregado,2.1
+ENV-10493,2024-12-16,Mar del Plata,Bahía Blanca,NorteTrans,Alimentos envasados,465.73,76373.09,1,2.0,Entregado,1.7
+ENV-10494,2025-05-25,Bahía Blanca,Neuquén,TransParaná,Autopartes,117.81,15436.15,6,5.0,Entregado,1.8
+ENV-10495,2024-12-30,Mendoza,San Juan,PampaFlete,Mobiliario,60.38,8525.49,2,1.0,Entregado,3.5
+ENV-10496,2024-02-13,Resistencia,San Juan,PampaFlete,Alimentos envasados,185.91,27586.76,7,7.0,Entregado,3.0
+ENV-10497,2025-02-11,Resistencia,Santa Fe,RutaSur,Electrodomésticos,64.56,12492.79,2,3.0,Entregado,3.0
+ENV-10498,2024-06-27,Mar del Plata,San Juan,NorteTrans,Electrodomésticos,488.27,98670.2,4,,Devuelto,
+ENV-10499,2025-01-23,Buenos Aires,Bahía Blanca,TransParaná,Insumos médicos,50.82,9844.23,5,,Devuelto,
+ENV-10500,2024-10-02,Santa Fe,La Plata,TransParaná,Electrónica,171.88,20684.14,4,9.0,Retrasado,
+ENV-10501,2025-01-08,Bahía Blanca,Posadas,RutaSur,Autopartes,140.17,16328.01,7,7.0,Entregado,4.3
+ENV-10502,2025-03-18,Bahía Blanca,La Plata,TransParaná,Mobiliario,98.43,23607.86,7,7.0,Entregado,4.2
+ENV-10503,2024-05-17,Rosario,Salta,LogiExpress,Mobiliario,315.51,55171.18,7,,En tránsito,
+ENV-10504,2024-02-18,La Plata,San Miguel de Tucumán,PampaFlete,Mobiliario,345.43,33694.47,4,5.0,Retrasado,
+ENV-10505,2025-04-05,Posadas,Neuquén,AndesCargo,Alimentos envasados,130.25,20291.82,6,6.0,Entregado,2.4
+ENV-10506,2024-07-22,Mar del Plata,Córdoba,RutaSur,Alimentos envasados,288.16,55788.25,5,,Cancelado,
+ENV-10507,2025-06-06,San Miguel de Tucumán,Mar del Plata,NorteTrans,Alimentos envasados,387.48,61134.42,4,,En tránsito,
+ENV-10508,2024-06-20,Salta,Bahía Blanca,TransParaná,Electrónica,403.95,57563.14,6,,Cancelado,
+ENV-10509,2024-06-14,Posadas,Córdoba,AndesCargo,Electrónica,157.08,32280.28,3,5.0,Retrasado,
+ENV-10510,2025-06-17,La Plata,Santa Fe,RutaSur,Autopartes,84.08,19748.76,4,4.0,Entregado,3.6
+ENV-10511,2024-03-22,Bahía Blanca,Resistencia,NorteTrans,Mobiliario,198.82,21977.24,2,1.0,Entregado,3.2
+ENV-10512,2025-06-20,Buenos Aires,Posadas,LogiExpress,Indumentaria,498.01,50684.81,7,,Cancelado,
+ENV-10513,2024-08-22,Neuquén,Mar del Plata,RutaSur,Insumos médicos,368.93,58124.61,2,,En tránsito,
+ENV-10514,2024-12-31,Buenos Aires,Córdoba,NorteTrans,Alimentos envasados,432.19,71578.22,7,7.0,Entregado,3.2
+ENV-10515,2024-06-30,Rosario,Resistencia,PampaFlete,Electrónica,228.54,50073.0,5,6.0,Entregado,3.1
+ENV-10516,2024-12-21,Neuquén,Santa Fe,RutaSur,Electrónica,113.95,12120.47,4,5.0,Entregado,2.0
+ENV-10517,2025-06-19,La Plata,Buenos Aires,AndesCargo,Electrodomésticos,379.27,40346.6,7,,En tránsito,
+ENV-10518,2024-11-02,Bahía Blanca,Salta,LogiExpress,Electrodomésticos,383.05,84598.78,1,,Devuelto,
+ENV-10519,2025-02-25,Santa Fe,San Miguel de Tucumán,TransParaná,Electrónica,197.68,23643.96,5,5.0,Entregado,4.3
+ENV-10520,2025-03-08,Mendoza,San Miguel de Tucumán,AndesCargo,Alimentos envasados,258.55,57878.04,6,5.0,Entregado,2.1
+ENV-10521,2025-02-26,Bahía Blanca,Santa Fe,RutaSur,Mobiliario,91.61,13931.1,2,1.0,Entregado,2.1
+ENV-10522,2024-11-24,Corrientes,Salta,TransParaná,Indumentaria,76.5,19286.49,1,,Devuelto,
+ENV-10523,2025-03-24,La Plata,San Miguel de Tucumán,TransParaná,Autopartes,4.6,975.35,6,,En tránsito,
+ENV-10524,2025-05-25,San Miguel de Tucumán,Salta,RutaSur,Insumos médicos,232.11,51123.01,3,,En tránsito,
+ENV-10525,2024-03-14,Buenos Aires,San Miguel de Tucumán,LogiExpress,Electrónica,91.21,22310.44,5,5.0,Entregado,4.3
+ENV-10526,2024-09-11,Córdoba,Posadas,NorteTrans,Indumentaria,123.96,31872.79,4,4.0,Entregado,3.1
+ENV-10527,2024-11-15,Mendoza,Santa Fe,LogiExpress,Indumentaria,314.77,30282.56,3,2.0,Entregado,2.0
+ENV-10528,2025-01-04,Neuquén,La Plata,TransParaná,Material de construcción,109.29,12923.6,1,2.0,Entregado,1.1
+ENV-10529,2024-05-02,Resistencia,La Plata,PampaFlete,Mobiliario,394.68,32778.54,4,,En tránsito,
+ENV-10530,2025-01-15,Bahía Blanca,Corrientes,TransParaná,Material de construcción,45.2,5556.26,7,,En tránsito,
+ENV-10531,2024-03-02,San Juan,Resistencia,NorteTrans,Indumentaria,178.08,20746.95,1,,Devuelto,
+ENV-10532,2024-11-20,Rosario,Santa Fe,TransParaná,Mobiliario,394.39,84798.78,5,,Devuelto,
+ENV-10533,2025-01-21,Bahía Blanca,Mendoza,AndesCargo,Mobiliario,67.8,17495.25,3,4.0,Entregado,3.2
+ENV-10534,2024-07-13,Santa Fe,Resistencia,LogiExpress,Insumos médicos,272.04,38403.39,5,7.0,Retrasado,
+ENV-10535,2025-04-05,Córdoba,Corrientes,TransParaná,Electrónica,409.8,72150.72,3,,Cancelado,
+ENV-10536,2025-01-07,Bahía Blanca,Rosario,AndesCargo,Electrónica,310.29,42397.94,7,,En tránsito,
+ENV-10537,2025-05-24,Mendoza,Corrientes,NorteTrans,Material de construcción,77.49,11453.46,7,8.0,Entregado,1.4
+ENV-10538,2024-02-14,Santa Fe,Bahía Blanca,AndesCargo,Autopartes,89.73,8423.09,7,6.0,Entregado,1.4
+ENV-10539,2025-05-16,Corrientes,Bahía Blanca,LogiExpress,Indumentaria,350.81,44744.27,5,6.0,Entregado,1.1
+ENV-10540,2025-05-18,San Juan,Mendoza,NorteTrans,Electrónica,40.44,9393.8,7,,Devuelto,
+ENV-10541,2024-02-29,Posadas,San Miguel de Tucumán,NorteTrans,Alimentos envasados,133.27,12258.6,7,8.0,Entregado,1.3
+ENV-10542,2024-04-13,Mendoza,Corrientes,AndesCargo,Autopartes,266.06,31669.61,6,5.0,Entregado,3.3
+ENV-10543,2025-03-01,Rosario,Corrientes,NorteTrans,Electrónica,383.26,70412.58,6,7.0,Retrasado,
+ENV-10544,2024-07-03,San Juan,Córdoba,TransParaná,Mobiliario,252.59,50276.57,5,5.0,Entregado,4.7
+ENV-10545,2024-11-28,San Juan,San Miguel de Tucumán,PampaFlete,Material de construcción,206.47,41309.68,7,7.0,Entregado,3.4
+ENV-10546,2025-01-19,Corrientes,Santa Fe,TransParaná,Mobiliario,463.11,59957.04,7,8.0,Entregado,4.8
+ENV-10547,2024-10-18,Buenos Aires,Resistencia,AndesCargo,Alimentos envasados,259.05,65726.98,5,6.0,Retrasado,
+ENV-10548,2024-01-23,Mendoza,La Plata,RutaSur,Insumos médicos,411.26,98937.96,7,8.0,Entregado,1.4
+ENV-10549,2024-05-21,Salta,San Miguel de Tucumán,TransParaná,Alimentos envasados,183.86,33987.26,3,,En tránsito,
+ENV-10550,2024-08-10,Córdoba,Neuquén,LogiExpress,Indumentaria,361.93,78672.54,6,5.0,Entregado,3.4
+ENV-10551,2025-01-25,La Plata,Buenos Aires,NorteTrans,Electrónica,390.17,93696.3,1,,En tránsito,
+ENV-10552,2024-08-20,Mar del Plata,San Juan,AndesCargo,Electrónica,424.81,103134.71,6,7.0,Entregado,1.2
+ENV-10553,2024-06-02,Santa Fe,Buenos Aires,RutaSur,Electrónica,349.04,39197.54,3,4.0,Entregado,4.9
+ENV-10554,2025-05-31,Resistencia,Corrientes,PampaFlete,Insumos médicos,111.43,15889.59,1,,En tránsito,
+ENV-10555,2024-02-20,San Miguel de Tucumán,Córdoba,LogiExpress,Insumos médicos,131.65,21037.46,5,5.0,Entregado,4.0
+ENV-10556,2025-05-14,Salta,Corrientes,TransParaná,Autopartes,285.88,53135.62,4,5.0,Entregado,2.0
+ENV-10557,2024-11-27,La Plata,Posadas,LogiExpress,Material de construcción,45.25,10346.27,6,7.0,Entregado,1.8
+ENV-10558,2024-01-25,San Miguel de Tucumán,Neuquén,NorteTrans,Mobiliario,85.04,14412.94,7,10.0,Retrasado,
+ENV-10559,2024-02-15,Corrientes,Rosario,LogiExpress,Indumentaria,100.24,16783.74,7,9.0,Retrasado,
+ENV-10560,2024-09-05,Córdoba,Resistencia,AndesCargo,Indumentaria,434.44,95860.36,5,7.0,Retrasado,
+ENV-10561,2024-01-24,La Plata,Santa Fe,LogiExpress,Alimentos envasados,370.14,44809.26,3,2.0,Entregado,3.2
+ENV-10562,2024-01-19,Corrientes,Resistencia,TransParaná,Electrodomésticos,453.07,77959.31,4,5.0,Entregado,2.1
+ENV-10563,2024-10-04,Resistencia,Bahía Blanca,PampaFlete,Alimentos envasados,327.55,28139.69,1,1.0,Entregado,3.7
+ENV-10564,2024-04-20,San Juan,Neuquén,RutaSur,Electrónica,433.77,83667.68,1,1.0,Entregado,3.0
+ENV-10565,2025-05-11,Bahía Blanca,Córdoba,RutaSur,Mobiliario,266.01,31462.54,7,8.0,Entregado,3.2
+ENV-10566,2024-09-10,Bahía Blanca,Buenos Aires,AndesCargo,Material de construcción,167.12,25438.76,5,5.0,Entregado,3.7
+ENV-10567,2024-08-29,San Miguel de Tucumán,Bahía Blanca,RutaSur,Electrodomésticos,406.04,78376.34,5,5.0,Entregado,4.8
+ENV-10568,2024-12-15,La Plata,Mendoza,TransParaná,Autopartes,328.64,32651.72,4,,Cancelado,
+ENV-10569,2024-06-05,Mar del Plata,Mendoza,PampaFlete,Autopartes,454.91,63713.52,4,4.0,Entregado,3.6
+ENV-10570,2024-07-26,Corrientes,Santa Fe,NorteTrans,Insumos médicos,154.84,32757.88,7,6.0,Entregado,2.7
+ENV-10571,2024-06-10,San Juan,Resistencia,TransParaná,Insumos médicos,34.37,8162.24,3,,En tránsito,
+ENV-10572,2024-01-31,San Miguel de Tucumán,San Juan,TransParaná,Mobiliario,440.13,67717.88,7,7.0,Entregado,4.0
+ENV-10573,2024-10-07,Posadas,Neuquén,NorteTrans,Alimentos envasados,53.83,8403.15,2,4.0,Retrasado,
+ENV-10574,2024-08-24,Corrientes,Neuquén,PampaFlete,Mobiliario,116.48,24327.74,5,,En tránsito,
+ENV-10575,2025-04-25,Rosario,Corrientes,PampaFlete,Mobiliario,324.96,37628.9,6,,Cancelado,
+ENV-10576,2024-08-19,Rosario,Mendoza,TransParaná,Electrónica,382.39,32741.87,1,1.0,Entregado,1.9
+ENV-10577,2024-03-08,Neuquén,Mendoza,TransParaná,Mobiliario,463.59,117432.63,2,,Cancelado,
+ENV-10578,2024-09-09,Bahía Blanca,San Miguel de Tucumán,LogiExpress,Material de construcción,388.22,73740.22,4,4.0,Entregado,2.6
+ENV-10579,2025-06-21,Bahía Blanca,Corrientes,PampaFlete,Electrodomésticos,393.57,67949.64,6,7.0,Entregado,4.5
+ENV-10580,2025-02-09,Mendoza,Corrientes,PampaFlete,Electrodomésticos,279.07,48888.25,6,5.0,Entregado,1.8
+ENV-10581,2024-10-19,Salta,Mar del Plata,RutaSur,Insumos médicos,83.66,13677.68,4,,Devuelto,
+ENV-10582,2025-04-07,Salta,San Juan,NorteTrans,Insumos médicos,250.58,29668.03,1,2.0,Entregado,2.6
+ENV-10583,2024-07-02,San Miguel de Tucumán,Santa Fe,AndesCargo,Indumentaria,448.36,106853.73,4,5.0,Entregado,2.0
+ENV-10584,2024-06-16,Bahía Blanca,Neuquén,NorteTrans,Indumentaria,46.05,11297.88,6,7.0,Retrasado,
+ENV-10585,2025-06-07,Santa Fe,Resistencia,LogiExpress,Material de construcción,189.65,29863.61,5,4.0,Entregado,3.3
+ENV-10586,2024-06-15,Neuquén,San Juan,TransParaná,Alimentos envasados,89.84,19611.11,7,6.0,Entregado,3.9
+ENV-10587,2024-07-04,Salta,La Plata,NorteTrans,Electrodomésticos,480.24,41121.12,1,1.0,Entregado,2.8
+ENV-10588,2024-01-06,Posadas,Salta,PampaFlete,Electrónica,119.32,23179.6,5,5.0,Entregado,2.8
+ENV-10589,2024-09-07,Corrientes,Neuquén,AndesCargo,Electrodomésticos,310.07,56758.18,5,5.0,Entregado,1.7
+ENV-10590,2024-02-07,Buenos Aires,Bahía Blanca,RutaSur,Indumentaria,333.66,75472.93,2,1.0,Entregado,1.2
+ENV-10591,2024-10-18,Mar del Plata,Rosario,TransParaná,Material de construcción,286.36,53191.99,5,10.0,Retrasado,
+ENV-10592,2024-11-02,San Juan,Buenos Aires,AndesCargo,Indumentaria,448.82,100887.41,3,3.0,Entregado,2.2
+ENV-10593,2024-10-08,Rosario,Córdoba,NorteTrans,Electrodomésticos,207.17,24986.75,3,4.0,Entregado,1.4
+ENV-10594,2024-03-30,Bahía Blanca,Neuquén,PampaFlete,Alimentos envasados,362.18,68681.41,4,,En tránsito,
+ENV-10595,2024-09-22,Mar del Plata,Neuquén,RutaSur,Mobiliario,497.51,70552.83,5,6.0,Entregado,3.1
+ENV-10596,2024-07-03,Neuquén,Salta,LogiExpress,Electrodomésticos,354.44,87864.13,5,7.0,Retrasado,
+ENV-10597,2024-07-31,Salta,Bahía Blanca,AndesCargo,Autopartes,499.49,76451.28,7,8.0,Entregado,1.0
+ENV-10598,2024-09-17,Mendoza,Resistencia,RutaSur,Electrodomésticos,154.23,26933.16,7,6.0,Entregado,1.5
+ENV-10599,2024-01-30,San Miguel de Tucumán,Mar del Plata,LogiExpress,Mobiliario,97.41,24406.4,7,6.0,Entregado,4.7
+ENV-10600,2024-05-19,Resistencia,Buenos Aires,NorteTrans,Material de construcción,313.79,74531.85,4,3.0,Entregado,2.8
+ENV-10601,2024-02-27,Posadas,Mar del Plata,NorteTrans,Electrodomésticos,150.02,31779.41,7,8.0,Entregado,1.8
+ENV-10602,2024-03-08,Neuquén,San Miguel de Tucumán,RutaSur,Insumos médicos,420.45,59315.53,2,2.0,Entregado,3.3
+ENV-10603,2024-04-29,Mar del Plata,Rosario,PampaFlete,Electrónica,352.78,47662.82,7,7.0,Entregado,1.3
+ENV-10604,2025-04-07,San Juan,Mendoza,RutaSur,Electrodomésticos,108.46,15031.58,7,7.0,Entregado,4.1
+ENV-10605,2025-06-02,San Juan,Córdoba,LogiExpress,Mobiliario,452.53,49405.91,1,1.0,Entregado,3.9
+ENV-10606,2024-05-26,Santa Fe,La Plata,RutaSur,Insumos médicos,411.16,100649.83,7,6.0,Entregado,1.8
+ENV-10607,2025-06-18,Buenos Aires,Santa Fe,LogiExpress,Indumentaria,155.84,16253.99,1,1.0,Entregado,2.3
+ENV-10608,2025-06-17,San Juan,Buenos Aires,AndesCargo,Autopartes,372.9,33653.33,7,8.0,Entregado,2.3
+ENV-10609,2025-06-29,Mendoza,San Miguel de Tucumán,RutaSur,Indumentaria,335.73,43313.63,3,7.0,Retrasado,
+ENV-10610,2025-06-10,Buenos Aires,Neuquén,PampaFlete,Alimentos envasados,271.49,48251.87,1,1.0,Entregado,3.3
+ENV-10611,2024-12-12,Rosario,Córdoba,RutaSur,Electrodomésticos,222.1,24356.04,5,,En tránsito,
+ENV-10612,2024-03-29,Córdoba,Salta,AndesCargo,Mobiliario,89.9,18284.41,4,8.0,Retrasado,
+ENV-10613,2024-12-06,Corrientes,San Miguel de Tucumán,RutaSur,Mobiliario,356.59,71029.27,7,6.0,Entregado,3.3
+ENV-10614,2025-04-24,Córdoba,San Juan,NorteTrans,Mobiliario,228.06,47057.69,1,,En tránsito,
+ENV-10615,2024-05-27,Salta,Mendoza,TransParaná,Insumos médicos,447.9,56889.54,7,,Cancelado,
+ENV-10616,2024-11-28,Bahía Blanca,Neuquén,RutaSur,Mobiliario,15.62,3890.4,4,4.0,Entregado,4.4
+ENV-10617,2024-05-10,La Plata,Posadas,RutaSur,Indumentaria,203.14,41685.22,5,4.0,Entregado,4.2
+ENV-10618,2025-02-27,Santa Fe,Salta,LogiExpress,Electrónica,310.63,56720.73,2,,En tránsito,
+ENV-10619,2025-03-17,Córdoba,Mar del Plata,TransParaná,Insumos médicos,283.82,41451.92,7,11.0,Retrasado,
+ENV-10620,2025-05-13,Neuquén,Bahía Blanca,AndesCargo,Mobiliario,298.24,41100.26,1,2.0,Entregado,1.7
+ENV-10621,2024-04-21,Mar del Plata,Córdoba,PampaFlete,Electrodomésticos,385.79,57449.55,6,7.0,Entregado,1.4
+ENV-10622,2024-01-01,Posadas,Rosario,PampaFlete,Mobiliario,330.61,53136.4,7,6.0,Entregado,1.8
+ENV-10623,2024-11-07,Neuquén,San Miguel de Tucumán,RutaSur,Electrodomésticos,491.3,68780.54,4,5.0,Entregado,3.4
+ENV-10624,2024-10-28,Santa Fe,Mar del Plata,TransParaná,Material de construcción,450.59,110690.7,1,1.0,Entregado,1.4
+ENV-10625,2024-08-28,La Plata,San Juan,AndesCargo,Electrónica,295.29,57287.95,4,5.0,Entregado,2.5
+ENV-10626,2024-06-26,Santa Fe,Mendoza,NorteTrans,Electrónica,94.52,16552.63,4,3.0,Entregado,1.6
+ENV-10627,2024-05-17,Posadas,Neuquén,TransParaná,Electrónica,324.37,36602.17,1,2.0,Retrasado,
+ENV-10628,2025-03-01,Rosario,Córdoba,TransParaná,Insumos médicos,446.84,91396.79,7,7.0,Entregado,2.8
+ENV-10629,2025-01-28,Mar del Plata,Corrientes,LogiExpress,Autopartes,93.3,18997.98,3,2.0,Entregado,3.8
+ENV-10630,2025-01-10,La Plata,Salta,PampaFlete,Mobiliario,284.29,57592.59,1,2.0,Retrasado,
+ENV-10631,2025-06-23,Bahía Blanca,Córdoba,TransParaná,Indumentaria,491.84,106133.03,7,,En tránsito,
+ENV-10632,2024-09-08,Santa Fe,Neuquén,AndesCargo,Alimentos envasados,370.97,90941.03,4,5.0,Entregado,3.5
+ENV-10633,2024-01-12,San Juan,San Miguel de Tucumán,PampaFlete,Electrónica,256.58,43328.2,4,4.0,Entregado,2.4
+ENV-10634,2024-06-20,Resistencia,La Plata,RutaSur,Alimentos envasados,461.47,98027.37,1,2.0,Entregado,1.2
+ENV-10635,2024-02-22,Salta,Neuquén,TransParaná,Indumentaria,404.54,76515.64,6,6.0,Entregado,1.5
+ENV-10636,2024-09-15,Córdoba,San Juan,RutaSur,Indumentaria,140.85,32344.5,2,3.0,Entregado,3.4
+ENV-10637,2024-06-03,San Juan,Corrientes,NorteTrans,Autopartes,185.2,22794.59,6,6.0,Entregado,2.9
+ENV-10638,2024-12-17,Resistencia,Santa Fe,AndesCargo,Electrónica,297.97,68055.97,1,1.0,Entregado,4.1
+ENV-10639,2024-06-20,Mendoza,Bahía Blanca,LogiExpress,Indumentaria,367.31,53037.91,2,3.0,Entregado,1.2
+ENV-10640,2024-11-04,Salta,Mar del Plata,LogiExpress,Electrónica,474.15,113371.44,4,5.0,Entregado,2.9
+ENV-10641,2024-01-13,Rosario,Corrientes,LogiExpress,Electrodomésticos,191.31,27397.48,3,3.0,Entregado,1.4
+ENV-10642,2025-03-18,Santa Fe,Bahía Blanca,RutaSur,Indumentaria,429.25,59951.13,5,6.0,Entregado,2.0
+ENV-10643,2024-09-04,Corrientes,Mar del Plata,LogiExpress,Insumos médicos,294.57,34670.39,6,7.0,Entregado,2.3
+ENV-10644,2024-03-10,Buenos Aires,Bahía Blanca,AndesCargo,Autopartes,49.3,6429.7,1,1.0,Entregado,3.9
+ENV-10645,2024-01-25,La Plata,Mendoza,AndesCargo,Autopartes,46.42,13261.24,5,,En tránsito,
+ENV-10646,2024-05-02,Corrientes,Bahía Blanca,AndesCargo,Insumos médicos,65.39,15277.62,1,2.0,Entregado,4.6
+ENV-10647,2024-10-28,Bahía Blanca,Rosario,RutaSur,Electrónica,319.57,76883.74,4,5.0,Retrasado,
+ENV-10648,2024-09-20,Bahía Blanca,Neuquén,RutaSur,Electrónica,390.48,50301.16,2,,En tránsito,
+ENV-10649,2024-09-28,San Miguel de Tucumán,Buenos Aires,RutaSur,Electrónica,35.16,9668.67,2,2.0,Entregado,1.7
+ENV-10650,2025-03-17,Salta,Córdoba,TransParaná,Indumentaria,321.85,77969.46,2,3.0,Entregado,1.1
+ENV-10651,2024-09-13,Córdoba,Neuquén,NorteTrans,Electrodomésticos,9.87,3756.86,7,7.0,Entregado,4.7
+ENV-10652,2024-06-04,Neuquén,Mar del Plata,RutaSur,Mobiliario,452.36,82167.78,6,6.0,Entregado,2.9
+ENV-10653,2024-03-12,Mar del Plata,San Juan,NorteTrans,Mobiliario,2.15,3065.69,5,7.0,Retrasado,
+ENV-10654,2025-01-02,Córdoba,Neuquén,PampaFlete,Indumentaria,151.76,16557.32,3,4.0,Entregado,2.5
+ENV-10655,2025-04-15,Posadas,San Miguel de Tucumán,AndesCargo,Electrónica,324.07,36254.17,7,7.0,Entregado,3.6
+ENV-10656,2024-04-19,La Plata,Resistencia,LogiExpress,Autopartes,179.95,19074.05,6,7.0,Entregado,1.6
+ENV-10657,2024-09-01,Mendoza,Buenos Aires,NorteTrans,Mobiliario,31.96,6763.05,4,4.0,Entregado,4.9
+ENV-10658,2024-02-27,Buenos Aires,Córdoba,RutaSur,Mobiliario,203.05,25685.44,3,4.0,Retrasado,
+ENV-10659,2024-06-01,Neuquén,San Juan,PampaFlete,Mobiliario,116.88,13120.33,6,7.0,Entregado,3.6
+ENV-10660,2024-09-05,Salta,Neuquén,AndesCargo,Alimentos envasados,65.7,7804.74,6,7.0,Entregado,4.3
+ENV-10661,2024-06-23,Córdoba,Santa Fe,PampaFlete,Mobiliario,295.73,65538.4,7,,Devuelto,
+ENV-10662,2024-08-13,Corrientes,Posadas,PampaFlete,Electrónica,213.39,49465.66,1,1.0,Entregado,2.3
+ENV-10663,2024-05-20,Neuquén,Corrientes,PampaFlete,Indumentaria,382.23,70455.31,3,2.0,Entregado,2.1
+ENV-10664,2025-01-13,Resistencia,Mar del Plata,TransParaná,Indumentaria,219.61,52729.44,5,4.0,Entregado,4.2
+ENV-10665,2024-06-10,Neuquén,Corrientes,LogiExpress,Alimentos envasados,40.82,6131.07,1,1.0,Entregado,2.7
+ENV-10666,2024-05-09,Resistencia,Posadas,LogiExpress,Insumos médicos,320.09,55601.21,2,1.0,Entregado,3.4
+ENV-10667,2025-05-26,Buenos Aires,Neuquén,TransParaná,Electrodomésticos,313.78,68217.05,5,4.0,Entregado,3.2
+ENV-10668,2024-04-07,Mendoza,Córdoba,PampaFlete,Mobiliario,431.43,108656.91,5,5.0,Entregado,4.1
+ENV-10669,2024-02-24,Neuquén,Mendoza,RutaSur,Mobiliario,398.41,81205.59,2,1.0,Entregado,3.0
+ENV-10670,2024-02-25,Rosario,Bahía Blanca,AndesCargo,Mobiliario,142.89,23325.68,6,6.0,Entregado,1.2
+ENV-10671,2024-06-29,Bahía Blanca,Buenos Aires,PampaFlete,Autopartes,392.85,64612.75,2,,En tránsito,
+ENV-10672,2024-11-29,Bahía Blanca,Salta,PampaFlete,Indumentaria,373.67,88036.9,4,3.0,Entregado,2.3
+ENV-10673,2025-02-26,Córdoba,La Plata,NorteTrans,Mobiliario,188.08,23779.26,7,6.0,Entregado,1.2
+ENV-10674,2025-04-10,Mar del Plata,Rosario,TransParaná,Material de construcción,187.06,30506.42,2,2.0,Entregado,4.9
+ENV-10675,2024-02-02,Mendoza,Mar del Plata,TransParaná,Mobiliario,284.55,37115.58,6,,Devuelto,
+ENV-10676,2024-12-17,Salta,Mar del Plata,TransParaná,Insumos médicos,302.02,66794.62,2,2.0,Entregado,3.3
+ENV-10677,2024-03-29,Santa Fe,San Juan,TransParaná,Mobiliario,244.86,63013.48,4,5.0,Entregado,2.1
+ENV-10678,2024-09-09,Bahía Blanca,Mar del Plata,NorteTrans,Insumos médicos,163.98,32001.53,2,,Devuelto,
+ENV-10679,2025-03-03,San Juan,Corrientes,AndesCargo,Electrodomésticos,20.51,5703.34,1,,En tránsito,
+ENV-10680,2025-05-05,Mar del Plata,Corrientes,LogiExpress,Autopartes,399.11,89283.45,7,,En tránsito,
+ENV-10681,2025-02-20,Córdoba,Corrientes,AndesCargo,Electrodomésticos,179.52,24654.78,2,1.0,Entregado,2.9
+ENV-10682,2025-04-15,La Plata,Rosario,NorteTrans,Insumos médicos,373.77,33089.96,7,8.0,Entregado,4.5
+ENV-10683,2025-04-20,Mar del Plata,Rosario,RutaSur,Material de construcción,430.26,42325.58,6,7.0,Retrasado,
+ENV-10684,2025-03-12,Santa Fe,Buenos Aires,RutaSur,Autopartes,135.26,34431.6,7,,Cancelado,
+ENV-10685,2024-12-09,Resistencia,Neuquén,AndesCargo,Electrodomésticos,257.61,61871.22,6,5.0,Entregado,1.4
+ENV-10686,2024-02-11,San Miguel de Tucumán,Santa Fe,PampaFlete,Autopartes,88.05,16075.77,3,3.0,Entregado,1.6
+ENV-10687,2024-04-26,San Miguel de Tucumán,Mendoza,PampaFlete,Autopartes,368.82,79350.75,6,6.0,Entregado,4.0
+ENV-10688,2024-12-27,Resistencia,Mendoza,RutaSur,Material de construcción,340.27,43911.74,3,8.0,Retrasado,
+ENV-10689,2025-06-23,Salta,Santa Fe,PampaFlete,Alimentos envasados,235.35,42672.68,7,6.0,Entregado,2.8
+ENV-10690,2024-03-08,San Miguel de Tucumán,Posadas,NorteTrans,Indumentaria,44.11,7405.44,2,2.0,Entregado,1.4
+ENV-10691,2024-05-31,La Plata,Córdoba,NorteTrans,Alimentos envasados,437.56,75804.44,4,3.0,Entregado,2.7
+ENV-10692,2025-04-30,Neuquén,Santa Fe,TransParaná,Indumentaria,222.21,43359.0,3,3.0,Entregado,1.1
+ENV-10693,2024-12-09,Resistencia,Mendoza,PampaFlete,Mobiliario,171.72,33913.15,4,5.0,Entregado,2.8
+ENV-10694,2024-06-24,Corrientes,Rosario,RutaSur,Electrodomésticos,113.78,17516.32,7,7.0,Entregado,1.6
+ENV-10695,2024-06-13,La Plata,Santa Fe,TransParaná,Insumos médicos,142.98,37692.06,6,7.0,Entregado,1.6
+ENV-10696,2024-05-09,Córdoba,Buenos Aires,RutaSur,Material de construcción,185.15,23537.2,4,4.0,Entregado,4.9
+ENV-10697,2024-06-15,Rosario,Mar del Plata,LogiExpress,Insumos médicos,61.18,7981.31,5,5.0,Entregado,4.8
+ENV-10698,2024-01-05,San Juan,San Miguel de Tucumán,TransParaná,Mobiliario,487.81,68760.77,6,7.0,Entregado,4.6
+ENV-10699,2024-05-30,Resistencia,Corrientes,NorteTrans,Indumentaria,364.41,87635.23,7,8.0,Entregado,3.9
+ENV-10700,2024-04-29,San Juan,Buenos Aires,TransParaná,Indumentaria,201.11,46452.22,3,2.0,Entregado,2.3
+ENV-10701,2025-06-23,Corrientes,Bahía Blanca,TransParaná,Indumentaria,98.26,11880.73,2,2.0,Entregado,4.9
+ENV-10702,2024-11-21,Mar del Plata,Mendoza,LogiExpress,Electrónica,256.02,25087.9,5,6.0,Entregado,1.6
+ENV-10703,2025-01-30,Posadas,Mar del Plata,RutaSur,Indumentaria,142.68,22880.54,3,2.0,Entregado,1.9
+ENV-10704,2025-03-01,San Juan,Salta,NorteTrans,Electrónica,144.67,34314.14,7,7.0,Entregado,3.9
+ENV-10705,2024-03-29,Mar del Plata,Rosario,PampaFlete,Material de construcción,104.29,19426.57,2,,Devuelto,
+ENV-10706,2024-03-31,Córdoba,Neuquén,LogiExpress,Mobiliario,319.58,41353.21,1,1.0,Entregado,3.8
+ENV-10707,2024-07-09,Resistencia,Rosario,TransParaná,Alimentos envasados,191.19,33902.73,7,,En tránsito,
+ENV-10708,2025-05-20,Posadas,Corrientes,RutaSur,Alimentos envasados,231.99,20123.84,5,6.0,Entregado,2.2
+ENV-10709,2025-04-28,Neuquén,San Juan,NorteTrans,Autopartes,208.87,36395.06,1,4.0,Retrasado,
+ENV-10710,2025-05-19,Buenos Aires,Rosario,RutaSur,Alimentos envasados,372.91,68583.23,1,6.0,Retrasado,
+ENV-10711,2024-05-02,Neuquén,Bahía Blanca,LogiExpress,Electrodomésticos,366.61,31571.12,3,4.0,Entregado,1.6
+ENV-10712,2024-12-31,Salta,Resistencia,TransParaná,Material de construcción,136.7,23465.35,2,1.0,Entregado,1.2
+ENV-10713,2024-03-19,La Plata,Corrientes,NorteTrans,Insumos médicos,383.34,43345.31,5,4.0,Entregado,3.2
+ENV-10714,2024-11-04,Posadas,San Miguel de Tucumán,NorteTrans,Material de construcción,349.13,51282.93,3,4.0,Entregado,4.3
+ENV-10715,2024-10-15,Buenos Aires,Mendoza,PampaFlete,Insumos médicos,389.51,61243.98,3,,Cancelado,
+ENV-10716,2025-05-30,Córdoba,La Plata,TransParaná,Indumentaria,415.87,91378.61,2,,En tránsito,
+ENV-10717,2024-04-29,Mar del Plata,Santa Fe,AndesCargo,Material de construcción,66.05,6849.67,7,,Devuelto,
+ENV-10718,2025-06-19,Rosario,San Juan,LogiExpress,Indumentaria,86.52,13764.17,7,7.0,Entregado,1.9
+ENV-10719,2024-08-20,Posadas,Bahía Blanca,TransParaná,Indumentaria,105.32,27553.79,3,5.0,Retrasado,
+ENV-10720,2025-03-17,Córdoba,Buenos Aires,LogiExpress,Electrodomésticos,98.58,10585.43,1,,Cancelado,
+ENV-10721,2024-02-14,Salta,Córdoba,RutaSur,Autopartes,333.96,72010.96,1,1.0,Entregado,3.4
+ENV-10722,2024-12-25,Mendoza,Rosario,NorteTrans,Material de construcción,73.21,16337.2,1,1.0,Entregado,2.4
+ENV-10723,2024-09-04,Posadas,Santa Fe,NorteTrans,Autopartes,34.63,10003.5,5,10.0,Retrasado,
+ENV-10724,2024-06-24,Bahía Blanca,Mendoza,RutaSur,Mobiliario,2.66,3351.38,7,8.0,Entregado,2.5
+ENV-10725,2024-04-19,Corrientes,Rosario,LogiExpress,Autopartes,417.45,104595.74,2,,En tránsito,
+ENV-10726,2024-05-06,Mar del Plata,Córdoba,RutaSur,Alimentos envasados,260.1,44134.62,4,3.0,Entregado,3.2
+ENV-10727,2025-05-20,Buenos Aires,Rosario,RutaSur,Mobiliario,192.7,32725.52,1,,En tránsito,
+ENV-10728,2024-10-24,Mendoza,Corrientes,LogiExpress,Mobiliario,94.8,11308.47,7,7.0,Entregado,4.8
+ENV-10729,2025-05-18,San Miguel de Tucumán,Rosario,AndesCargo,Indumentaria,198.49,35706.85,6,5.0,Entregado,1.6
+ENV-10730,2024-04-14,Mar del Plata,Resistencia,PampaFlete,Electrónica,32.82,9413.25,6,5.0,Entregado,1.5
+ENV-10731,2025-05-26,Posadas,Mar del Plata,NorteTrans,Electrónica,382.53,82397.77,3,,En tránsito,
+ENV-10732,2025-02-18,San Miguel de Tucumán,Santa Fe,NorteTrans,Alimentos envasados,139.81,30208.47,4,9.0,Retrasado,
+ENV-10733,2024-05-17,Salta,Santa Fe,TransParaná,Electrodomésticos,369.03,83357.47,1,1.0,Entregado,4.9
+ENV-10734,2024-11-30,Mar del Plata,Neuquén,NorteTrans,Mobiliario,311.17,30680.84,2,2.0,Entregado,4.2
+ENV-10735,2025-05-24,Mendoza,San Miguel de Tucumán,NorteTrans,Electrodomésticos,252.64,46031.97,4,,En tránsito,
+ENV-10736,2024-05-01,Resistencia,Buenos Aires,LogiExpress,Electrodomésticos,157.62,24342.83,4,4.0,Entregado,1.7
+ENV-10737,2024-06-17,Neuquén,San Juan,RutaSur,Indumentaria,215.63,30176.97,4,,En tránsito,
+ENV-10738,2025-04-26,Corrientes,Bahía Blanca,LogiExpress,Mobiliario,427.25,72460.26,4,5.0,Entregado,3.4
+ENV-10739,2024-12-27,Mar del Plata,Neuquén,NorteTrans,Material de construcción,160.58,14227.57,7,7.0,Entregado,2.4
+ENV-10740,2024-12-15,Bahía Blanca,Corrientes,AndesCargo,Electrodomésticos,214.36,54826.31,4,3.0,Entregado,3.6
+ENV-10741,2024-11-15,Mendoza,La Plata,NorteTrans,Material de construcción,455.24,42750.6,5,4.0,Entregado,1.7
+ENV-10742,2025-04-16,Santa Fe,San Miguel de Tucumán,AndesCargo,Mobiliario,284.24,67462.59,6,10.0,Retrasado,
+ENV-10743,2025-01-21,Corrientes,Buenos Aires,RutaSur,Autopartes,161.55,17328.79,5,5.0,Entregado,2.3
+ENV-10744,2024-12-13,Santa Fe,Posadas,NorteTrans,Indumentaria,150.11,37751.73,2,3.0,Entregado,4.4
+ENV-10745,2024-09-28,Santa Fe,Mendoza,RutaSur,Indumentaria,149.01,28960.56,1,,En tránsito,
+ENV-10746,2024-04-07,Bahía Blanca,San Juan,PampaFlete,Electrónica,137.05,25988.59,5,5.0,Entregado,1.8
+ENV-10747,2024-11-05,Resistencia,Córdoba,NorteTrans,Electrónica,216.74,38234.19,5,5.0,Entregado,2.0
+ENV-10748,2024-07-03,Santa Fe,Salta,NorteTrans,Mobiliario,314.11,53660.84,1,,Cancelado,
+ENV-10749,2025-04-23,Mendoza,Bahía Blanca,NorteTrans,Electrodomésticos,404.56,93781.64,3,8.0,Retrasado,
+ENV-10750,2025-04-18,Santa Fe,Mendoza,RutaSur,Electrónica,75.66,16118.04,2,1.0,Entregado,2.6
+ENV-10751,2024-07-27,Posadas,San Juan,AndesCargo,Alimentos envasados,206.51,47553.67,7,,Cancelado,
+ENV-10752,2025-02-19,Neuquén,Corrientes,TransParaná,Alimentos envasados,75.41,8880.57,2,3.0,Retrasado,
+ENV-10753,2025-03-22,Salta,Santa Fe,PampaFlete,Electrodomésticos,452.87,52962.2,4,5.0,Entregado,2.0
+ENV-10754,2024-06-29,Resistencia,La Plata,NorteTrans,Indumentaria,481.91,78905.03,6,5.0,Entregado,2.3
+ENV-10755,2025-02-20,La Plata,San Juan,AndesCargo,Insumos médicos,336.0,78964.53,3,,En tránsito,
+ENV-10756,2025-05-27,Mendoza,Córdoba,PampaFlete,Alimentos envasados,332.28,61806.71,1,6.0,Retrasado,
+ENV-10757,2024-05-05,Salta,Córdoba,TransParaná,Autopartes,164.98,31061.64,7,7.0,Entregado,4.7
+ENV-10758,2024-06-28,Mendoza,Rosario,AndesCargo,Electrodomésticos,484.98,76167.42,2,,En tránsito,
+ENV-10759,2024-04-25,Salta,Corrientes,RutaSur,Alimentos envasados,273.1,45009.92,3,,En tránsito,
+ENV-10760,2025-01-06,San Juan,Resistencia,TransParaná,Electrodomésticos,184.19,26498.25,4,5.0,Entregado,4.4
+ENV-10761,2024-09-02,Neuquén,Posadas,AndesCargo,Indumentaria,192.65,38589.44,3,4.0,Entregado,3.1
+ENV-10762,2025-02-01,Mendoza,San Juan,LogiExpress,Autopartes,463.79,110728.71,1,1.0,Entregado,2.2
+ENV-10763,2024-11-20,Posadas,Rosario,LogiExpress,Mobiliario,394.76,50671.41,7,11.0,Retrasado,
+ENV-10764,2024-12-06,Salta,Resistencia,LogiExpress,Alimentos envasados,438.44,98772.72,6,6.0,Entregado,3.0
+ENV-10765,2024-11-30,San Miguel de Tucumán,Salta,PampaFlete,Mobiliario,14.16,3362.19,4,5.0,Entregado,4.2
+ENV-10766,2024-07-23,Rosario,Buenos Aires,LogiExpress,Insumos médicos,157.2,15668.13,6,9.0,Retrasado,
+ENV-10767,2025-02-24,Posadas,Corrientes,NorteTrans,Insumos médicos,469.74,76317.05,7,,En tránsito,
+ENV-10768,2024-12-01,La Plata,Rosario,NorteTrans,Electrónica,99.73,15960.54,7,7.0,Entregado,4.8
+ENV-10769,2024-01-22,San Juan,Corrientes,TransParaná,Indumentaria,461.59,89772.42,1,,En tránsito,
+ENV-10770,2024-06-21,Salta,Mendoza,RutaSur,Material de construcción,309.19,57166.35,1,1.0,Entregado,1.7
+ENV-10771,2025-06-22,Corrientes,Córdoba,AndesCargo,Mobiliario,386.79,94550.07,4,,En tránsito,
+ENV-10772,2024-07-27,Córdoba,La Plata,NorteTrans,Autopartes,144.34,24498.5,2,2.0,Entregado,3.4
+ENV-10773,2024-07-12,Posadas,La Plata,NorteTrans,Alimentos envasados,204.56,22665.47,4,3.0,Entregado,1.9
+ENV-10774,2025-04-14,Salta,Mendoza,RutaSur,Electrónica,5.65,1888.06,1,,En tránsito,
+ENV-10775,2025-01-27,Neuquén,Mendoza,NorteTrans,Electrodomésticos,368.18,46229.91,6,6.0,Entregado,1.2
+ENV-10776,2024-12-28,San Juan,Mendoza,LogiExpress,Electrodomésticos,483.62,90244.09,5,6.0,Entregado,1.0
+ENV-10777,2024-11-05,Santa Fe,Neuquén,LogiExpress,Insumos médicos,66.55,16021.01,4,7.0,Retrasado,
+ENV-10778,2025-05-19,La Plata,Rosario,PampaFlete,Insumos médicos,66.39,10718.6,3,7.0,Retrasado,
+ENV-10779,2024-02-15,La Plata,Córdoba,RutaSur,Electrónica,435.9,99103.04,2,6.0,Retrasado,
+ENV-10780,2024-09-27,La Plata,San Miguel de Tucumán,PampaFlete,Mobiliario,218.17,25914.84,5,8.0,Retrasado,
+ENV-10781,2025-03-26,Resistencia,Rosario,PampaFlete,Alimentos envasados,74.74,9489.42,1,1.0,Entregado,1.7
+ENV-10782,2025-05-21,Salta,Mar del Plata,AndesCargo,Mobiliario,178.58,37524.53,1,1.0,Entregado,1.4
+ENV-10783,2024-05-06,Bahía Blanca,San Juan,TransParaná,Alimentos envasados,102.26,15707.32,3,2.0,Entregado,3.3
+ENV-10784,2024-01-05,Neuquén,Corrientes,TransParaná,Mobiliario,90.69,22560.88,5,6.0,Entregado,3.7
+ENV-10785,2024-10-18,San Juan,San Miguel de Tucumán,AndesCargo,Indumentaria,490.68,50864.24,6,,Cancelado,
+ENV-10786,2024-01-30,Posadas,San Miguel de Tucumán,TransParaná,Alimentos envasados,415.43,81448.25,1,1.0,Entregado,3.4
+ENV-10787,2025-04-08,Buenos Aires,Mar del Plata,AndesCargo,Insumos médicos,499.91,119556.17,3,4.0,Entregado,1.8
+ENV-10788,2024-10-16,Buenos Aires,Posadas,NorteTrans,Indumentaria,372.03,66373.08,3,2.0,Entregado,2.6
+ENV-10789,2024-04-01,Rosario,La Plata,LogiExpress,Alimentos envasados,426.25,48355.82,1,,Cancelado,
+ENV-10790,2024-06-06,Neuquén,Posadas,NorteTrans,Alimentos envasados,245.68,40227.99,1,1.0,Entregado,4.6
+ENV-10791,2024-04-08,Corrientes,Rosario,RutaSur,Mobiliario,256.57,44594.97,7,7.0,Entregado,2.1
+ENV-10792,2025-03-08,Corrientes,Mar del Plata,AndesCargo,Electrodomésticos,307.13,48801.02,7,7.0,Entregado,3.1
+ENV-10793,2024-06-07,Salta,Bahía Blanca,TransParaná,Electrónica,314.97,54518.18,4,5.0,Entregado,1.3
+ENV-10794,2024-06-01,Resistencia,Salta,RutaSur,Alimentos envasados,451.5,102519.98,2,3.0,Entregado,3.3
+ENV-10795,2025-06-09,Santa Fe,Córdoba,AndesCargo,Alimentos envasados,255.57,40051.65,1,,En tránsito,
+ENV-10796,2024-03-24,San Miguel de Tucumán,La Plata,PampaFlete,Insumos médicos,251.97,27191.96,7,,Cancelado,
+ENV-10797,2024-02-16,Resistencia,Rosario,LogiExpress,Mobiliario,438.44,59228.32,1,1.0,Entregado,4.0
+ENV-10798,2024-12-15,Salta,Neuquén,RutaSur,Alimentos envasados,105.93,12838.47,7,9.0,Retrasado,
+ENV-10799,2025-03-20,Posadas,Neuquén,AndesCargo,Mobiliario,9.45,1923.72,5,,Cancelado,
+ENV-10800,2025-05-13,Salta,Resistencia,LogiExpress,Electrónica,406.66,77396.38,3,8.0,Retrasado,
+ENV-10801,2024-05-08,Resistencia,La Plata,AndesCargo,Autopartes,95.81,23195.13,2,1.0,Entregado,4.4
+ENV-10802,2024-05-28,Mendoza,Santa Fe,NorteTrans,Autopartes,218.18,43150.34,6,5.0,Entregado,1.3
+ENV-10803,2025-04-30,Resistencia,Salta,TransParaná,Mobiliario,58.67,16041.15,4,3.0,Entregado,4.9
+ENV-10804,2024-09-05,Salta,Buenos Aires,LogiExpress,Electrodomésticos,284.93,63811.26,2,2.0,Entregado,1.4
+ENV-10805,2025-03-01,Posadas,Bahía Blanca,LogiExpress,Alimentos envasados,368.67,68722.95,7,11.0,Retrasado,
+ENV-10806,2025-05-12,Buenos Aires,Santa Fe,LogiExpress,Mobiliario,295.72,56595.61,5,,Cancelado,
+ENV-10807,2025-06-24,Mendoza,Resistencia,AndesCargo,Electrónica,211.29,28907.09,1,,Cancelado,
+ENV-10808,2025-05-21,San Juan,Salta,AndesCargo,Alimentos envasados,173.71,35046.91,5,6.0,Entregado,3.9
+ENV-10809,2024-08-25,Salta,San Miguel de Tucumán,LogiExpress,Mobiliario,294.04,60567.2,5,4.0,Entregado,1.5
+ENV-10810,2025-02-03,La Plata,Resistencia,NorteTrans,Mobiliario,416.62,83339.15,4,,Devuelto,
+ENV-10811,2024-07-31,Resistencia,San Juan,TransParaná,Insumos médicos,345.5,34409.71,3,,En tránsito,
+ENV-10812,2025-05-18,Mendoza,Rosario,PampaFlete,Electrodomésticos,471.56,78391.17,1,1.0,Entregado,5.0
+ENV-10813,2024-06-11,San Miguel de Tucumán,La Plata,RutaSur,Indumentaria,414.06,96665.77,2,,Cancelado,
+ENV-10814,2024-08-20,San Miguel de Tucumán,Salta,AndesCargo,Material de construcción,281.21,48731.99,1,,En tránsito,
+ENV-10815,2024-09-30,Resistencia,Buenos Aires,PampaFlete,Electrodomésticos,436.91,80596.58,2,3.0,Entregado,4.7
+ENV-10816,2024-04-23,Salta,Posadas,LogiExpress,Electrodomésticos,305.02,69666.58,1,2.0,Entregado,3.0
+ENV-10817,2024-07-29,Rosario,Bahía Blanca,AndesCargo,Mobiliario,364.31,75408.18,3,2.0,Entregado,3.9
+ENV-10818,2025-01-07,Córdoba,Mendoza,NorteTrans,Electrodomésticos,61.93,10004.01,3,2.0,Entregado,2.0
+ENV-10819,2024-10-20,Resistencia,Salta,RutaSur,Material de construcción,43.07,8559.65,5,4.0,Entregado,3.5
+ENV-10820,2025-03-07,Mendoza,Rosario,PampaFlete,Electrónica,114.48,26295.62,7,,En tránsito,
+ENV-10821,2025-01-05,San Juan,Salta,PampaFlete,Indumentaria,73.22,8497.05,1,1.0,Entregado,1.3
+ENV-10822,2025-03-20,San Miguel de Tucumán,Salta,TransParaná,Electrodomésticos,379.72,75097.22,1,1.0,Entregado,4.9
+ENV-10823,2025-06-16,Bahía Blanca,Posadas,NorteTrans,Alimentos envasados,201.3,41288.1,3,3.0,Entregado,3.9
+ENV-10824,2024-10-13,San Miguel de Tucumán,Mar del Plata,AndesCargo,Autopartes,460.27,93232.29,5,6.0,Entregado,4.6
+ENV-10825,2025-03-28,Corrientes,Posadas,PampaFlete,Autopartes,172.95,39826.94,6,,Cancelado,
+ENV-10826,2024-02-07,San Juan,La Plata,AndesCargo,Alimentos envasados,195.3,42191.24,5,5.0,Entregado,1.9
+ENV-10827,2025-06-17,Santa Fe,Corrientes,RutaSur,Alimentos envasados,80.43,9307.26,3,4.0,Entregado,2.0
+ENV-10828,2025-03-08,Resistencia,La Plata,NorteTrans,Material de construcción,366.13,82821.71,5,6.0,Retrasado,
+ENV-10829,2024-05-07,Córdoba,Buenos Aires,NorteTrans,Autopartes,286.43,24515.71,4,4.0,Entregado,4.2
+ENV-10830,2024-08-27,Corrientes,Neuquén,NorteTrans,Insumos médicos,142.63,32726.4,3,3.0,Entregado,3.9
+ENV-10831,2024-04-17,Santa Fe,Resistencia,TransParaná,Indumentaria,291.39,65474.95,3,4.0,Entregado,1.6
+ENV-10832,2024-03-24,Mar del Plata,San Juan,LogiExpress,Indumentaria,212.73,22758.98,1,1.0,Entregado,2.5
+ENV-10833,2025-06-15,Santa Fe,Mar del Plata,PampaFlete,Mobiliario,436.07,80292.3,7,7.0,Entregado,3.8
+ENV-10834,2024-06-15,Salta,Resistencia,LogiExpress,Indumentaria,64.0,13680.78,2,3.0,Entregado,3.8
+ENV-10835,2024-06-09,Salta,Santa Fe,AndesCargo,Indumentaria,460.89,48807.47,5,5.0,Entregado,1.5
+ENV-10836,2025-06-19,Corrientes,La Plata,AndesCargo,Alimentos envasados,59.31,9255.41,2,,Cancelado,
+ENV-10837,2024-05-25,Salta,Buenos Aires,TransParaná,Alimentos envasados,211.17,51787.34,7,8.0,Entregado,1.9
+ENV-10838,2024-01-03,Posadas,Bahía Blanca,LogiExpress,Alimentos envasados,174.65,41359.34,1,2.0,Entregado,3.3
+ENV-10839,2025-05-01,San Juan,San Miguel de Tucumán,LogiExpress,Mobiliario,66.84,9012.35,7,12.0,Retrasado,
+ENV-10840,2024-11-29,Neuquén,Salta,TransParaná,Electrónica,332.42,50824.33,1,2.0,Entregado,2.4
+ENV-10841,2024-10-11,Buenos Aires,Bahía Blanca,LogiExpress,Alimentos envasados,433.04,88635.62,6,7.0,Retrasado,
+ENV-10842,2024-03-28,Santa Fe,Bahía Blanca,AndesCargo,Autopartes,271.15,59507.88,2,3.0,Entregado,4.0
+ENV-10843,2025-06-28,Santa Fe,Buenos Aires,AndesCargo,Mobiliario,481.21,62004.81,2,,Devuelto,
+ENV-10844,2024-11-24,Córdoba,Posadas,PampaFlete,Electrónica,22.97,5761.68,4,5.0,Entregado,1.7
+ENV-10845,2024-11-20,Buenos Aires,San Juan,PampaFlete,Alimentos envasados,45.97,13188.98,4,4.0,Entregado,1.6
+ENV-10846,2024-06-06,La Plata,Posadas,AndesCargo,Insumos médicos,339.46,33459.41,3,3.0,Entregado,1.1
+ENV-10847,2024-04-11,Buenos Aires,San Miguel de Tucumán,LogiExpress,Indumentaria,71.66,17756.47,3,,Devuelto,
+ENV-10848,2024-08-30,Buenos Aires,La Plata,TransParaná,Electrodomésticos,376.32,55526.56,4,5.0,Entregado,2.3
+ENV-10849,2025-05-10,Santa Fe,Mar del Plata,AndesCargo,Indumentaria,316.95,75135.97,1,1.0,Entregado,2.0
+ENV-10850,2024-11-07,Santa Fe,Bahía Blanca,TransParaná,Insumos médicos,223.27,51733.92,5,5.0,Entregado,2.5
+ENV-10851,2025-03-09,Rosario,Posadas,TransParaná,Alimentos envasados,21.38,7566.82,5,9.0,Retrasado,
+ENV-10852,2024-03-02,Neuquén,Rosario,AndesCargo,Material de construcción,299.13,68070.5,4,4.0,Entregado,4.4
+ENV-10853,2024-10-15,Mendoza,Neuquén,PampaFlete,Indumentaria,81.13,14531.45,1,,En tránsito,
+ENV-10854,2024-05-23,Mar del Plata,Resistencia,AndesCargo,Material de construcción,499.41,115545.57,6,7.0,Entregado,4.5
+ENV-10855,2025-04-08,San Miguel de Tucumán,Bahía Blanca,RutaSur,Material de construcción,331.31,45646.89,3,2.0,Entregado,1.1
+ENV-10856,2024-01-03,Bahía Blanca,Rosario,NorteTrans,Mobiliario,2.64,1149.34,5,5.0,Entregado,4.0
+ENV-10857,2024-03-20,Santa Fe,Córdoba,NorteTrans,Indumentaria,446.34,99240.72,5,4.0,Entregado,2.4
+ENV-10858,2025-01-01,Posadas,Mar del Plata,PampaFlete,Indumentaria,419.65,94450.68,4,3.0,Entregado,2.9
+ENV-10859,2024-01-10,San Juan,Mendoza,LogiExpress,Material de construcción,10.38,4129.99,2,3.0,Entregado,1.8
+ENV-10860,2024-11-06,Posadas,Corrientes,NorteTrans,Material de construcción,359.05,44757.28,7,,En tránsito,
+ENV-10861,2024-08-02,Buenos Aires,San Miguel de Tucumán,LogiExpress,Alimentos envasados,492.14,93562.56,1,1.0,Entregado,3.3
+ENV-10862,2024-07-17,Salta,Rosario,PampaFlete,Indumentaria,283.07,57396.05,6,7.0,Entregado,3.4
+ENV-10863,2024-09-22,Bahía Blanca,Córdoba,TransParaná,Electrodomésticos,440.56,91021.65,5,4.0,Entregado,5.0
+ENV-10864,2024-09-15,Bahía Blanca,Neuquén,PampaFlete,Electrodomésticos,441.61,37043.35,6,7.0,Entregado,4.4
+ENV-10865,2024-10-07,San Miguel de Tucumán,Salta,LogiExpress,Electrodomésticos,259.39,44397.35,1,2.0,Entregado,4.5
+ENV-10866,2025-03-06,Mendoza,Buenos Aires,RutaSur,Electrodomésticos,158.46,24569.54,5,5.0,Entregado,5.0
+ENV-10867,2024-03-17,Mendoza,Resistencia,LogiExpress,Indumentaria,82.66,13045.29,2,1.0,Entregado,1.1
+ENV-10868,2024-12-08,Mar del Plata,Posadas,AndesCargo,Material de construcción,125.58,13444.55,7,,En tránsito,
+ENV-10869,2025-06-16,Posadas,Buenos Aires,RutaSur,Mobiliario,118.75,12971.8,7,,Cancelado,
+ENV-10870,2025-04-02,Resistencia,Córdoba,NorteTrans,Material de construcción,43.22,4486.85,5,4.0,Entregado,4.6
+ENV-10871,2024-03-04,Bahía Blanca,Córdoba,TransParaná,Indumentaria,27.87,6702.82,7,7.0,Entregado,3.7
+ENV-10872,2025-01-25,Santa Fe,Buenos Aires,RutaSur,Electrodomésticos,308.84,48952.98,4,5.0,Retrasado,
+ENV-10873,2025-03-14,Salta,Mar del Plata,LogiExpress,Electrodomésticos,51.09,11930.09,5,6.0,Entregado,2.8
+ENV-10874,2024-04-20,San Miguel de Tucumán,Neuquén,TransParaná,Autopartes,297.79,29716.13,1,1.0,Entregado,4.6
+ENV-10875,2024-09-19,Rosario,Bahía Blanca,PampaFlete,Insumos médicos,240.96,45673.65,3,3.0,Entregado,4.2
+ENV-10876,2025-03-22,Buenos Aires,Mendoza,RutaSur,Insumos médicos,155.94,38380.99,5,8.0,Retrasado,
+ENV-10877,2024-12-17,Salta,La Plata,PampaFlete,Insumos médicos,485.15,83652.16,3,6.0,Retrasado,
+ENV-10878,2024-02-25,Buenos Aires,La Plata,PampaFlete,Indumentaria,98.11,13961.99,4,4.0,Entregado,2.4
+ENV-10879,2025-04-23,Neuquén,Salta,NorteTrans,Alimentos envasados,165.91,32494.36,5,6.0,Entregado,2.7
+ENV-10880,2024-02-13,Rosario,Córdoba,LogiExpress,Mobiliario,460.02,88988.41,4,3.0,Entregado,3.5
+ENV-10881,2024-12-05,Mendoza,Santa Fe,NorteTrans,Material de construcción,103.06,14447.5,7,11.0,Retrasado,
+ENV-10882,2024-01-31,Buenos Aires,Rosario,RutaSur,Material de construcción,71.63,13171.63,5,4.0,Entregado,1.2
+ENV-10883,2024-10-17,Buenos Aires,La Plata,TransParaná,Autopartes,442.75,90874.58,2,1.0,Entregado,1.7
+ENV-10884,2024-04-13,Buenos Aires,Mendoza,RutaSur,Indumentaria,415.81,45103.4,1,,En tránsito,
+ENV-10885,2025-04-12,San Miguel de Tucumán,Mendoza,RutaSur,Electrónica,404.84,80725.69,2,2.0,Entregado,4.5
+ENV-10886,2024-05-13,Córdoba,Rosario,TransParaná,Electrónica,96.24,15322.42,7,9.0,Retrasado,
+ENV-10887,2024-07-12,Neuquén,Mendoza,AndesCargo,Alimentos envasados,147.44,16636.93,7,8.0,Entregado,4.5
+ENV-10888,2025-05-15,Posadas,Santa Fe,PampaFlete,Indumentaria,41.16,8744.91,2,3.0,Entregado,1.7
+ENV-10889,2025-06-05,Mar del Plata,Posadas,NorteTrans,Mobiliario,259.69,30958.72,3,3.0,Entregado,3.9
+ENV-10890,2025-02-14,Salta,Santa Fe,RutaSur,Mobiliario,325.04,40189.6,6,11.0,Retrasado,
+ENV-10891,2024-08-11,Posadas,Mendoza,LogiExpress,Material de construcción,212.8,31558.38,3,,En tránsito,
+ENV-10892,2024-05-17,La Plata,Corrientes,AndesCargo,Electrodomésticos,42.47,7985.82,7,,En tránsito,
+ENV-10893,2024-12-10,Salta,Corrientes,PampaFlete,Material de construcción,234.04,37505.38,4,4.0,Entregado,2.1
+ENV-10894,2024-08-27,Buenos Aires,Mendoza,LogiExpress,Indumentaria,179.87,19516.29,3,4.0,Retrasado,
+ENV-10895,2024-04-10,Resistencia,La Plata,TransParaná,Material de construcción,180.44,32518.83,1,1.0,Entregado,2.0
+ENV-10896,2024-10-08,Bahía Blanca,San Juan,NorteTrans,Alimentos envasados,302.22,33898.25,2,3.0,Entregado,1.0
+ENV-10897,2025-02-17,La Plata,San Miguel de Tucumán,RutaSur,Insumos médicos,411.02,86361.81,4,,En tránsito,
+ENV-10898,2024-08-20,Posadas,Mar del Plata,TransParaná,Mobiliario,105.33,14578.98,6,7.0,Entregado,3.9
+ENV-10899,2024-11-16,Salta,San Miguel de Tucumán,AndesCargo,Mobiliario,214.68,53094.91,7,6.0,Entregado,2.8
+ENV-10900,2024-05-22,Santa Fe,Buenos Aires,RutaSur,Material de construcción,153.13,33206.52,5,4.0,Entregado,2.4
+ENV-10901,2025-02-17,Mar del Plata,Salta,NorteTrans,Electrodomésticos,269.03,36993.78,7,8.0,Entregado,4.7
+ENV-10902,2025-02-04,Rosario,Mar del Plata,PampaFlete,Mobiliario,474.37,44553.38,4,3.0,Entregado,1.4
+ENV-10903,2024-11-07,Corrientes,Salta,NorteTrans,Mobiliario,52.6,9732.24,1,1.0,Entregado,1.1
+ENV-10904,2024-10-17,Mendoza,Córdoba,LogiExpress,Material de construcción,145.91,26316.94,2,1.0,Entregado,3.1
+ENV-10905,2025-02-04,Rosario,Mar del Plata,LogiExpress,Indumentaria,494.8,51992.58,2,,En tránsito,
+ENV-10906,2024-05-13,Mar del Plata,San Juan,TransParaná,Mobiliario,103.24,18118.85,7,,En tránsito,
+ENV-10907,2024-11-13,Rosario,Neuquén,PampaFlete,Electrodomésticos,251.49,50586.8,5,4.0,Entregado,5.0
+ENV-10908,2024-09-09,Salta,Córdoba,LogiExpress,Electrodomésticos,455.2,106105.57,5,5.0,Entregado,3.9
+ENV-10909,2024-12-21,La Plata,Bahía Blanca,LogiExpress,Insumos médicos,396.28,60607.79,6,7.0,Entregado,2.7
+ENV-10910,2025-03-18,Rosario,Neuquén,NorteTrans,Electrónica,455.46,52562.1,4,4.0,Entregado,3.8
+ENV-10911,2024-10-07,Buenos Aires,La Plata,TransParaná,Autopartes,146.3,36738.32,6,7.0,Entregado,4.6
+ENV-10912,2024-05-04,Mar del Plata,Posadas,PampaFlete,Electrónica,377.82,65071.35,3,4.0,Retrasado,
+ENV-10913,2024-07-31,Salta,Rosario,RutaSur,Mobiliario,231.35,23622.96,5,4.0,Entregado,2.5
+ENV-10914,2025-02-10,Bahía Blanca,Mar del Plata,TransParaná,Mobiliario,125.68,26045.94,1,1.0,Entregado,2.9
+ENV-10915,2024-09-05,Córdoba,Rosario,PampaFlete,Insumos médicos,70.56,18089.89,6,6.0,Entregado,4.4
+ENV-10916,2024-10-28,Corrientes,Córdoba,TransParaná,Electrodomésticos,370.85,42466.54,1,2.0,Entregado,3.7
+ENV-10917,2024-07-01,Rosario,Santa Fe,RutaSur,Mobiliario,357.35,84649.08,2,,Cancelado,
+ENV-10918,2025-06-19,Bahía Blanca,Buenos Aires,NorteTrans,Electrodomésticos,195.61,26532.76,6,7.0,Retrasado,
+ENV-10919,2024-07-25,Buenos Aires,Posadas,LogiExpress,Electrodomésticos,454.42,52342.87,2,2.0,Entregado,5.0
+ENV-10920,2024-03-05,San Miguel de Tucumán,San Juan,TransParaná,Insumos médicos,479.39,48812.47,2,,En tránsito,
+ENV-10921,2025-03-01,Bahía Blanca,Rosario,AndesCargo,Autopartes,407.9,57074.54,5,4.0,Entregado,4.7
+ENV-10922,2024-08-25,Mar del Plata,Salta,AndesCargo,Material de construcción,53.39,7743.67,2,,En tránsito,
+ENV-10923,2025-04-14,Buenos Aires,Salta,TransParaná,Material de construcción,33.48,9442.4,2,,En tránsito,
+ENV-10924,2025-02-24,Buenos Aires,Rosario,TransParaná,Insumos médicos,250.04,64386.42,3,4.0,Entregado,2.0
+ENV-10925,2025-02-01,Córdoba,Neuquén,RutaSur,Material de construcción,66.9,9750.33,6,7.0,Entregado,4.9
+ENV-10926,2024-12-09,Neuquén,Salta,AndesCargo,Autopartes,456.1,73072.82,1,2.0,Entregado,3.0
+ENV-10927,2024-01-22,Bahía Blanca,Buenos Aires,TransParaná,Indumentaria,154.77,34189.88,5,4.0,Entregado,1.2
+ENV-10928,2024-07-25,San Miguel de Tucumán,Santa Fe,RutaSur,Mobiliario,102.59,11676.83,2,6.0,Retrasado,
+ENV-10929,2024-10-11,Bahía Blanca,San Miguel de Tucumán,TransParaná,Electrónica,393.59,36616.8,3,4.0,Entregado,3.6
+ENV-10930,2024-08-22,La Plata,Posadas,AndesCargo,Autopartes,165.97,21960.91,7,8.0,Entregado,4.2
+ENV-10931,2025-01-25,Bahía Blanca,Resistencia,TransParaná,Mobiliario,161.16,25527.36,5,,En tránsito,
+ENV-10932,2024-05-24,Córdoba,La Plata,AndesCargo,Autopartes,63.22,8796.28,2,,Devuelto,
+ENV-10933,2025-03-12,Mendoza,Corrientes,AndesCargo,Insumos médicos,156.08,32747.32,6,6.0,Entregado,3.4
+ENV-10934,2025-04-04,La Plata,San Miguel de Tucumán,PampaFlete,Material de construcción,136.29,29705.16,6,5.0,Entregado,2.6
+ENV-10935,2025-03-08,Rosario,Santa Fe,LogiExpress,Mobiliario,367.6,79471.21,5,6.0,Entregado,1.1
+ENV-10936,2024-11-03,Mar del Plata,Salta,AndesCargo,Mobiliario,76.82,16778.42,5,6.0,Entregado,2.2
+ENV-10937,2025-05-07,La Plata,Salta,PampaFlete,Autopartes,166.95,34634.18,1,,Cancelado,
+ENV-10938,2025-01-18,Buenos Aires,Córdoba,PampaFlete,Material de construcción,462.88,113947.28,4,4.0,Entregado,2.5
+ENV-10939,2024-03-13,La Plata,Bahía Blanca,PampaFlete,Insumos médicos,496.24,53030.55,4,3.0,Entregado,1.8
+ENV-10940,2024-12-22,Mar del Plata,La Plata,NorteTrans,Electrónica,244.57,50431.99,5,6.0,Entregado,4.7
+ENV-10941,2025-05-04,Bahía Blanca,Mendoza,TransParaná,Insumos médicos,315.66,63794.96,1,1.0,Entregado,2.0
+ENV-10942,2024-09-17,Salta,Bahía Blanca,TransParaná,Indumentaria,289.38,56650.54,2,7.0,Retrasado,
+ENV-10943,2025-01-28,Resistencia,Córdoba,NorteTrans,Autopartes,353.18,87443.56,4,,En tránsito,
+ENV-10944,2025-03-13,San Juan,Mar del Plata,TransParaná,Electrónica,151.46,39179.12,3,4.0,Entregado,3.3
+ENV-10945,2024-04-01,Bahía Blanca,Mar del Plata,NorteTrans,Alimentos envasados,286.52,64303.77,1,2.0,Entregado,4.0
+ENV-10946,2024-11-11,San Juan,Bahía Blanca,LogiExpress,Electrónica,408.29,33447.37,1,1.0,Entregado,3.1
+ENV-10947,2025-03-17,Neuquén,La Plata,NorteTrans,Mobiliario,88.61,10732.5,2,,Cancelado,
+ENV-10948,2025-04-06,Rosario,Corrientes,AndesCargo,Insumos médicos,407.28,46082.99,5,,En tránsito,
+ENV-10949,2024-09-22,Resistencia,Posadas,TransParaná,Insumos médicos,220.64,52668.65,7,7.0,Entregado,1.3
+ENV-10950,2024-10-10,Córdoba,Salta,AndesCargo,Indumentaria,15.32,3550.05,1,1.0,Entregado,1.0
+ENV-10951,2024-02-12,La Plata,Posadas,AndesCargo,Alimentos envasados,261.41,23242.98,1,3.0,Retrasado,
+ENV-10952,2024-12-11,San Juan,Salta,LogiExpress,Material de construcción,168.61,34391.12,5,5.0,Entregado,4.3
+ENV-10953,2025-01-22,San Miguel de Tucumán,Bahía Blanca,LogiExpress,Indumentaria,29.09,5413.51,5,,Cancelado,
+ENV-10954,2025-02-15,Buenos Aires,Santa Fe,NorteTrans,Autopartes,13.33,3171.46,6,5.0,Entregado,2.5
+ENV-10955,2025-05-01,Corrientes,Bahía Blanca,NorteTrans,Material de construcción,330.28,28693.28,5,5.0,Entregado,1.1
+ENV-10956,2024-11-29,San Miguel de Tucumán,San Juan,AndesCargo,Indumentaria,117.16,21371.41,6,6.0,Entregado,2.4
+ENV-10957,2024-04-12,San Juan,Salta,NorteTrans,Electrodomésticos,147.28,17524.56,6,6.0,Entregado,1.5
+ENV-10958,2025-04-23,Resistencia,Córdoba,RutaSur,Autopartes,477.55,79199.8,2,2.0,Entregado,1.8
+ENV-10959,2024-04-01,Resistencia,Neuquén,NorteTrans,Material de construcción,496.68,45024.27,1,5.0,Retrasado,
+ENV-10960,2024-08-13,San Juan,Mar del Plata,RutaSur,Insumos médicos,333.13,82712.57,6,6.0,Entregado,4.7
+ENV-10961,2024-04-02,Neuquén,Resistencia,LogiExpress,Indumentaria,166.73,21621.92,7,8.0,Entregado,3.6
+ENV-10962,2025-01-25,Mar del Plata,Resistencia,NorteTrans,Autopartes,392.65,97501.94,6,7.0,Entregado,1.9
+ENV-10963,2024-04-24,Córdoba,San Miguel de Tucumán,AndesCargo,Indumentaria,370.42,91012.61,1,1.0,Entregado,3.3
+ENV-10964,2025-01-24,Rosario,San Juan,RutaSur,Electrónica,1.34,1960.3,5,6.0,Entregado,4.9
+ENV-10965,2024-05-09,San Miguel de Tucumán,Posadas,RutaSur,Mobiliario,301.01,36936.44,5,6.0,Entregado,2.3
+ENV-10966,2025-05-26,Posadas,La Plata,TransParaná,Electrodomésticos,74.14,11870.68,6,10.0,Retrasado,
+ENV-10967,2025-05-29,Corrientes,San Miguel de Tucumán,RutaSur,Autopartes,137.09,32657.32,6,5.0,Entregado,3.0
+ENV-10968,2024-12-07,Bahía Blanca,Mar del Plata,AndesCargo,Electrodomésticos,105.7,24147.18,2,3.0,Entregado,4.7
+ENV-10969,2025-02-05,Resistencia,Rosario,LogiExpress,Electrónica,456.23,49399.2,3,4.0,Entregado,2.3
+ENV-10970,2025-02-04,Neuquén,Salta,RutaSur,Autopartes,264.16,36084.27,4,5.0,Retrasado,
+ENV-10971,2025-02-07,Bahía Blanca,San Juan,PampaFlete,Electrodomésticos,65.88,15646.44,1,,Cancelado,
+ENV-10972,2025-04-13,Posadas,Bahía Blanca,RutaSur,Insumos médicos,288.79,46503.28,6,8.0,Retrasado,
+ENV-10973,2024-07-19,Mendoza,La Plata,NorteTrans,Insumos médicos,5.06,2968.47,6,7.0,Entregado,2.5
+ENV-10974,2024-02-27,Mar del Plata,Bahía Blanca,TransParaná,Material de construcción,487.09,54472.93,1,1.0,Entregado,3.4
+ENV-10975,2025-02-17,Rosario,Bahía Blanca,NorteTrans,Insumos médicos,59.84,10078.91,2,1.0,Entregado,3.6
+ENV-10976,2024-04-01,Mar del Plata,Posadas,NorteTrans,Mobiliario,432.52,83605.96,7,7.0,Entregado,2.5
+ENV-10977,2024-05-04,Córdoba,Rosario,AndesCargo,Mobiliario,334.56,56314.41,4,5.0,Entregado,2.1
+ENV-10978,2024-07-04,Bahía Blanca,Córdoba,PampaFlete,Insumos médicos,499.98,100974.56,4,4.0,Entregado,1.4
+ENV-10979,2024-07-08,Córdoba,Resistencia,PampaFlete,Mobiliario,10.36,3649.18,4,5.0,Entregado,1.3
+ENV-10980,2024-05-07,Posadas,Corrientes,PampaFlete,Insumos médicos,482.86,113261.22,7,6.0,Entregado,1.0
+ENV-10981,2024-05-05,Salta,Posadas,RutaSur,Alimentos envasados,64.84,8363.46,1,,En tránsito,
+ENV-10982,2024-03-27,Posadas,Resistencia,AndesCargo,Electrodomésticos,149.64,37481.11,1,2.0,Entregado,2.0
+ENV-10983,2025-03-31,Buenos Aires,Corrientes,RutaSur,Material de construcción,245.48,35474.68,2,3.0,Entregado,3.4
+ENV-10984,2024-04-11,Santa Fe,Mendoza,NorteTrans,Autopartes,118.93,14566.16,6,7.0,Retrasado,
+ENV-10985,2024-08-09,Rosario,Neuquén,PampaFlete,Alimentos envasados,139.06,29916.01,5,5.0,Entregado,2.0
+ENV-10986,2025-04-12,Neuquén,Rosario,LogiExpress,Autopartes,338.42,82022.69,1,4.0,Retrasado,
+ENV-10987,2024-10-02,Córdoba,Bahía Blanca,NorteTrans,Insumos médicos,322.96,66971.22,6,7.0,Entregado,2.7
+ENV-10988,2025-01-23,Rosario,Mar del Plata,LogiExpress,Electrónica,124.13,17459.29,1,2.0,Entregado,1.3
+ENV-10989,2024-12-07,Neuquén,Córdoba,RutaSur,Electrodomésticos,136.99,32257.78,7,,En tránsito,
+ENV-10990,2025-01-22,Córdoba,Salta,TransParaná,Alimentos envasados,391.48,41353.94,1,,En tránsito,
+ENV-10991,2024-04-07,Corrientes,San Juan,LogiExpress,Indumentaria,350.38,81456.36,5,8.0,Retrasado,
+ENV-10992,2024-11-21,San Juan,Buenos Aires,TransParaná,Electrónica,90.75,21890.41,7,7.0,Entregado,2.9
+ENV-10993,2025-06-09,Rosario,San Miguel de Tucumán,AndesCargo,Alimentos envasados,328.95,36213.23,6,5.0,Entregado,1.2
+ENV-10994,2024-09-12,Bahía Blanca,Neuquén,RutaSur,Material de construcción,209.41,34647.27,6,7.0,Entregado,4.2
+ENV-10995,2025-03-14,Santa Fe,La Plata,RutaSur,Indumentaria,440.75,97515.7,5,6.0,Entregado,4.8
+ENV-10996,2024-04-02,Mar del Plata,Posadas,RutaSur,Insumos médicos,40.2,11066.67,6,,Cancelado,
+ENV-10997,2024-10-19,Corrientes,Buenos Aires,AndesCargo,Insumos médicos,404.27,35947.59,5,5.0,Entregado,2.9
+ENV-10998,2025-06-29,Santa Fe,Bahía Blanca,NorteTrans,Electrodomésticos,62.78,6146.21,6,,Devuelto,
+ENV-10999,2024-12-19,Bahía Blanca,Mar del Plata,NorteTrans,Electrodomésticos,330.76,81215.39,2,3.0,Entregado,3.4
+ENV-11000,2024-08-18,Rosario,Bahía Blanca,PampaFlete,Electrodomésticos,183.84,20257.01,2,1.0,Entregado,2.7
+ENV-11001,2024-04-25,Mar del Plata,Rosario,RutaSur,Indumentaria,125.26,23916.96,3,4.0,Entregado,2.2
+ENV-11002,2024-08-06,Salta,La Plata,RutaSur,Alimentos envasados,369.14,66271.85,1,,En tránsito,
+ENV-11003,2024-02-06,San Juan,Neuquén,PampaFlete,Mobiliario,424.25,38601.54,4,9.0,Retrasado,
+ENV-11004,2024-04-19,San Miguel de Tucumán,La Plata,RutaSur,Electrodomésticos,175.19,37036.1,1,,En tránsito,
+ENV-11005,2024-07-21,Córdoba,Salta,LogiExpress,Mobiliario,257.4,28127.68,1,6.0,Retrasado,
+ENV-11006,2024-09-13,Buenos Aires,Mendoza,NorteTrans,Insumos médicos,197.98,27482.17,2,6.0,Retrasado,
+ENV-11007,2024-04-21,Santa Fe,Posadas,RutaSur,Electrónica,328.31,51636.17,4,,En tránsito,
+ENV-11008,2024-07-22,Buenos Aires,Mar del Plata,NorteTrans,Material de construcción,142.81,16222.89,1,1.0,Entregado,4.6
+ENV-11009,2025-05-05,Rosario,Bahía Blanca,TransParaná,Insumos médicos,59.84,11501.31,6,6.0,Entregado,2.3
+ENV-11010,2025-05-28,Resistencia,Posadas,LogiExpress,Indumentaria,421.61,62373.34,6,7.0,Entregado,4.2
+ENV-11011,2025-05-27,Rosario,Mendoza,RutaSur,Material de construcción,383.81,48331.98,1,,Devuelto,
+ENV-11012,2024-01-09,Mar del Plata,Neuquén,NorteTrans,Electrónica,240.36,31467.32,4,,Cancelado,
+ENV-11013,2025-06-07,Mendoza,Neuquén,TransParaná,Autopartes,140.93,15188.89,2,1.0,Entregado,3.7
+ENV-11014,2024-04-15,Mar del Plata,Mendoza,LogiExpress,Insumos médicos,305.74,36902.6,6,11.0,Retrasado,
+ENV-11015,2025-02-14,Mendoza,Córdoba,TransParaná,Electrodomésticos,137.29,16334.01,1,,Cancelado,
+ENV-11016,2024-02-22,Corrientes,Mendoza,AndesCargo,Autopartes,262.72,55238.69,4,4.0,Entregado,2.3
+ENV-11017,2025-03-13,Salta,Buenos Aires,PampaFlete,Material de construcción,152.49,20380.34,6,5.0,Entregado,3.8
+ENV-11018,2024-07-05,Mendoza,Mar del Plata,AndesCargo,Alimentos envasados,0.77,1452.15,1,,Cancelado,
+ENV-11019,2024-04-13,Salta,La Plata,PampaFlete,Indumentaria,126.51,22022.45,4,3.0,Entregado,1.4
+ENV-11020,2024-05-13,Buenos Aires,Bahía Blanca,PampaFlete,Material de construcción,370.78,54888.45,3,6.0,Retrasado,
+ENV-11021,2024-08-03,Mendoza,Bahía Blanca,RutaSur,Indumentaria,44.07,6396.38,5,5.0,Entregado,1.2
+ENV-11022,2024-07-16,San Juan,Neuquén,TransParaná,Material de construcción,223.16,24449.37,6,,Cancelado,
+ENV-11023,2024-07-25,La Plata,Resistencia,LogiExpress,Alimentos envasados,360.52,32505.98,5,,Devuelto,
+ENV-11024,2024-12-21,San Juan,Resistencia,PampaFlete,Indumentaria,224.52,48117.9,3,,Cancelado,
+ENV-11025,2025-05-30,Salta,Mar del Plata,PampaFlete,Alimentos envasados,83.88,13538.37,7,6.0,Entregado,1.2
+ENV-11026,2024-07-13,Corrientes,Buenos Aires,NorteTrans,Indumentaria,407.36,68701.11,6,,En tránsito,
+ENV-11027,2025-01-28,Rosario,Santa Fe,PampaFlete,Insumos médicos,389.8,58925.39,5,,En tránsito,
+ENV-11028,2024-08-11,Buenos Aires,Mendoza,PampaFlete,Alimentos envasados,4.93,2954.67,5,6.0,Entregado,2.2
+ENV-11029,2024-10-01,Mendoza,San Miguel de Tucumán,NorteTrans,Alimentos envasados,59.99,8916.81,5,,En tránsito,
+ENV-11030,2024-10-11,Buenos Aires,Bahía Blanca,TransParaná,Autopartes,436.75,41715.29,2,2.0,Entregado,3.1
+ENV-11031,2025-01-12,Buenos Aires,Bahía Blanca,RutaSur,Insumos médicos,473.24,110136.71,3,2.0,Entregado,2.6
+ENV-11032,2024-02-28,Corrientes,La Plata,RutaSur,Insumos médicos,412.05,51237.28,6,5.0,Entregado,2.0
+ENV-11033,2024-04-18,Buenos Aires,Corrientes,NorteTrans,Autopartes,344.21,84015.9,6,7.0,Entregado,4.3
+ENV-11034,2024-07-27,Mendoza,Mar del Plata,RutaSur,Autopartes,403.96,84909.8,5,6.0,Entregado,3.9
+ENV-11035,2025-05-05,Mar del Plata,San Miguel de Tucumán,TransParaná,Autopartes,91.17,12817.21,1,5.0,Retrasado,
+ENV-11036,2024-07-03,Corrientes,Salta,NorteTrans,Electrónica,11.01,2130.07,6,6.0,Entregado,3.7
+ENV-11037,2024-03-14,Mendoza,Córdoba,TransParaná,Insumos médicos,227.78,44709.34,4,6.0,Retrasado,
+ENV-11038,2024-04-12,Bahía Blanca,Posadas,AndesCargo,Electrodomésticos,10.85,4801.21,4,4.0,Entregado,1.5
+ENV-11039,2024-05-26,Resistencia,Córdoba,RutaSur,Indumentaria,7.24,4662.64,6,7.0,Entregado,3.2
+ENV-11040,2024-03-28,Posadas,San Miguel de Tucumán,NorteTrans,Insumos médicos,240.47,43857.72,2,1.0,Entregado,2.2
+ENV-11041,2024-02-27,Salta,Rosario,TransParaná,Electrodomésticos,346.17,65428.14,5,,En tránsito,
+ENV-11042,2024-04-15,Córdoba,Corrientes,RutaSur,Electrónica,71.35,17332.13,5,5.0,Entregado,2.5
+ENV-11043,2024-08-19,San Miguel de Tucumán,Bahía Blanca,RutaSur,Mobiliario,343.54,71985.83,6,10.0,Retrasado,
+ENV-11044,2024-04-14,Rosario,Córdoba,TransParaná,Indumentaria,178.98,33847.84,3,,En tránsito,
+ENV-11045,2024-06-03,San Juan,Buenos Aires,PampaFlete,Insumos médicos,265.48,50498.41,2,2.0,Entregado,4.6
+ENV-11046,2024-10-20,Neuquén,La Plata,PampaFlete,Alimentos envasados,135.91,23830.62,3,2.0,Entregado,4.2
+ENV-11047,2024-01-03,Bahía Blanca,Posadas,AndesCargo,Mobiliario,389.0,41683.39,7,6.0,Entregado,3.9
+ENV-11048,2024-04-25,Resistencia,Salta,AndesCargo,Material de construcción,214.01,44421.33,5,,En tránsito,
+ENV-11049,2024-12-27,Rosario,Mendoza,LogiExpress,Material de construcción,212.2,43525.32,3,3.0,Entregado,1.6
+ENV-11050,2025-03-04,Neuquén,Mendoza,LogiExpress,Autopartes,248.8,44311.55,5,,En tránsito,
+ENV-11051,2025-03-07,Mar del Plata,Córdoba,PampaFlete,Indumentaria,388.41,85690.51,5,6.0,Entregado,1.9
+ENV-11052,2025-01-06,Buenos Aires,La Plata,AndesCargo,Material de construcción,237.23,25141.46,5,,Cancelado,
+ENV-11053,2024-10-28,San Miguel de Tucumán,San Juan,TransParaná,Electrónica,72.5,19246.62,4,,En tránsito,
+ENV-11054,2024-02-27,Mendoza,La Plata,TransParaná,Electrónica,69.33,19145.15,6,,Devuelto,
+ENV-11055,2025-03-10,Bahía Blanca,Buenos Aires,NorteTrans,Insumos médicos,350.85,68281.66,3,2.0,Entregado,1.1
+ENV-11056,2024-09-07,San Miguel de Tucumán,Rosario,AndesCargo,Insumos médicos,284.81,63057.12,1,2.0,Retrasado,
+ENV-11057,2025-06-24,Salta,Resistencia,TransParaná,Electrodomésticos,235.36,49349.12,6,6.0,Entregado,2.1
+ENV-11058,2024-02-02,Rosario,Buenos Aires,NorteTrans,Mobiliario,251.9,23199.08,5,4.0,Entregado,3.2
+ENV-11059,2025-05-28,Posadas,La Plata,PampaFlete,Electrónica,212.12,25556.7,3,5.0,Retrasado,
+ENV-11060,2025-02-14,Rosario,Resistencia,TransParaná,Indumentaria,28.47,6732.51,5,,En tránsito,
+ENV-11061,2025-05-03,Posadas,Bahía Blanca,LogiExpress,Electrodomésticos,326.52,50059.22,3,,Devuelto,
+ENV-11062,2025-03-10,Resistencia,San Miguel de Tucumán,NorteTrans,Material de construcción,54.65,7102.86,2,5.0,Retrasado,
+ENV-11063,2024-06-15,Buenos Aires,La Plata,RutaSur,Alimentos envasados,33.13,8404.69,5,4.0,Entregado,1.8
+ENV-11064,2024-09-03,Mendoza,Bahía Blanca,AndesCargo,Mobiliario,488.34,87864.74,3,2.0,Entregado,1.2
+ENV-11065,2024-01-09,San Miguel de Tucumán,Córdoba,RutaSur,Electrónica,479.39,80403.14,3,6.0,Retrasado,
+ENV-11066,2024-04-09,Bahía Blanca,San Miguel de Tucumán,TransParaná,Insumos médicos,448.31,75999.31,3,3.0,Entregado,1.1
+ENV-11067,2024-02-08,Resistencia,Mar del Plata,LogiExpress,Indumentaria,76.19,14806.5,3,2.0,Entregado,4.8
+ENV-11068,2024-05-24,Mendoza,La Plata,NorteTrans,Material de construcción,80.94,21525.82,7,8.0,Entregado,2.8
+ENV-11069,2025-01-03,Rosario,Mar del Plata,RutaSur,Autopartes,20.49,6329.15,5,5.0,Entregado,1.8
+ENV-11070,2024-06-05,Corrientes,Neuquén,AndesCargo,Alimentos envasados,497.21,48547.47,5,6.0,Entregado,3.2
+ENV-11071,2025-05-25,Resistencia,Posadas,AndesCargo,Alimentos envasados,157.2,38441.39,1,1.0,Entregado,3.3
+ENV-11072,2024-07-02,San Miguel de Tucumán,Córdoba,AndesCargo,Mobiliario,129.34,21893.23,6,6.0,Entregado,3.6
+ENV-11073,2025-05-14,Rosario,Córdoba,PampaFlete,Insumos médicos,429.57,66287.45,1,1.0,Entregado,2.8
+ENV-11074,2024-11-17,Santa Fe,San Juan,PampaFlete,Electrodomésticos,42.2,7965.49,3,,Devuelto,
+ENV-11075,2024-09-07,Corrientes,Bahía Blanca,AndesCargo,Insumos médicos,4.47,2232.49,6,7.0,Entregado,3.3
+ENV-11076,2025-02-01,Posadas,Córdoba,TransParaná,Mobiliario,334.74,48307.02,7,7.0,Entregado,1.4
+ENV-11077,2025-02-10,Rosario,Resistencia,AndesCargo,Mobiliario,100.14,14900.49,7,11.0,Retrasado,
+ENV-11078,2025-05-02,Mendoza,Resistencia,NorteTrans,Insumos médicos,227.56,42162.71,1,1.0,Entregado,3.6
+ENV-11079,2025-01-24,San Miguel de Tucumán,Neuquén,AndesCargo,Mobiliario,468.26,67812.42,1,,Cancelado,
+ENV-11080,2024-01-24,Mendoza,Buenos Aires,TransParaná,Indumentaria,341.99,45136.93,7,,En tránsito,
+ENV-11081,2025-02-18,Rosario,Córdoba,RutaSur,Autopartes,436.95,70037.53,1,1.0,Entregado,3.7
+ENV-11082,2024-04-04,La Plata,Rosario,AndesCargo,Electrónica,481.7,63845.77,4,4.0,Entregado,2.9
+ENV-11083,2025-03-23,Santa Fe,Resistencia,TransParaná,Autopartes,456.34,83308.67,3,,En tránsito,
+ENV-11084,2024-05-28,Córdoba,Resistencia,NorteTrans,Material de construcción,332.2,75418.45,3,,Cancelado,
+ENV-11085,2024-05-31,Buenos Aires,Mendoza,LogiExpress,Electrodomésticos,57.25,15536.26,4,4.0,Entregado,5.0
+ENV-11086,2025-04-05,Posadas,San Juan,TransParaná,Electrónica,49.17,8708.63,6,7.0,Entregado,3.8
+ENV-11087,2025-01-21,Resistencia,Rosario,PampaFlete,Electrodomésticos,105.28,14042.76,2,2.0,Entregado,2.5
+ENV-11088,2024-11-10,San Miguel de Tucumán,Buenos Aires,RutaSur,Mobiliario,409.62,43204.12,5,,Devuelto,
+ENV-11089,2024-12-26,Mar del Plata,Salta,RutaSur,Insumos médicos,213.21,53702.22,7,8.0,Entregado,2.8
+ENV-11090,2024-06-15,San Miguel de Tucumán,Rosario,PampaFlete,Electrónica,218.22,30180.41,5,,Cancelado,
+ENV-11091,2024-04-11,Neuquén,La Plata,NorteTrans,Indumentaria,45.27,6579.26,1,2.0,Retrasado,
+ENV-11092,2024-04-12,Salta,Resistencia,PampaFlete,Electrónica,251.93,56837.58,6,6.0,Entregado,1.8
+ENV-11093,2025-01-25,Resistencia,Salta,PampaFlete,Mobiliario,428.24,104836.64,1,1.0,Entregado,2.7
+ENV-11094,2025-02-09,Posadas,Neuquén,NorteTrans,Alimentos envasados,391.21,66221.51,1,1.0,Entregado,2.2
+ENV-11095,2024-09-04,San Juan,Resistencia,LogiExpress,Material de construcción,16.82,3896.93,1,1.0,Entregado,2.3
+ENV-11096,2025-02-04,Corrientes,Mar del Plata,TransParaná,Electrónica,322.39,73704.28,2,3.0,Entregado,1.5
+ENV-11097,2024-06-26,Neuquén,Mar del Plata,NorteTrans,Insumos médicos,258.88,40709.21,4,4.0,Entregado,3.0
+ENV-11098,2024-09-23,Neuquén,Corrientes,LogiExpress,Indumentaria,276.68,67766.49,7,,En tránsito,
+ENV-11099,2024-06-05,Buenos Aires,Salta,AndesCargo,Electrónica,353.93,84401.75,1,2.0,Entregado,1.1
+ENV-11100,2025-01-01,Bahía Blanca,Rosario,LogiExpress,Autopartes,326.44,39406.03,2,1.0,Entregado,3.9
+ENV-11101,2024-09-23,Resistencia,Posadas,LogiExpress,Electrodomésticos,26.35,3339.06,6,,Devuelto,
+ENV-11102,2024-04-23,Neuquén,Corrientes,AndesCargo,Alimentos envasados,463.64,47615.62,4,,En tránsito,
+ENV-11103,2024-03-20,San Juan,Rosario,AndesCargo,Indumentaria,422.39,100350.11,4,,Cancelado,
+ENV-11104,2025-02-27,Salta,Posadas,AndesCargo,Electrónica,243.52,46409.6,1,,Devuelto,
+ENV-11105,2025-04-06,Mar del Plata,San Miguel de Tucumán,NorteTrans,Electrodomésticos,90.31,8327.17,7,6.0,Entregado,1.5
+ENV-11106,2024-01-06,San Miguel de Tucumán,Mar del Plata,LogiExpress,Electrodomésticos,370.98,89096.96,2,3.0,Entregado,3.1
+ENV-11107,2024-08-09,Santa Fe,Corrientes,TransParaná,Autopartes,57.84,8079.35,7,10.0,Retrasado,
+ENV-11108,2024-05-09,Córdoba,Resistencia,NorteTrans,Alimentos envasados,241.05,59717.29,3,6.0,Retrasado,
+ENV-11109,2025-03-22,Salta,Resistencia,LogiExpress,Alimentos envasados,461.21,57500.22,5,5.0,Entregado,4.8
+ENV-11110,2024-11-15,Córdoba,Neuquén,PampaFlete,Mobiliario,397.15,97885.3,2,,En tránsito,
+ENV-11111,2024-10-05,Mar del Plata,Neuquén,NorteTrans,Material de construcción,311.64,58678.28,7,7.0,Entregado,2.5
+ENV-11112,2025-04-05,Neuquén,San Juan,AndesCargo,Material de construcción,479.07,60460.11,2,1.0,Entregado,2.6
+ENV-11113,2025-03-15,Córdoba,Mendoza,RutaSur,Material de construcción,179.19,18690.38,7,6.0,Entregado,1.6
+ENV-11114,2024-11-22,San Miguel de Tucumán,Córdoba,AndesCargo,Material de construcción,358.54,43631.69,6,5.0,Entregado,4.6
+ENV-11115,2024-10-17,Santa Fe,Córdoba,LogiExpress,Indumentaria,263.87,26921.5,5,4.0,Entregado,3.3
+ENV-11116,2025-03-21,Neuquén,Mar del Plata,NorteTrans,Electrodomésticos,99.48,10533.06,3,3.0,Entregado,5.0
+ENV-11117,2025-04-08,Mar del Plata,Córdoba,AndesCargo,Electrodomésticos,300.91,55405.03,2,,En tránsito,
+ENV-11118,2024-01-05,La Plata,Buenos Aires,NorteTrans,Electrodomésticos,65.96,16710.84,4,4.0,Entregado,2.3
+ENV-11119,2024-04-07,Buenos Aires,Rosario,LogiExpress,Electrónica,361.77,48218.5,7,7.0,Entregado,1.3
+ENV-11120,2024-02-18,Resistencia,San Miguel de Tucumán,LogiExpress,Indumentaria,149.57,38718.17,4,,En tránsito,
+ENV-11121,2024-04-15,Posadas,San Miguel de Tucumán,PampaFlete,Material de construcción,112.4,25611.66,1,,Devuelto,
+ENV-11122,2025-03-22,Posadas,Bahía Blanca,NorteTrans,Material de construcción,85.51,12375.32,2,,En tránsito,
+ENV-11123,2024-02-23,Posadas,Santa Fe,AndesCargo,Alimentos envasados,441.72,39192.3,3,,En tránsito,
+ENV-11124,2025-01-23,Córdoba,San Miguel de Tucumán,RutaSur,Material de construcción,462.47,83668.39,3,5.0,Retrasado,
+ENV-11125,2025-02-27,Posadas,Rosario,PampaFlete,Mobiliario,334.28,57494.29,6,6.0,Entregado,3.6
+ENV-11126,2025-05-09,La Plata,Mar del Plata,NorteTrans,Autopartes,132.27,17949.68,2,1.0,Entregado,3.6
+ENV-11127,2024-03-20,Bahía Blanca,San Juan,TransParaná,Electrónica,30.6,3556.63,1,1.0,Entregado,1.8
+ENV-11128,2025-06-24,Córdoba,Mar del Plata,TransParaná,Insumos médicos,380.36,52226.86,5,5.0,Entregado,4.4
+ENV-11129,2025-01-07,Córdoba,Mendoza,TransParaná,Autopartes,434.0,75053.43,4,4.0,Entregado,1.3
+ENV-11130,2024-11-10,Mar del Plata,Rosario,NorteTrans,Indumentaria,324.37,36762.07,7,12.0,Retrasado,
+ENV-11131,2024-07-10,Mendoza,Buenos Aires,LogiExpress,Indumentaria,238.38,41964.21,3,2.0,Entregado,4.7
+ENV-11132,2024-08-05,Córdoba,Mar del Plata,LogiExpress,Alimentos envasados,251.34,42442.69,2,2.0,Entregado,2.5
+ENV-11133,2025-03-08,Buenos Aires,Bahía Blanca,LogiExpress,Mobiliario,95.13,11656.94,2,2.0,Entregado,3.1
+ENV-11134,2024-09-11,Córdoba,Bahía Blanca,AndesCargo,Autopartes,58.04,15412.64,1,3.0,Retrasado,
+ENV-11135,2024-10-09,Córdoba,Corrientes,AndesCargo,Autopartes,349.91,53540.11,2,3.0,Entregado,3.9
+ENV-11136,2025-05-22,San Juan,Bahía Blanca,RutaSur,Alimentos envasados,85.93,11940.5,2,,En tránsito,
+ENV-11137,2024-07-08,Bahía Blanca,Buenos Aires,AndesCargo,Autopartes,311.25,66638.55,5,6.0,Entregado,1.7
+ENV-11138,2024-07-10,Neuquén,Córdoba,TransParaná,Material de construcción,71.35,7548.97,3,3.0,Entregado,1.1
+ENV-11139,2024-01-10,La Plata,Córdoba,TransParaná,Autopartes,484.79,88564.6,5,5.0,Entregado,2.9
+ENV-11140,2024-10-24,Buenos Aires,San Juan,AndesCargo,Indumentaria,114.53,21346.19,7,,En tránsito,
+ENV-11141,2024-12-09,Córdoba,San Miguel de Tucumán,NorteTrans,Mobiliario,367.54,92390.6,4,4.0,Entregado,2.0
+ENV-11142,2024-11-04,Salta,Buenos Aires,RutaSur,Mobiliario,445.74,96991.94,6,9.0,Retrasado,
+ENV-11143,2025-06-15,Córdoba,San Miguel de Tucumán,NorteTrans,Insumos médicos,10.85,5313.76,6,7.0,Entregado,2.4
+ENV-11144,2025-03-17,Buenos Aires,La Plata,PampaFlete,Indumentaria,372.31,44940.63,3,2.0,Entregado,4.9
+ENV-11145,2025-04-05,San Juan,Neuquén,NorteTrans,Material de construcción,87.89,22004.79,5,,En tránsito,
+ENV-11146,2024-10-09,Mar del Plata,Neuquén,LogiExpress,Indumentaria,95.69,19336.96,3,,En tránsito,
+ENV-11147,2024-12-21,Mar del Plata,Posadas,LogiExpress,Mobiliario,484.75,82109.15,3,4.0,Retrasado,
+ENV-11148,2024-10-23,Neuquén,Rosario,PampaFlete,Indumentaria,279.29,31780.72,5,,En tránsito,
+ENV-11149,2025-04-09,Resistencia,La Plata,AndesCargo,Mobiliario,109.05,24835.58,1,,En tránsito,
+ENV-11150,2024-12-26,La Plata,Buenos Aires,LogiExpress,Insumos médicos,25.43,5326.58,6,7.0,Retrasado,
+ENV-11151,2024-05-26,Córdoba,Resistencia,RutaSur,Autopartes,98.77,18429.85,6,,En tránsito,
+ENV-11152,2024-09-11,Buenos Aires,Santa Fe,RutaSur,Alimentos envasados,211.57,52447.59,7,11.0,Retrasado,
+ENV-11153,2024-11-14,San Juan,La Plata,PampaFlete,Insumos médicos,218.19,52456.5,2,7.0,Retrasado,
+ENV-11154,2024-09-13,Neuquén,Posadas,TransParaná,Mobiliario,277.36,37098.24,2,2.0,Entregado,3.2
+ENV-11155,2024-04-08,Mar del Plata,Posadas,LogiExpress,Material de construcción,221.23,32317.04,2,7.0,Retrasado,
+ENV-11156,2025-04-22,Salta,San Miguel de Tucumán,LogiExpress,Electrónica,230.91,54861.06,4,4.0,Entregado,1.4
+ENV-11157,2024-09-05,Rosario,Neuquén,RutaSur,Alimentos envasados,256.35,27912.75,5,,En tránsito,
+ENV-11158,2024-05-08,Buenos Aires,Posadas,LogiExpress,Mobiliario,335.2,55596.13,4,,En tránsito,
+ENV-11159,2024-02-26,Posadas,Buenos Aires,AndesCargo,Mobiliario,53.97,12325.46,3,4.0,Entregado,3.8
+ENV-11160,2025-06-07,Posadas,Buenos Aires,AndesCargo,Mobiliario,358.62,73251.92,6,,En tránsito,
+ENV-11161,2024-06-07,Rosario,La Plata,NorteTrans,Mobiliario,155.79,39176.5,3,4.0,Entregado,3.5
+ENV-11162,2024-01-01,Mendoza,Córdoba,AndesCargo,Indumentaria,440.01,75202.43,2,3.0,Entregado,2.9
+ENV-11163,2025-02-04,Posadas,Santa Fe,LogiExpress,Autopartes,150.31,25345.25,1,2.0,Retrasado,
+ENV-11164,2024-09-23,Posadas,San Juan,PampaFlete,Electrónica,340.82,79096.63,7,8.0,Entregado,1.6
+ENV-11165,2024-09-03,Buenos Aires,Mendoza,TransParaná,Mobiliario,256.0,51928.72,2,,En tránsito,
+ENV-11166,2024-04-12,La Plata,San Miguel de Tucumán,NorteTrans,Indumentaria,246.74,49224.37,5,,En tránsito,
+ENV-11167,2024-05-31,Salta,Mar del Plata,LogiExpress,Alimentos envasados,228.81,40778.78,1,1.0,Entregado,1.1
+ENV-11168,2025-03-31,Neuquén,Bahía Blanca,PampaFlete,Alimentos envasados,481.42,79115.44,1,1.0,Entregado,1.0
+ENV-11169,2025-05-30,Rosario,Mar del Plata,PampaFlete,Insumos médicos,451.32,78172.79,2,2.0,Entregado,3.6
+ENV-11170,2024-12-13,San Miguel de Tucumán,Bahía Blanca,NorteTrans,Alimentos envasados,429.4,47036.99,4,5.0,Entregado,4.7
+ENV-11171,2025-05-10,Córdoba,San Juan,NorteTrans,Alimentos envasados,481.3,89025.52,4,,Devuelto,
+ENV-11172,2024-12-22,Rosario,Resistencia,RutaSur,Insumos médicos,415.03,38543.61,5,10.0,Retrasado,
+ENV-11173,2024-04-18,Mendoza,Córdoba,NorteTrans,Autopartes,238.47,52837.57,4,5.0,Entregado,1.4
+ENV-11174,2025-01-28,San Juan,Rosario,NorteTrans,Electrodomésticos,461.23,42880.22,7,11.0,Retrasado,
+ENV-11175,2025-03-28,Posadas,Bahía Blanca,AndesCargo,Material de construcción,303.46,70454.81,7,7.0,Entregado,1.4
+ENV-11176,2024-07-23,Salta,Mar del Plata,TransParaná,Autopartes,126.62,20762.51,2,,En tránsito,
+ENV-11177,2025-06-25,Bahía Blanca,Rosario,LogiExpress,Indumentaria,43.47,6556.33,7,6.0,Entregado,1.8
+ENV-11178,2025-01-03,Resistencia,Rosario,AndesCargo,Mobiliario,284.36,65891.12,7,11.0,Retrasado,
+ENV-11179,2025-04-30,Mendoza,San Juan,TransParaná,Indumentaria,178.56,44230.62,5,5.0,Entregado,2.8
+ENV-11180,2024-03-21,Neuquén,Mar del Plata,AndesCargo,Autopartes,391.3,51937.18,2,,Devuelto,
+ENV-11181,2024-12-04,Buenos Aires,Neuquén,PampaFlete,Electrónica,410.75,55673.12,1,1.0,Entregado,3.8
+ENV-11182,2024-10-21,Córdoba,San Juan,TransParaná,Alimentos envasados,287.89,67617.21,1,6.0,Retrasado,
+ENV-11183,2024-04-23,Mar del Plata,Neuquén,AndesCargo,Electrodomésticos,235.75,56784.38,5,,Cancelado,
+ENV-11184,2024-09-24,Buenos Aires,Mar del Plata,LogiExpress,Material de construcción,444.07,41019.8,2,2.0,Entregado,4.7
+ENV-11185,2025-05-20,Neuquén,Buenos Aires,TransParaná,Electrodomésticos,402.93,72882.48,1,,Cancelado,
+ENV-11186,2024-03-23,San Miguel de Tucumán,Córdoba,LogiExpress,Electrodomésticos,473.33,60237.51,5,9.0,Retrasado,
+ENV-11187,2024-12-24,Salta,Corrientes,TransParaná,Electrodomésticos,152.06,37061.83,4,4.0,Entregado,4.7
+ENV-11188,2025-01-23,Buenos Aires,Posadas,TransParaná,Electrónica,369.09,64824.08,6,7.0,Entregado,3.8
+ENV-11189,2024-05-21,Mar del Plata,Resistencia,LogiExpress,Material de construcción,59.44,13735.13,1,5.0,Retrasado,
+ENV-11190,2024-02-29,Mendoza,Mar del Plata,LogiExpress,Electrodomésticos,46.45,5328.02,2,1.0,Entregado,5.0
+ENV-11191,2024-09-12,Buenos Aires,San Juan,NorteTrans,Electrodomésticos,38.77,4888.26,7,6.0,Entregado,2.3
+ENV-11192,2024-10-26,Corrientes,Bahía Blanca,TransParaná,Indumentaria,199.21,40347.78,2,3.0,Entregado,2.0
+ENV-11193,2024-12-31,Santa Fe,Mendoza,LogiExpress,Alimentos envasados,222.05,30608.52,7,9.0,Retrasado,
+ENV-11194,2025-06-23,Posadas,Neuquén,TransParaná,Electrónica,349.04,58431.03,3,3.0,Entregado,3.8
+ENV-11195,2024-03-21,Corrientes,Salta,RutaSur,Alimentos envasados,456.07,103525.39,2,,En tránsito,
+ENV-11196,2024-05-05,Bahía Blanca,Santa Fe,TransParaná,Autopartes,362.59,78165.73,3,,Devuelto,
+ENV-11197,2025-04-09,Bahía Blanca,Salta,NorteTrans,Electrónica,11.13,3648.56,1,,Devuelto,
+ENV-11198,2024-03-02,La Plata,San Juan,AndesCargo,Mobiliario,192.28,17454.98,3,8.0,Retrasado,
+ENV-11199,2025-01-23,Buenos Aires,La Plata,TransParaná,Material de construcción,215.83,20446.73,2,3.0,Entregado,4.7
+ENV-11200,2024-09-25,San Juan,Corrientes,RutaSur,Electrónica,108.66,11512.39,7,12.0,Retrasado,
+ENV-11201,2024-02-28,Posadas,Mar del Plata,NorteTrans,Alimentos envasados,276.87,69811.71,7,6.0,Entregado,4.4
+ENV-11202,2025-06-15,Santa Fe,Salta,LogiExpress,Autopartes,480.17,79542.97,3,2.0,Entregado,1.5
+ENV-11203,2024-10-07,Buenos Aires,San Miguel de Tucumán,NorteTrans,Electrodomésticos,385.78,52191.07,1,1.0,Entregado,3.5
+ENV-11204,2024-09-13,San Miguel de Tucumán,La Plata,NorteTrans,Material de construcción,405.22,75111.85,7,8.0,Entregado,4.3
+ENV-11205,2025-04-18,Posadas,Rosario,LogiExpress,Mobiliario,220.23,37996.19,1,,En tránsito,
+ENV-11206,2024-08-11,Neuquén,San Juan,PampaFlete,Material de construcción,290.0,29864.27,4,5.0,Retrasado,
+ENV-11207,2024-09-21,Córdoba,Santa Fe,TransParaná,Insumos médicos,130.14,22429.46,7,7.0,Entregado,1.6
+ENV-11208,2024-08-26,Corrientes,Bahía Blanca,AndesCargo,Material de construcción,19.73,6525.51,1,2.0,Entregado,1.2
+ENV-11209,2024-09-22,Bahía Blanca,Mendoza,AndesCargo,Electrodomésticos,8.55,4535.63,3,,Devuelto,
+ENV-11210,2024-04-21,Corrientes,Mendoza,RutaSur,Material de construcción,222.18,38168.96,1,2.0,Entregado,3.3
+ENV-11211,2025-03-01,Posadas,San Juan,NorteTrans,Material de construcción,213.52,27918.85,1,2.0,Entregado,2.3
+ENV-11212,2025-04-26,Mar del Plata,Bahía Blanca,RutaSur,Insumos médicos,16.06,3517.52,3,4.0,Entregado,4.6
+ENV-11213,2024-08-04,Buenos Aires,Rosario,PampaFlete,Material de construcción,156.9,33998.79,7,,En tránsito,
+ENV-11214,2024-02-03,Mendoza,Salta,PampaFlete,Indumentaria,190.85,48337.91,6,8.0,Retrasado,
+ENV-11215,2025-05-30,San Juan,Mendoza,PampaFlete,Electrodomésticos,274.34,43778.15,5,6.0,Entregado,3.4
+ENV-11216,2025-03-27,Neuquén,Santa Fe,PampaFlete,Material de construcción,97.91,20185.23,3,3.0,Entregado,2.0
+ENV-11217,2025-04-11,Resistencia,San Miguel de Tucumán,TransParaná,Electrónica,346.69,56856.76,3,4.0,Retrasado,
+ENV-11218,2025-06-01,San Miguel de Tucumán,Córdoba,RutaSur,Electrónica,326.84,61397.26,1,4.0,Retrasado,
+ENV-11219,2024-09-07,Mendoza,Neuquén,TransParaná,Alimentos envasados,337.22,67165.93,7,7.0,Entregado,2.4
+ENV-11220,2025-03-07,Córdoba,Rosario,LogiExpress,Autopartes,491.63,89553.37,5,,Devuelto,
+ENV-11221,2024-01-16,San Juan,Rosario,LogiExpress,Mobiliario,209.6,46323.09,2,1.0,Entregado,4.0
+ENV-11222,2025-03-17,Rosario,San Juan,AndesCargo,Electrónica,83.88,9538.8,1,2.0,Entregado,4.6
+ENV-11223,2024-09-04,San Miguel de Tucumán,Rosario,LogiExpress,Material de construcción,147.05,22745.49,6,,Cancelado,
+ENV-11224,2024-04-20,Corrientes,Neuquén,PampaFlete,Electrónica,37.34,11706.57,6,5.0,Entregado,3.5
+ENV-11225,2024-10-23,Bahía Blanca,San Juan,LogiExpress,Indumentaria,350.21,73992.12,7,11.0,Retrasado,
+ENV-11226,2025-01-13,Rosario,Buenos Aires,PampaFlete,Alimentos envasados,227.04,31472.84,6,7.0,Entregado,4.8
+ENV-11227,2025-05-20,Córdoba,La Plata,RutaSur,Electrónica,282.28,67591.32,3,2.0,Entregado,2.1
+ENV-11228,2024-05-26,Mar del Plata,San Miguel de Tucumán,TransParaná,Autopartes,407.09,86380.21,1,,Devuelto,
+ENV-11229,2024-11-17,Mar del Plata,Corrientes,RutaSur,Mobiliario,142.75,15481.56,1,1.0,Entregado,1.9
+ENV-11230,2024-04-18,Rosario,San Miguel de Tucumán,RutaSur,Insumos médicos,333.38,35678.8,2,,En tránsito,
+ENV-11231,2024-07-18,Buenos Aires,Neuquén,AndesCargo,Electrónica,416.34,36139.51,1,1.0,Entregado,3.9
+ENV-11232,2024-10-29,Santa Fe,Rosario,LogiExpress,Electrónica,353.31,80613.43,1,2.0,Entregado,3.0
+ENV-11233,2024-10-12,Córdoba,San Juan,TransParaná,Autopartes,58.67,8919.25,6,7.0,Entregado,3.9
+ENV-11234,2024-12-09,San Miguel de Tucumán,Rosario,PampaFlete,Material de construcción,315.5,55189.01,3,7.0,Retrasado,
+ENV-11235,2024-04-12,San Juan,Buenos Aires,LogiExpress,Electrodomésticos,159.1,37639.01,6,7.0,Entregado,4.8
+ENV-11236,2024-05-20,Neuquén,Buenos Aires,TransParaná,Alimentos envasados,188.42,47467.78,5,,En tránsito,
+ENV-11237,2024-07-10,Salta,Rosario,LogiExpress,Autopartes,141.66,18804.53,6,6.0,Entregado,1.0
+ENV-11238,2024-08-01,Córdoba,Santa Fe,PampaFlete,Electrónica,89.47,14675.45,6,,Devuelto,
+ENV-11239,2024-12-23,Neuquén,Corrientes,TransParaná,Autopartes,328.64,37601.43,4,5.0,Entregado,4.5
+ENV-11240,2025-02-05,Neuquén,Salta,LogiExpress,Indumentaria,178.89,29679.12,5,,En tránsito,
+ENV-11241,2025-03-05,San Juan,Resistencia,RutaSur,Mobiliario,163.04,32192.86,4,,En tránsito,
+ENV-11242,2024-12-21,San Miguel de Tucumán,Bahía Blanca,AndesCargo,Mobiliario,199.35,22993.25,6,,En tránsito,
+ENV-11243,2024-08-28,Corrientes,Mar del Plata,NorteTrans,Electrónica,145.82,26970.43,1,,En tránsito,
+ENV-11244,2024-09-24,Buenos Aires,Corrientes,RutaSur,Alimentos envasados,205.91,46355.67,6,9.0,Retrasado,
+ENV-11245,2025-05-12,San Juan,Buenos Aires,RutaSur,Electrónica,170.25,38581.42,6,8.0,Retrasado,
+ENV-11246,2024-07-30,Mendoza,Neuquén,TransParaná,Insumos médicos,55.6,15626.83,7,8.0,Entregado,3.4
+ENV-11247,2025-01-23,Buenos Aires,Resistencia,AndesCargo,Indumentaria,166.98,25785.4,1,2.0,Entregado,3.6
+ENV-11248,2024-07-22,Santa Fe,Mendoza,RutaSur,Alimentos envasados,419.16,64011.45,2,,Cancelado,
+ENV-11249,2024-12-05,Resistencia,Rosario,RutaSur,Electrodomésticos,276.7,34368.88,4,3.0,Entregado,4.0
+ENV-11250,2025-02-11,Santa Fe,Córdoba,PampaFlete,Autopartes,242.71,27146.15,7,,En tránsito,
+ENV-11251,2024-09-10,Neuquén,Posadas,NorteTrans,Electrónica,375.08,83290.58,1,1.0,Entregado,1.5
+ENV-11252,2024-03-19,Bahía Blanca,La Plata,AndesCargo,Electrodomésticos,361.2,77248.0,1,2.0,Entregado,4.0
+ENV-11253,2024-04-07,Santa Fe,Neuquén,TransParaná,Alimentos envasados,396.41,46819.77,6,7.0,Entregado,4.1
+ENV-11254,2024-01-24,Mar del Plata,Corrientes,NorteTrans,Mobiliario,229.72,25193.47,3,6.0,Retrasado,
+ENV-11255,2024-04-05,Mar del Plata,La Plata,LogiExpress,Autopartes,280.72,48293.36,2,2.0,Entregado,2.5
+ENV-11256,2025-01-16,Salta,Resistencia,LogiExpress,Electrodomésticos,357.43,58020.45,7,8.0,Entregado,2.6
+ENV-11257,2025-05-03,Mendoza,Santa Fe,RutaSur,Indumentaria,321.59,46425.75,5,4.0,Entregado,1.4
+ENV-11258,2024-09-12,Rosario,La Plata,LogiExpress,Autopartes,201.9,46725.6,1,1.0,Entregado,1.2
+ENV-11259,2024-11-14,Salta,La Plata,LogiExpress,Electrónica,417.24,38191.36,6,6.0,Entregado,4.5
+ENV-11260,2025-05-15,La Plata,Resistencia,TransParaná,Mobiliario,156.85,31238.08,5,5.0,Entregado,3.1
+ENV-11261,2024-03-24,Posadas,Bahía Blanca,NorteTrans,Electrodomésticos,213.14,20677.69,1,,En tránsito,
+ENV-11262,2024-05-04,Rosario,Corrientes,NorteTrans,Electrónica,219.08,54321.72,2,1.0,Entregado,3.0
+ENV-11263,2025-05-13,Neuquén,Posadas,PampaFlete,Indumentaria,437.17,66573.0,2,3.0,Entregado,2.7
+ENV-11264,2024-10-04,La Plata,Resistencia,NorteTrans,Insumos médicos,307.74,46186.97,5,5.0,Entregado,2.2
+ENV-11265,2025-01-15,Neuquén,Mendoza,PampaFlete,Insumos médicos,125.99,22833.81,5,6.0,Entregado,1.7
+ENV-11266,2024-01-11,Bahía Blanca,San Juan,LogiExpress,Electrodomésticos,90.02,17385.03,3,3.0,Entregado,2.2
+ENV-11267,2024-04-06,Mendoza,La Plata,NorteTrans,Insumos médicos,165.85,16662.64,5,5.0,Entregado,1.3
+ENV-11268,2024-12-19,Neuquén,Santa Fe,TransParaná,Electrónica,463.98,61328.27,6,5.0,Entregado,3.3
+ENV-11269,2025-02-16,La Plata,Mar del Plata,PampaFlete,Insumos médicos,270.74,52700.81,3,4.0,Entregado,1.4
+ENV-11270,2024-09-26,Mendoza,San Miguel de Tucumán,TransParaná,Electrónica,63.79,12879.45,5,6.0,Retrasado,
+ENV-11271,2024-10-10,San Miguel de Tucumán,Neuquén,PampaFlete,Autopartes,368.76,70883.35,7,,En tránsito,
+ENV-11272,2024-08-09,Rosario,Buenos Aires,TransParaná,Mobiliario,464.81,86632.99,1,,En tránsito,
+ENV-11273,2024-03-20,Posadas,Buenos Aires,RutaSur,Material de construcción,256.1,41792.85,1,1.0,Entregado,2.2
+ENV-11274,2025-02-06,Resistencia,Córdoba,TransParaná,Material de construcción,353.27,52177.57,4,4.0,Entregado,3.1
+ENV-11275,2024-06-19,San Juan,Corrientes,TransParaná,Mobiliario,355.82,81170.42,6,6.0,Entregado,3.8
+ENV-11276,2025-03-21,La Plata,Bahía Blanca,AndesCargo,Material de construcción,89.42,22958.55,6,6.0,Entregado,3.9
+ENV-11277,2024-07-14,Mendoza,Neuquén,PampaFlete,Autopartes,187.42,47715.01,4,,Devuelto,
+ENV-11278,2024-07-18,Salta,San Miguel de Tucumán,PampaFlete,Alimentos envasados,155.54,16353.77,1,2.0,Entregado,3.0
+ENV-11279,2024-02-04,Buenos Aires,Neuquén,RutaSur,Alimentos envasados,321.02,50407.2,6,6.0,Entregado,2.1
+ENV-11280,2025-04-27,Buenos Aires,Neuquén,AndesCargo,Indumentaria,227.51,27296.53,5,6.0,Entregado,1.2
+ENV-11281,2024-06-05,Buenos Aires,Neuquén,NorteTrans,Indumentaria,435.52,46137.55,6,8.0,Retrasado,
+ENV-11282,2024-03-04,Buenos Aires,Santa Fe,NorteTrans,Electrodomésticos,429.02,57190.47,3,2.0,Entregado,2.3
+ENV-11283,2024-06-22,Neuquén,San Juan,RutaSur,Electrónica,472.18,82072.72,5,6.0,Entregado,2.7
+ENV-11284,2024-03-07,Neuquén,Bahía Blanca,AndesCargo,Electrodomésticos,74.18,10228.3,2,3.0,Entregado,2.1
+ENV-11285,2025-02-23,Mendoza,Resistencia,PampaFlete,Alimentos envasados,373.54,83596.86,2,3.0,Entregado,3.2
+ENV-11286,2024-03-29,Córdoba,Mar del Plata,LogiExpress,Indumentaria,44.54,11470.45,5,5.0,Entregado,1.7
+ENV-11287,2024-06-22,Corrientes,Bahía Blanca,AndesCargo,Autopartes,109.15,16384.77,7,6.0,Entregado,2.2
+ENV-11288,2024-05-15,Neuquén,Bahía Blanca,TransParaná,Material de construcción,189.97,25666.12,3,2.0,Entregado,2.7
+ENV-11289,2024-07-23,Posadas,Mendoza,RutaSur,Material de construcción,130.05,20853.89,2,2.0,Entregado,3.3
+ENV-11290,2025-06-19,San Miguel de Tucumán,Posadas,NorteTrans,Electrónica,343.68,40328.65,4,5.0,Entregado,1.6
+ENV-11291,2025-03-20,Corrientes,Mendoza,NorteTrans,Alimentos envasados,405.55,88360.35,3,4.0,Entregado,1.4
+ENV-11292,2024-08-11,Resistencia,Mendoza,RutaSur,Insumos médicos,16.21,3760.36,4,4.0,Entregado,2.9
+ENV-11293,2025-01-16,Salta,Neuquén,RutaSur,Indumentaria,329.32,78108.86,5,9.0,Retrasado,
+ENV-11294,2024-06-11,Neuquén,San Miguel de Tucumán,AndesCargo,Insumos médicos,238.01,35420.56,4,,En tránsito,
+ENV-11295,2024-06-15,San Juan,San Miguel de Tucumán,RutaSur,Mobiliario,93.49,10347.93,4,5.0,Entregado,3.4
+ENV-11296,2025-02-12,Bahía Blanca,Mar del Plata,NorteTrans,Electrónica,126.66,19513.63,4,3.0,Entregado,2.2
+ENV-11297,2024-04-20,San Juan,Mendoza,PampaFlete,Electrodomésticos,387.15,95260.67,4,4.0,Entregado,1.7
+ENV-11298,2025-06-20,Rosario,San Miguel de Tucumán,PampaFlete,Electrodomésticos,376.05,39720.59,2,7.0,Retrasado,
+ENV-11299,2024-12-20,Córdoba,San Miguel de Tucumán,TransParaná,Insumos médicos,83.09,7527.84,4,8.0,Retrasado,
+ENV-11300,2024-07-08,La Plata,San Miguel de Tucumán,AndesCargo,Material de construcción,218.56,45275.5,2,1.0,Entregado,1.0
+ENV-11301,2025-04-27,Rosario,Mar del Plata,AndesCargo,Electrónica,343.55,71077.27,5,,Cancelado,
+ENV-11302,2024-09-05,Posadas,Salta,NorteTrans,Electrónica,194.09,28869.63,7,6.0,Entregado,4.1
+ENV-11303,2025-03-10,San Juan,La Plata,NorteTrans,Electrodomésticos,267.29,39319.29,5,5.0,Entregado,1.9
+ENV-11304,2025-01-12,Corrientes,Rosario,TransParaná,Electrónica,250.98,22144.23,3,6.0,Retrasado,
+ENV-11305,2024-08-23,San Juan,Córdoba,NorteTrans,Indumentaria,250.22,23154.64,2,,En tránsito,
+ENV-11306,2024-07-03,San Miguel de Tucumán,Salta,NorteTrans,Electrodomésticos,142.84,23373.35,4,6.0,Retrasado,
+ENV-11307,2024-06-16,La Plata,Salta,TransParaná,Indumentaria,341.33,77375.96,4,,En tránsito,
+ENV-11308,2024-04-13,San Miguel de Tucumán,Bahía Blanca,NorteTrans,Electrónica,401.87,34282.32,6,6.0,Entregado,3.7
+ENV-11309,2025-02-15,Buenos Aires,Santa Fe,NorteTrans,Indumentaria,385.79,51878.88,4,,En tránsito,
+ENV-11310,2025-05-29,Corrientes,Posadas,LogiExpress,Indumentaria,356.16,82534.26,3,3.0,Entregado,4.1
+ENV-11311,2024-03-22,Mar del Plata,Corrientes,LogiExpress,Alimentos envasados,3.97,3226.45,2,,En tránsito,
+ENV-11312,2025-04-10,Mendoza,Corrientes,PampaFlete,Mobiliario,232.65,22857.61,4,3.0,Entregado,2.5
+ENV-11313,2025-01-13,San Juan,Corrientes,NorteTrans,Electrodomésticos,213.14,43925.96,3,,En tránsito,
+ENV-11314,2024-10-27,Santa Fe,La Plata,TransParaná,Indumentaria,9.25,3340.44,3,3.0,Entregado,2.4
+ENV-11315,2025-02-09,Buenos Aires,Corrientes,NorteTrans,Mobiliario,42.48,6398.33,2,4.0,Retrasado,
+ENV-11316,2025-04-14,Mar del Plata,La Plata,RutaSur,Mobiliario,122.43,29564.4,6,7.0,Entregado,1.2
+ENV-11317,2024-05-30,San Miguel de Tucumán,Mar del Plata,AndesCargo,Alimentos envasados,191.27,47872.76,5,6.0,Retrasado,
+ENV-11318,2024-07-07,Mar del Plata,Salta,AndesCargo,Electrónica,360.94,75144.41,6,6.0,Entregado,4.9
+ENV-11319,2024-09-24,Resistencia,Mendoza,PampaFlete,Electrodomésticos,257.26,59049.84,3,4.0,Entregado,2.5
+ENV-11320,2024-10-08,Salta,Mendoza,LogiExpress,Electrónica,389.27,51641.25,6,7.0,Entregado,4.6
+ENV-11321,2024-01-06,Neuquén,La Plata,RutaSur,Alimentos envasados,9.85,2306.2,4,3.0,Entregado,2.8
+ENV-11322,2024-04-09,Resistencia,Neuquén,RutaSur,Alimentos envasados,112.8,23672.59,2,,En tránsito,
+ENV-11323,2025-04-16,Bahía Blanca,Resistencia,PampaFlete,Electrodomésticos,317.57,44626.5,5,5.0,Entregado,2.4
+ENV-11324,2024-06-04,San Miguel de Tucumán,Mar del Plata,LogiExpress,Insumos médicos,427.25,72252.38,4,,Devuelto,
+ENV-11325,2025-02-16,Neuquén,Mar del Plata,RutaSur,Material de construcción,426.22,106294.8,1,2.0,Entregado,1.3
+ENV-11326,2024-11-07,Bahía Blanca,Santa Fe,RutaSur,Insumos médicos,226.02,36929.68,3,3.0,Entregado,3.5
+ENV-11327,2024-01-24,Corrientes,Mar del Plata,LogiExpress,Autopartes,486.69,86700.39,7,,En tránsito,
+ENV-11328,2025-01-22,Mar del Plata,Corrientes,TransParaná,Alimentos envasados,48.94,8711.78,5,6.0,Retrasado,
+ENV-11329,2025-02-14,Rosario,San Juan,TransParaná,Alimentos envasados,176.34,23386.09,5,5.0,Entregado,2.3
+ENV-11330,2024-11-21,San Miguel de Tucumán,Bahía Blanca,AndesCargo,Mobiliario,266.49,33026.85,5,6.0,Entregado,2.1
+ENV-11331,2024-06-30,San Juan,Salta,TransParaná,Insumos médicos,2.17,2887.07,4,7.0,Retrasado,
+ENV-11332,2025-03-04,Neuquén,Córdoba,LogiExpress,Indumentaria,94.84,9115.9,4,4.0,Entregado,3.4
+ENV-11333,2024-11-28,Bahía Blanca,Mar del Plata,AndesCargo,Indumentaria,125.35,23839.41,5,,Devuelto,
+ENV-11334,2025-02-02,San Miguel de Tucumán,Buenos Aires,NorteTrans,Mobiliario,255.91,31653.6,5,,Devuelto,
+ENV-11335,2024-06-28,San Miguel de Tucumán,Resistencia,TransParaná,Autopartes,161.7,23725.89,4,6.0,Retrasado,
+ENV-11336,2024-09-07,Corrientes,Salta,LogiExpress,Mobiliario,222.1,27843.0,6,7.0,Entregado,3.0
+ENV-11337,2024-12-05,Córdoba,Posadas,PampaFlete,Electrodomésticos,122.81,25574.07,7,9.0,Retrasado,
+ENV-11338,2025-06-16,Neuquén,Bahía Blanca,LogiExpress,Indumentaria,35.65,6529.84,4,4.0,Entregado,3.9
+ENV-11339,2024-01-25,Corrientes,Bahía Blanca,PampaFlete,Electrodomésticos,413.96,39853.31,4,4.0,Entregado,2.5
+ENV-11340,2025-03-26,Bahía Blanca,Santa Fe,NorteTrans,Indumentaria,52.26,14101.19,4,3.0,Entregado,3.9
+ENV-11341,2024-12-13,San Miguel de Tucumán,Salta,NorteTrans,Indumentaria,397.88,46783.28,2,1.0,Entregado,2.8
+ENV-11342,2024-09-23,Bahía Blanca,Salta,TransParaná,Alimentos envasados,148.0,25496.38,3,,En tránsito,
+ENV-11343,2024-02-06,Corrientes,La Plata,PampaFlete,Material de construcción,74.44,10657.78,7,9.0,Retrasado,
+ENV-11344,2024-10-25,Corrientes,San Miguel de Tucumán,NorteTrans,Alimentos envasados,284.04,39720.88,3,5.0,Retrasado,
+ENV-11345,2024-05-11,Rosario,Resistencia,NorteTrans,Electrodomésticos,146.52,23383.98,2,3.0,Entregado,4.4
+ENV-11346,2024-01-13,Corrientes,La Plata,TransParaná,Electrónica,360.71,77559.05,3,3.0,Entregado,2.9
+ENV-11347,2024-06-08,San Juan,Rosario,RutaSur,Mobiliario,157.49,25285.64,5,6.0,Entregado,3.6
+ENV-11348,2024-06-28,Posadas,Santa Fe,LogiExpress,Material de construcción,448.62,39842.43,4,,Devuelto,
+ENV-11349,2024-08-17,Mendoza,San Miguel de Tucumán,TransParaná,Autopartes,304.52,62887.41,2,2.0,Entregado,2.4
+ENV-11350,2024-01-13,Salta,Neuquén,NorteTrans,Autopartes,373.26,84292.43,7,,En tránsito,
+ENV-11351,2024-02-03,Bahía Blanca,Mendoza,RutaSur,Indumentaria,49.87,7451.19,4,5.0,Entregado,4.9
+ENV-11352,2025-06-19,Buenos Aires,Santa Fe,PampaFlete,Autopartes,128.41,28638.71,2,1.0,Entregado,1.9
+ENV-11353,2024-02-11,Bahía Blanca,Salta,TransParaná,Indumentaria,276.21,27361.67,5,8.0,Retrasado,
+ENV-11354,2024-11-06,San Juan,Rosario,PampaFlete,Mobiliario,114.18,22455.93,1,1.0,Entregado,1.4
+ENV-11355,2024-11-22,San Juan,Resistencia,AndesCargo,Indumentaria,317.14,36752.28,7,,En tránsito,
+ENV-11356,2024-08-08,Salta,Mendoza,AndesCargo,Indumentaria,243.87,45067.08,5,,Cancelado,
+ENV-11357,2024-07-18,Bahía Blanca,Salta,NorteTrans,Electrónica,307.4,48936.18,5,6.0,Entregado,3.4
+ENV-11358,2024-12-02,Salta,Bahía Blanca,TransParaná,Autopartes,257.34,63459.51,5,5.0,Entregado,2.4
+ENV-11359,2024-11-12,Neuquén,Santa Fe,PampaFlete,Electrodomésticos,56.18,12675.95,6,6.0,Entregado,2.3
+ENV-11360,2024-06-16,Santa Fe,Salta,LogiExpress,Mobiliario,33.25,6363.57,2,,Cancelado,
+ENV-11361,2024-07-06,San Miguel de Tucumán,Bahía Blanca,NorteTrans,Material de construcción,381.54,46107.25,2,1.0,Entregado,4.1
+ENV-11362,2024-11-03,Salta,Córdoba,NorteTrans,Electrónica,285.72,31257.75,5,7.0,Retrasado,
+ENV-11363,2024-06-09,Resistencia,Rosario,TransParaná,Alimentos envasados,490.59,96220.39,3,8.0,Retrasado,
+ENV-11364,2024-11-06,Mendoza,San Miguel de Tucumán,LogiExpress,Material de construcción,153.46,33808.42,3,5.0,Retrasado,
+ENV-11365,2025-02-06,Salta,La Plata,LogiExpress,Electrónica,3.33,1436.8,7,7.0,Entregado,2.4
+ENV-11366,2024-10-07,Resistencia,Rosario,LogiExpress,Material de construcción,104.7,22369.05,1,3.0,Retrasado,
+ENV-11367,2025-01-26,Buenos Aires,Mar del Plata,LogiExpress,Mobiliario,279.26,59918.73,3,,Cancelado,
+ENV-11368,2024-03-17,Posadas,La Plata,AndesCargo,Mobiliario,163.08,28648.09,2,1.0,Entregado,4.8
+ENV-11369,2025-02-03,Buenos Aires,Posadas,NorteTrans,Electrónica,243.78,33129.0,6,7.0,Entregado,1.2
+ENV-11370,2024-10-09,Buenos Aires,Bahía Blanca,RutaSur,Insumos médicos,185.04,44634.47,5,,Devuelto,
+ENV-11371,2024-11-28,San Juan,Bahía Blanca,AndesCargo,Alimentos envasados,207.18,22795.97,7,8.0,Entregado,3.3
+ENV-11372,2024-09-08,Santa Fe,Córdoba,LogiExpress,Alimentos envasados,286.58,61240.12,3,,En tránsito,
+ENV-11373,2024-03-10,Bahía Blanca,Buenos Aires,TransParaná,Mobiliario,355.85,50094.51,7,8.0,Entregado,4.0
+ENV-11374,2025-04-24,Mendoza,Rosario,RutaSur,Alimentos envasados,181.42,23579.18,2,2.0,Entregado,2.0
+ENV-11375,2024-05-02,Bahía Blanca,Buenos Aires,TransParaná,Electrodomésticos,205.68,32027.44,6,,En tránsito,
+ENV-11376,2025-06-08,Posadas,Santa Fe,AndesCargo,Material de construcción,283.07,73457.86,3,2.0,Entregado,4.2
+ENV-11377,2024-12-07,Salta,La Plata,PampaFlete,Indumentaria,367.35,67626.7,6,5.0,Entregado,3.1
+ENV-11378,2025-04-24,Resistencia,Santa Fe,AndesCargo,Electrónica,496.48,105598.37,5,6.0,Entregado,4.3
+ENV-11379,2024-06-04,Salta,Santa Fe,NorteTrans,Electrónica,36.98,8380.63,6,6.0,Entregado,4.6
+ENV-11380,2024-01-07,Mar del Plata,Neuquén,RutaSur,Alimentos envasados,9.93,2742.48,5,5.0,Entregado,4.4
+ENV-11381,2025-06-29,Corrientes,Bahía Blanca,RutaSur,Material de construcción,332.87,72134.29,4,5.0,Entregado,4.6
+ENV-11382,2024-06-05,Bahía Blanca,San Juan,PampaFlete,Electrodomésticos,386.61,45431.32,2,,Devuelto,
+ENV-11383,2024-05-10,Santa Fe,Neuquén,AndesCargo,Autopartes,477.35,66049.64,5,5.0,Entregado,3.6
+ENV-11384,2025-03-10,Mendoza,San Miguel de Tucumán,TransParaná,Insumos médicos,468.18,56132.69,3,5.0,Retrasado,
+ENV-11385,2025-01-19,San Juan,Salta,AndesCargo,Electrodomésticos,433.83,98725.17,1,1.0,Entregado,2.8
+ENV-11386,2025-01-24,Mar del Plata,Mendoza,TransParaná,Indumentaria,407.34,39954.73,5,,En tránsito,
+ENV-11387,2024-05-03,Rosario,Posadas,TransParaná,Autopartes,302.62,64069.52,4,5.0,Entregado,1.8
+ENV-11388,2025-01-03,Córdoba,Posadas,PampaFlete,Electrodomésticos,128.01,14320.33,4,,Devuelto,
+ENV-11389,2025-02-13,Mar del Plata,Posadas,LogiExpress,Electrónica,177.66,45367.32,7,6.0,Entregado,4.8
+ENV-11390,2024-03-27,Neuquén,La Plata,TransParaná,Alimentos envasados,405.18,93289.42,6,7.0,Entregado,3.9
+ENV-11391,2024-05-24,San Juan,San Miguel de Tucumán,AndesCargo,Insumos médicos,89.09,9064.21,7,6.0,Entregado,3.8
+ENV-11392,2024-08-02,Resistencia,Buenos Aires,AndesCargo,Insumos médicos,330.65,48882.86,7,8.0,Entregado,2.7
+ENV-11393,2024-07-04,Rosario,Corrientes,TransParaná,Electrónica,393.39,34486.35,3,2.0,Entregado,3.5
+ENV-11394,2024-11-24,San Juan,Posadas,RutaSur,Insumos médicos,166.13,38978.11,1,1.0,Entregado,4.7
+ENV-11395,2025-06-21,Buenos Aires,Corrientes,LogiExpress,Indumentaria,79.51,9305.69,2,,En tránsito,
+ENV-11396,2025-05-02,Mar del Plata,Córdoba,AndesCargo,Electrodomésticos,428.14,74152.26,4,4.0,Entregado,2.2
+ENV-11397,2024-11-26,Salta,La Plata,TransParaná,Mobiliario,183.11,36040.46,6,7.0,Entregado,3.0
+ENV-11398,2024-07-19,Posadas,San Juan,PampaFlete,Indumentaria,257.61,56738.81,2,1.0,Entregado,4.0
+ENV-11399,2024-04-17,Bahía Blanca,Mar del Plata,RutaSur,Mobiliario,125.71,26910.83,2,4.0,Retrasado,
+ENV-11400,2025-06-13,Neuquén,Corrientes,PampaFlete,Insumos médicos,380.07,40470.5,5,5.0,Entregado,3.3
+ENV-11401,2025-01-29,San Juan,Posadas,AndesCargo,Electrodomésticos,397.2,98453.63,6,5.0,Entregado,4.3
+ENV-11402,2024-11-26,Mendoza,Rosario,LogiExpress,Electrónica,240.65,55309.51,1,2.0,Entregado,2.8
+ENV-11403,2024-09-26,Mendoza,Santa Fe,PampaFlete,Material de construcción,59.35,9987.33,5,9.0,Retrasado,
+ENV-11404,2024-12-15,San Miguel de Tucumán,Rosario,RutaSur,Material de construcción,386.12,61583.62,7,11.0,Retrasado,
+ENV-11405,2024-03-05,Resistencia,Santa Fe,RutaSur,Indumentaria,213.54,19864.07,7,7.0,Entregado,1.9
+ENV-11406,2024-05-03,Salta,San Juan,AndesCargo,Mobiliario,356.49,37542.41,5,,En tránsito,
+ENV-11407,2025-05-31,Mar del Plata,Corrientes,AndesCargo,Autopartes,199.08,50778.04,2,,En tránsito,
+ENV-11408,2024-08-15,Rosario,San Juan,NorteTrans,Insumos médicos,99.74,22418.35,7,6.0,Entregado,3.3
+ENV-11409,2025-06-29,Santa Fe,Corrientes,AndesCargo,Insumos médicos,269.96,56425.61,3,,En tránsito,
+ENV-11410,2024-06-18,San Miguel de Tucumán,Rosario,AndesCargo,Insumos médicos,429.54,53711.55,6,7.0,Entregado,3.2
+ENV-11411,2024-10-12,Corrientes,Mar del Plata,TransParaná,Mobiliario,148.6,37577.99,1,1.0,Entregado,2.9
+ENV-11412,2024-01-01,Rosario,Resistencia,RutaSur,Indumentaria,354.32,69611.3,1,1.0,Entregado,1.2
+ENV-11413,2025-05-07,Mar del Plata,Rosario,TransParaná,Autopartes,382.41,85932.14,7,6.0,Entregado,2.6
+ENV-11414,2025-02-04,Rosario,Bahía Blanca,LogiExpress,Alimentos envasados,124.66,18464.46,5,4.0,Entregado,1.6
+ENV-11415,2024-06-04,Mar del Plata,Córdoba,NorteTrans,Electrodomésticos,221.97,45525.9,2,,Cancelado,
+ENV-11416,2024-11-14,Neuquén,Córdoba,PampaFlete,Mobiliario,385.94,71219.61,5,4.0,Entregado,2.2
+ENV-11417,2025-04-10,Córdoba,Corrientes,NorteTrans,Alimentos envasados,440.17,93953.33,2,1.0,Entregado,4.8
+ENV-11418,2024-04-25,Buenos Aires,Salta,RutaSur,Mobiliario,213.24,25440.27,6,6.0,Entregado,4.0
+ENV-11419,2024-03-31,Mendoza,Corrientes,AndesCargo,Mobiliario,301.86,56295.99,6,,Cancelado,
+ENV-11420,2025-03-07,Posadas,Bahía Blanca,LogiExpress,Alimentos envasados,53.04,13791.46,1,2.0,Entregado,4.6
+ENV-11421,2025-03-05,Neuquén,Santa Fe,RutaSur,Mobiliario,491.55,47020.4,6,6.0,Entregado,2.0
+ENV-11422,2025-03-20,Salta,Mendoza,PampaFlete,Electrónica,52.43,13426.16,6,6.0,Entregado,3.4
+ENV-11423,2024-02-13,Posadas,Neuquén,LogiExpress,Indumentaria,295.38,66365.88,5,4.0,Entregado,1.5
+ENV-11424,2025-03-07,Resistencia,Mendoza,RutaSur,Mobiliario,197.18,42092.37,7,,Devuelto,
+ENV-11425,2025-06-19,Posadas,Salta,PampaFlete,Electrónica,470.13,104670.2,1,,Devuelto,
+ENV-11426,2024-07-04,Neuquén,Buenos Aires,TransParaná,Electrodomésticos,473.0,48586.52,1,2.0,Entregado,3.9
+ENV-11427,2024-12-18,Posadas,La Plata,RutaSur,Electrodomésticos,486.8,61140.52,3,,Devuelto,
+ENV-11428,2024-09-26,San Miguel de Tucumán,Santa Fe,NorteTrans,Material de construcción,105.09,24046.13,7,9.0,Retrasado,
+ENV-11429,2024-06-25,Bahía Blanca,Mar del Plata,RutaSur,Autopartes,250.17,25172.63,7,,En tránsito,
+ENV-11430,2024-04-13,San Miguel de Tucumán,San Juan,RutaSur,Insumos médicos,319.91,44354.08,6,5.0,Entregado,4.0
+ENV-11431,2025-05-12,Mendoza,San Miguel de Tucumán,NorteTrans,Insumos médicos,403.05,96008.44,3,3.0,Entregado,2.3
+ENV-11432,2024-11-13,Córdoba,La Plata,PampaFlete,Insumos médicos,321.33,43786.66,5,6.0,Entregado,2.6
+ENV-11433,2024-04-05,Bahía Blanca,Córdoba,TransParaná,Insumos médicos,457.39,90788.94,1,6.0,Retrasado,
+ENV-11434,2024-12-28,Bahía Blanca,San Miguel de Tucumán,PampaFlete,Alimentos envasados,460.67,47859.15,4,3.0,Entregado,3.5
+ENV-11435,2025-03-29,Córdoba,Mar del Plata,TransParaná,Electrodomésticos,123.33,16098.09,7,6.0,Entregado,3.0
+ENV-11436,2024-09-08,Posadas,Bahía Blanca,TransParaná,Autopartes,324.12,38360.57,2,2.0,Entregado,4.9
+ENV-11437,2025-03-25,Posadas,Corrientes,LogiExpress,Electrónica,275.84,50237.14,4,9.0,Retrasado,
+ENV-11438,2024-09-24,Neuquén,Corrientes,LogiExpress,Autopartes,401.81,51573.37,6,6.0,Entregado,2.3
+ENV-11439,2024-05-17,San Miguel de Tucumán,Córdoba,NorteTrans,Mobiliario,397.88,71732.47,3,5.0,Retrasado,
+ENV-11440,2024-08-21,Santa Fe,San Miguel de Tucumán,AndesCargo,Autopartes,174.5,37730.35,6,,Devuelto,
+ENV-11441,2024-02-24,Salta,La Plata,PampaFlete,Insumos médicos,219.22,40226.62,4,5.0,Entregado,1.1
+ENV-11442,2024-02-28,Salta,Corrientes,NorteTrans,Indumentaria,433.85,47819.84,3,7.0,Retrasado,
+ENV-11443,2024-09-15,Bahía Blanca,La Plata,PampaFlete,Insumos médicos,356.95,60599.62,6,5.0,Entregado,4.9
+ENV-11444,2024-11-13,Mendoza,Bahía Blanca,LogiExpress,Electrónica,348.75,47044.0,5,,En tránsito,
+ENV-11445,2024-11-18,Rosario,Posadas,PampaFlete,Indumentaria,485.46,45594.56,7,6.0,Entregado,4.1
+ENV-11446,2025-06-26,Córdoba,Neuquén,AndesCargo,Insumos médicos,366.41,46814.26,4,6.0,Retrasado,
+ENV-11447,2025-05-21,Posadas,Rosario,AndesCargo,Electrónica,60.19,8592.32,6,,En tránsito,
+ENV-11448,2025-04-30,Resistencia,Mar del Plata,LogiExpress,Insumos médicos,423.71,48355.66,2,,Cancelado,
+ENV-11449,2025-05-26,Bahía Blanca,Mar del Plata,RutaSur,Indumentaria,130.62,16282.17,1,3.0,Retrasado,
+ENV-11450,2025-06-20,San Miguel de Tucumán,Santa Fe,AndesCargo,Material de construcción,439.71,41622.01,3,2.0,Entregado,1.4
+ENV-11451,2024-01-05,Buenos Aires,Corrientes,AndesCargo,Material de construcción,153.48,35072.87,3,3.0,Entregado,4.4
+ENV-11452,2025-05-25,Rosario,La Plata,NorteTrans,Insumos médicos,267.84,66599.35,2,,En tránsito,
+ENV-11453,2024-06-30,Corrientes,San Miguel de Tucumán,PampaFlete,Mobiliario,423.06,91134.34,4,5.0,Entregado,1.1
+ENV-11454,2024-11-15,Buenos Aires,Corrientes,AndesCargo,Indumentaria,174.85,21147.02,3,2.0,Entregado,3.0
+ENV-11455,2024-12-11,Corrientes,Rosario,PampaFlete,Mobiliario,464.34,81875.68,4,,Cancelado,
+ENV-11456,2024-03-08,Córdoba,Bahía Blanca,PampaFlete,Autopartes,183.16,24652.61,3,5.0,Retrasado,
+ENV-11457,2025-01-01,Resistencia,Mar del Plata,AndesCargo,Indumentaria,405.55,97428.79,1,5.0,Retrasado,
+ENV-11458,2024-11-24,Posadas,Santa Fe,AndesCargo,Autopartes,287.76,50527.64,5,6.0,Entregado,2.1
+ENV-11459,2024-10-26,Rosario,Santa Fe,TransParaná,Mobiliario,202.42,30895.16,6,10.0,Retrasado,
+ENV-11460,2025-05-10,Córdoba,Mar del Plata,PampaFlete,Electrodomésticos,153.3,40550.85,5,5.0,Entregado,3.1
+ENV-11461,2024-11-10,Buenos Aires,La Plata,AndesCargo,Electrodomésticos,271.62,53673.05,5,10.0,Retrasado,
+ENV-11462,2024-07-11,Buenos Aires,San Miguel de Tucumán,LogiExpress,Insumos médicos,26.69,8564.52,3,4.0,Entregado,3.0
+ENV-11463,2024-08-07,Neuquén,Resistencia,AndesCargo,Indumentaria,475.01,112341.1,1,5.0,Retrasado,
+ENV-11464,2024-07-30,Bahía Blanca,Mendoza,LogiExpress,Autopartes,320.39,29285.69,5,,Devuelto,
+ENV-11465,2024-10-24,San Juan,Bahía Blanca,AndesCargo,Insumos médicos,329.97,79065.05,1,1.0,Entregado,4.9
+ENV-11466,2025-02-15,Posadas,Mendoza,RutaSur,Alimentos envasados,78.39,16304.75,1,,Devuelto,
+ENV-11467,2024-11-13,San Juan,Mar del Plata,NorteTrans,Electrónica,368.45,48777.35,2,3.0,Entregado,4.3
+ENV-11468,2025-05-14,Mar del Plata,La Plata,TransParaná,Mobiliario,300.26,57490.56,3,,En tránsito,
+ENV-11469,2024-08-16,Rosario,Bahía Blanca,NorteTrans,Mobiliario,318.98,34525.1,1,,En tránsito,
+ENV-11470,2024-12-01,Córdoba,Mendoza,PampaFlete,Electrónica,128.62,28004.42,2,3.0,Entregado,2.1
+ENV-11471,2024-09-24,La Plata,San Miguel de Tucumán,PampaFlete,Indumentaria,197.76,46599.27,1,2.0,Retrasado,
+ENV-11472,2024-07-24,Santa Fe,San Juan,LogiExpress,Indumentaria,259.35,24018.83,2,,En tránsito,
+ENV-11473,2024-07-07,Mendoza,Buenos Aires,LogiExpress,Mobiliario,403.3,50877.05,1,2.0,Entregado,4.0
+ENV-11474,2025-05-30,Salta,Neuquén,AndesCargo,Electrodomésticos,384.39,78730.79,7,6.0,Entregado,4.8
+ENV-11475,2024-06-28,San Miguel de Tucumán,San Juan,RutaSur,Insumos médicos,100.72,20565.02,3,7.0,Retrasado,
+ENV-11476,2024-08-18,La Plata,Corrientes,AndesCargo,Electrodomésticos,313.79,45323.9,2,,En tránsito,
+ENV-11477,2024-09-08,Posadas,Salta,AndesCargo,Material de construcción,144.26,17359.41,5,10.0,Retrasado,
+ENV-11478,2024-03-07,Buenos Aires,Rosario,NorteTrans,Material de construcción,259.26,23811.62,4,,En tránsito,
+ENV-11479,2024-04-16,San Miguel de Tucumán,Buenos Aires,TransParaná,Electrónica,3.45,924.05,6,5.0,Entregado,4.1
+ENV-11480,2024-02-06,Córdoba,San Juan,TransParaná,Mobiliario,273.02,25320.27,5,,En tránsito,
+ENV-11481,2025-01-30,San Juan,Corrientes,NorteTrans,Mobiliario,308.22,50589.38,3,4.0,Entregado,3.5
+ENV-11482,2025-05-05,San Miguel de Tucumán,Bahía Blanca,LogiExpress,Insumos médicos,268.46,38773.74,2,2.0,Entregado,4.9
+ENV-11483,2025-01-11,Mar del Plata,La Plata,TransParaná,Electrónica,216.15,28916.81,6,5.0,Entregado,3.8
+ENV-11484,2025-02-15,Santa Fe,San Juan,TransParaná,Electrónica,176.79,44003.63,2,3.0,Entregado,2.8
+ENV-11485,2025-04-19,Salta,Santa Fe,LogiExpress,Autopartes,163.34,26451.57,3,3.0,Entregado,2.0
+ENV-11486,2024-07-18,Bahía Blanca,Mendoza,PampaFlete,Electrónica,329.83,63838.36,7,8.0,Entregado,2.5
+ENV-11487,2024-05-24,La Plata,Mendoza,LogiExpress,Electrónica,271.64,45380.48,4,5.0,Retrasado,
+ENV-11488,2024-12-11,Buenos Aires,La Plata,TransParaná,Mobiliario,330.0,80552.0,5,4.0,Entregado,1.1
+ENV-11489,2024-06-25,Mendoza,Salta,PampaFlete,Autopartes,340.47,73864.23,3,4.0,Entregado,1.6
+ENV-11490,2024-05-13,San Miguel de Tucumán,Santa Fe,TransParaná,Electrodomésticos,158.45,39839.11,7,7.0,Entregado,3.7
+ENV-11491,2024-01-22,Resistencia,Córdoba,AndesCargo,Material de construcción,166.09,18655.79,1,1.0,Entregado,1.8
+ENV-11492,2024-03-08,Rosario,La Plata,RutaSur,Mobiliario,454.67,84041.25,3,4.0,Entregado,2.4
+ENV-11493,2024-04-13,Rosario,San Miguel de Tucumán,RutaSur,Indumentaria,80.33,19359.58,7,8.0,Entregado,3.1
+ENV-11494,2025-04-25,Corrientes,Mar del Plata,TransParaná,Insumos médicos,345.14,83572.19,6,6.0,Entregado,4.6
+ENV-11495,2024-05-18,Córdoba,Posadas,AndesCargo,Material de construcción,190.0,21255.68,4,8.0,Retrasado,
+ENV-11496,2024-07-05,San Juan,Salta,PampaFlete,Material de construcción,485.16,118803.01,4,3.0,Entregado,5.0
+ENV-11497,2024-06-30,San Juan,San Miguel de Tucumán,AndesCargo,Autopartes,150.4,22969.68,2,3.0,Entregado,4.8
+ENV-11498,2024-03-26,San Miguel de Tucumán,La Plata,NorteTrans,Electrónica,491.79,82761.07,3,4.0,Entregado,5.0
+ENV-11499,2024-07-15,San Miguel de Tucumán,San Juan,RutaSur,Mobiliario,140.48,26456.95,5,,En tránsito,
